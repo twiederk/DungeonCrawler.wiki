@@ -1,5 +1,3 @@
-# Backlog
-
 * Know-How
   * TDD Video anschauen (https://www.youtube.com/watch?v=5DrhMiuLRl0)
   * GDScript basics (https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html)
