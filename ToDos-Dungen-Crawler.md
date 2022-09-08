@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* display background of dungeon
+* display floor ground of dungeon
 
 
 ## Technical
@@ -10,7 +10,7 @@
   * [DONE] create GitHub repository
   * [DONE] create Godot project 
   * create wiki pages
-    * ToDo
+    * [DONE] ToDo
     * Backlog
     * Version
     * DoR
@@ -19,7 +19,7 @@
 
 # To-Dos
 * check if Piggy runs with Godot v3.5 (https://github.com/uheartbeast/piggy)
-* How many pixels has a tile on Dungeondraft map (Din A4) => 64px * 63px
+* How many pixels has a tile on Dungeondraft map (Din A4) => 64px * 64px
 
 
 
