@@ -8,8 +8,7 @@
 
 
 # To-Dos
-* add image of character
-* add movement of character
+* add TDD
 
 
 
