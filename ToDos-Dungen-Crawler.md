@@ -1,15 +1,15 @@
 # Requirements
 ## Business
-* move character through dungeon
+* [DONE] move character through dungeon
+
 
 
 ## Technical
-
+* add GUT for TDD
 
 
 # To-Dos
-* add TDD
-
+* add tests
 
 
 # Know-How
