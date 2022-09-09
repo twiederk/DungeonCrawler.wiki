@@ -1,5 +1,5 @@
 * all code committed to VCS
-* Tests passed: 3 of 3 tests
+* Tests passed: 0 of 0 tests
 * Godot debugger warnings: 0
 * squashed to one commit (git rebase -i main)
 * merged into master branch (git checkout main; git merge <branchname>)
