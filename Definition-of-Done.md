@@ -2,7 +2,7 @@
 * Tests passed: 4 of 4 tests
 * Godot debugger warnings: 0
 * squashed to one commit
-* merged into master branch
+* merged into main branch
 * released version from main branch
   * remove -SNAPSHOT from version in Project Settings > General > Application > Config > Description
 * pushed to GitHub
