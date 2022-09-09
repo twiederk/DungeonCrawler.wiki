@@ -1,11 +1,9 @@
 # Requirements
 ## Business
-* [DONE] move character through dungeon
 
 
 
 ## Technical
-* [DONE] add GUT for TDD
 
 
 
