@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* display floor of dungeon
+* [DONE] display dungeon floor
 
 
 
@@ -11,10 +11,6 @@
 
 
 # To-Dos
-* create World node
-* config Window settings
-* add floor as sprite node
-
 
 
 
