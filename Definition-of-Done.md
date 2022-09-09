@@ -8,5 +8,5 @@
 * pushed to GitHub
 * deleted feature branch
 * turned requirements into features of [Versions](https://github.com/twiederk/DungeonCrawler/wiki/Versions)
-* send Know-How links to OnlineKnowHowList project
 * move ideas to [Backlog](https://github.com/twiederk/DungeonCrawler/wiki/backlog)
+* send Know-How links to OnlineKnowHowList project
