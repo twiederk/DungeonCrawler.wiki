@@ -5,11 +5,13 @@
 
 
 ## Technical
-* add GUT for TDD
+* [DONE] add GUT for TDD
+
 
 
 # To-Dos
-* add tests
+* DoD
+
 
 
 # Know-How
@@ -17,6 +19,7 @@
 * [Static typing in GDScript](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/static_typing.html)
 * [Default editor shortcuts](https://docs.godotengine.org/en/stable/tutorials/editor/default_key_mapping.html)
 * [GUT (Godot Unit Test)](https://github.com/bitwes/Gut/wiki)
+
 
 
 # Ideas
