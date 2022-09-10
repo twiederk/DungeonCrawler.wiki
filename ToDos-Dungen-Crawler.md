@@ -1,7 +1,5 @@
 # Requirements
 ## Business
-* add collision with dungeon walls
-
 
 
 
