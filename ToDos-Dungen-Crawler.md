@@ -10,9 +10,6 @@
 
 
 # To-Dos
-* Add StaticBody to collide with all walls of Background
-* Rename Background to Room
-* Add tests for Character.snap_to_grid
 
 
 
