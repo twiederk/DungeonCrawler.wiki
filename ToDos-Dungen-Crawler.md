@@ -1,8 +1,7 @@
 # Requirements
 ## Business
-* add collision
-  * https://www.youtube.com/watch?v=TQKXU7iSWUU&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=3
-  * see 10 min
+* add collision with dungeon walls
+
 
 
 
@@ -11,7 +10,9 @@
 
 
 # To-Dos
-* DoR
+* Add StaticBody to collide with all walls of Background
+* Rename Background to Room
+* Add tests for Character.snap_to_grid
 
 
 
