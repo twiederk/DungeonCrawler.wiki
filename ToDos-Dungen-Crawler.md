@@ -12,6 +12,8 @@
 
 # To-Dos
 * calculate the size of the character sprite and according tile size
+  *
+  * WindowSize: 320 x 180 px
   * Character.png = 64x64 px * 0,25 (scale) => 16x16 px
   * TileSize = 16x16 px
   * StepSize = 16
