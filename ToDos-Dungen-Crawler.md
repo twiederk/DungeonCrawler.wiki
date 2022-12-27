@@ -11,6 +11,12 @@
 
 
 # To-Dos
+* calculate the size of the character sprite and according tile size
+* create TileSet of proper size using [Tilesetter](https://www.youtube.com/watch?v=SI3mZ3ynrTw)
+* Import TileSet in Godot
+  * create Bitset
+  * create wine cellar dungeon
+  * create Collision
 
 
 
