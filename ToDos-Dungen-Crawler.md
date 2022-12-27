@@ -12,6 +12,11 @@
 
 # To-Dos
 * calculate the size of the character sprite and according tile size
+Character.png = 64x64 px * 0,25 (scale) => 16x16 px
+TileSize = 16x16 px
+StepSize = 16
+=> you need two tiles to allow the character to pass through a hallway
+
 * create [TileSet](https://www.youtube.com/watch?v=fCpalUPlhMs&list=WL&index=20) of proper size using [Tilesetter](https://www.youtube.com/watch?v=SI3mZ3ynrTw)
 * Import TileSet in Godot
   * create Bitset
