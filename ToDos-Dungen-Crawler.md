@@ -5,7 +5,7 @@
 
 
 ## Technical
-* Use best practice structrue of nodes: Main, World, GUI
+* [DONE] Use best practice structrue of nodes: Main, World, GUI
 * Render dungeon out of Int grid
   * Store dungeon with walls
     * 0001 = North wall
