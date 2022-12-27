@@ -1,6 +1,3 @@
-* Create TileSet for dungeon
-* Add TileMap to create dungeon
-* Move and collide character in dungeon
 * Add Player Two
 * Add monster (golem) to dungeon
 * Add attack to character
