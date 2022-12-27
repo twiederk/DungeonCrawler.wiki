@@ -16,6 +16,7 @@
   * TileSize = 16x16 px
   * StepSize = 16
   * => you need two tiles to allow the character to pass through a hallway
+  * => Character is always displaced by 1/2 TileSize!
 * TileSet sizes:
   * WoodTileset  16x16 px
   * FloorTileset 16x16 px
