@@ -8,7 +8,7 @@
 
 ## Technical
 * Fix error: decompose_polygon_in_convex: Convex decomposing failed!
-* Check camera settings (Smoothing, Drag Margin) and compare with settings of camera in ActionPRG
+* [DONE] Check camera settings (Smoothing, Drag Margin) and compare with settings of camera in ActionPRG
 * Check assets for nice dungeon tilesets
 
 
