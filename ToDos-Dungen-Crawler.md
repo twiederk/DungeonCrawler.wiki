@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Create party of characters
+* Implement hand-to-hand fight between character and monster
 * [DONE] Add screenshot to ReadMe.md or wiki
 * Share on discord channel
 
