@@ -1,3 +1,4 @@
+* Check assets for nice dungeon tilesets
 * Add Player Two
 * Add monster (golem) to dungeon
 * Add attack to character
