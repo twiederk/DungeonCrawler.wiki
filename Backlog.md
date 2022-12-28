@@ -5,5 +5,6 @@
 * Allow fight between Linda & Leon against golem
 * Add screenshot to ReadMe.md or wiki
 * Create squares with Dungeondraft which contains rooms and corridors like in Karak
+* Fix error: decompose_polygon_in_convex: Convex decomposing failed!
 
 
