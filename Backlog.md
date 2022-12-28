@@ -1,3 +1,4 @@
+* Check camera settings (Smoothing, Drag Margin) and compare with settings of camera in ActionPRG
 * Check assets for nice dungeon tilesets
 * Add Player Two
 * Add monster (golem) to dungeon
