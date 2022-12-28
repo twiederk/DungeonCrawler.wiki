@@ -1,13 +1,20 @@
 # Requirements
 ## Business
+* Create party of characters
+* Add screenshot to ReadMe.md or wiki
+* Share on discord channel
 
 
 
 ## Technical
+* Fix error: decompose_polygon_in_convex: Convex decomposing failed!
+* Check camera settings (Smoothing, Drag Margin) and compare with settings of camera in ActionPRG
+* Check assets for nice dungeon tilesets
 
 
 
 # To-Dos
+* DoR
 
 
 
