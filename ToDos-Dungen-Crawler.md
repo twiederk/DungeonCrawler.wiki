@@ -1,5 +1,10 @@
 # Requirements
 ## Business
+* Added turns
+  * Add a 2nd character
+  * after the 1st character moves the camera jumps to the 2nd character
+  * after the 2nd character moves the camera jumps to the 1st character
+  * etc.
 * [DONE] Add screenshot to ReadMe.md or wiki
 * Share on discord channel
 
