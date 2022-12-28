@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Create party of characters
-* Add screenshot to ReadMe.md or wiki
+* [DONE] Add screenshot to ReadMe.md or wiki
 * Share on discord channel
 
 
@@ -14,7 +14,7 @@
 
 
 # To-Dos
-* DoR
+
 
 
 
