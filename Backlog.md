@@ -3,6 +3,7 @@
 * Add attack to character
 * Allow fight between Linda & Leon against golem
 * Play adventure
+  * Create party of characters
   * Equip characters with items
   * Explore dungeons
   * Turn based combat
