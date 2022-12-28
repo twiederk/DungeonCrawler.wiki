@@ -1,8 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Create TileSet for dungeon
-* [DONE] Add TileMap to create dungeon
-* [DONE] Move and collide character in dungeon
 
 
 
@@ -11,7 +8,6 @@
 
 
 # To-Dos
-* DoD
 
 
 
