@@ -1,7 +1,6 @@
 * Add Player Two
 * Add monster (golem) to dungeon
 * Add attack to character
-* Implement hand-to-hand fight between character and monster
 * Allow fight between Linda & Leon against golem
 * Play adventure
   * Equip characters with items
