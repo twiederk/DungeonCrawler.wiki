@@ -1,3 +1,9 @@
+# Version 0.5.0 (28.12.2022)
+* Added EarthTileSet with collision
+* Removed background and MapRenderer
+
+
+
 # Version 0.4.0 (27.12.2022)
 * Added MapRenderer to load dungeon from text file.
 * Added best practice structure of nodes: Main, World, GUI
