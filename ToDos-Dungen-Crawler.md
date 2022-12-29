@@ -14,7 +14,12 @@
 
 # To-Dos
 * rotate hitbox by HitboxPivot
+  * needs animation for different directions.
+    * Are they started by key-input or something else?
 * enable and disable Hitbox
+  * needs anmimation.
+    * Can it be started by key-input (space)?
+
 
 
 
