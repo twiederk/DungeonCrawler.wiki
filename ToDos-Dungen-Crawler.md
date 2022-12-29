@@ -13,12 +13,13 @@
 
 
 # To-Dos
-* rotate hitbox by HitboxPivot
-  * needs animation for different directions.
-    * Are they started by key-input or something else?
 * enable and disable Hitbox
   * needs anmimation.
     * Can it be started by key-input (space)?
+* rotate hitbox by HitboxPivot
+  * needs animation for different directions.
+    * Are they started by key-input or something else?
+
 
 
 
@@ -28,4 +29,6 @@
 
 
 # Ideas
+* Add rules for attack (attack, armor class, damage, hit points, etc)
+* Add texture for monster
 
