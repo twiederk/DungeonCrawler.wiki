@@ -1,7 +1,12 @@
+# Version 0.6.0 (29.12.2022)
+* Added character moving turn by turn
+* Added camera points at moving character
+* Added README.md
+
+
 # Version 0.5.0 (28.12.2022)
 * Added EarthTileSet with collision
 * Removed background and MapRenderer
-
 
 
 # Version 0.4.0 (27.12.2022)
@@ -20,5 +25,3 @@
 
 # Version 0.1.0 (09.09.2022)
 * Added dungeon floor
-
-
