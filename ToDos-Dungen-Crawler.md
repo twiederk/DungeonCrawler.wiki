@@ -13,6 +13,8 @@
 
 
 # To-Dos
+* rotate hitbox by HitboxPivot
+* enable and disable Hitbox
 
 
 
