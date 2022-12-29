@@ -7,8 +7,8 @@
 
 
 ## Technical
-* Remove Background scene
-* Remove MapRenderer scene
+* [DONE] Remove Background scene
+* [DONE] Remove MapRenderer scene
 
 
 
