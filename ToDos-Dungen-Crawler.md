@@ -1,11 +1,11 @@
 # Requirements
 ## Business
+* [DONE] Add screenshot to ReadMe.md or wiki
 * Added turns
   * Add a 2nd character
   * after the 1st character moves the camera jumps to the 2nd character
   * after the 2nd character moves the camera jumps to the 1st character
   * etc.
-* [DONE] Add screenshot to ReadMe.md or wiki
 * Share on discord channel
 
 
@@ -19,8 +19,8 @@
 
 
 # To-Dos
-* set one character to active
-
+* adjust collision shape of character so they stay on the grid
+* move camera to active character
 
 # Know-How
 
