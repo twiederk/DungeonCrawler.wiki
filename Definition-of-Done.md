@@ -1,6 +1,6 @@
 * all code committed to VCS
 * Tests passed: 20 of 20 tests
-* Godot debugger warnings: 1 (decompose_polygon_in_convex: Convex decomposing failed!)
+* Godot debugger warnings: 0
 * squashed to one commit
 * merged into main branch
 * released version from main branch
