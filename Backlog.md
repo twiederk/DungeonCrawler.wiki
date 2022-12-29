@@ -5,6 +5,7 @@
 * Allow fight between Linda & Leon against golem
 * Remove Background scene
 * Remove MapRenderer scene
+* Add limits to the camera to stay always on dungeon (see [Action RPG (Camera Limits)](https://www.youtube.com/watch?v=3Z7oV0X5vE8&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=23)
 * Play adventure
   * Create party of characters
   * Equip characters with items
