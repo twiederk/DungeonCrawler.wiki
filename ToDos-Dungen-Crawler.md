@@ -19,7 +19,6 @@
 
 
 # To-Dos
-* Rename test files in test_classname
 * Implement GameLogic.create_characters(count: int)
   * test number of created characters and position
 * set one character to active
