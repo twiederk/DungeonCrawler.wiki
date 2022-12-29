@@ -1,3 +1,4 @@
+* Add level 2
 * Add monster (golem) to dungeon
 * Implement hand-to-hand fight between character and monster
 * Allow fight between Linda & Leon against golem
