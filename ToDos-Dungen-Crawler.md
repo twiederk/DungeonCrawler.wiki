@@ -13,8 +13,8 @@
 ## Technical
 * [DONE] Fix error: decompose_polygon_in_convex: Convex decomposing failed!
 * [DONE] Check camera settings (Smoothing, Drag Margin) and compare with settings of camera in ActionPRG
-* Check assets for nice dungeon tilesets
-* Check Kotlin-Godot
+* [DONE] Check assets for nice dungeon tilesets
+* [DONE] Check Kotlin-Godot
 
 
 
