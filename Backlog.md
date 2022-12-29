@@ -13,3 +13,6 @@
   * Bard’s Tale screen setup for exploring dungeons
     * Display dungeon in 2d with position of party in upper left window (formerly know as ray-caster) 
 * Draw Hero Quest playground with TileMap
+* Assets
+  * C:\Daten\projects\HumbleBundles\7soulsrpggraphics_dungeontileset.zip
+  * C:\Daten\projects\HumbleBundles\segel2dcharactersbundle.zip
