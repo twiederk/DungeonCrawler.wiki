@@ -13,6 +13,7 @@
 
 
 # To-Dos
+* Fix: Character can run through other character
 * enable and disable Hitbox
   * needs anmimation.
     * Can it be started by key-input (space)?
