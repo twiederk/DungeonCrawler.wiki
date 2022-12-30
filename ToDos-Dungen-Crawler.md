@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add attack to character
+* [DONE] Add attack to character
 * [DONE] Add limits to the camera to stay always on dungeon
 * Share on discord channel
 
@@ -13,9 +13,8 @@
 
 
 # To-Dos
-* rotate hitbox by HitboxPivot
-  * needs animation for different directions.
-    * Are they started by key-input or something else?
+* fix debugger warnings
+* fix tests
 
 
 
