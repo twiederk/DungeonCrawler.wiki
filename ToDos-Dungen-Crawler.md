@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Design inheritance of creature, character and monster classes (see [GDScript: An introduction to dynamic languages](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_advanced.html#doc-gdscript-more-efficiently))
+* [DONE] Design inheritance of creature, character and monster classes (see [GDScript: An introduction to dynamic languages](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_advanced.html#doc-gdscript-more-efficiently))
 
 
 
