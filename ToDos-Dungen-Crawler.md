@@ -14,9 +14,6 @@
 
 # To-Dos
 * Fix: Character can run through other character
-* enable and disable Hitbox
-  * needs anmimation.
-    * Can it be started by key-input (space)?
 * rotate hitbox by HitboxPivot
   * needs animation for different directions.
     * Are they started by key-input or something else?
