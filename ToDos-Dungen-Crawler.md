@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add attack to character (see [Action RPG (Melee attacks with Hurtboxes and Hitboxes)](https://www.youtube.com/watch?v=vDbEfmPcv-Q&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=11)
+* Add attack to character
 * [DONE] Add limits to the camera to stay always on dungeon
 * Share on discord channel
 
@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Fix: Character can run through other character
 * rotate hitbox by HitboxPivot
   * needs animation for different directions.
     * Are they started by key-input or something else?
