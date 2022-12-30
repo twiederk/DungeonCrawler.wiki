@@ -13,6 +13,16 @@
 
 # To-Dos
 * Remove orphans from tests
+* Attack just rolls a d20 => Die class
+* Damage is always 1 (no Weapon sofar)
+* Armor class is always 10
+* Monster has 2 hit points
+* Monster dies at 0 hit points
+* All attributes are stored in Creature
+* var attack = creature1.attack()
+* creature2.hit(attack)
+  - check if hit
+  - 
 
 
 
