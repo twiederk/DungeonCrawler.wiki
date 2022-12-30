@@ -2,6 +2,7 @@
 * Add monster (golem) to dungeon
 * Implement hand-to-hand fight between character and monster
 * Allow fight between Linda & Leon against golem
+* Fix: character moves a **small** bit if there is a gap between its collision shape and the other collision shap
 * Play adventure
   * Create party of characters
   * Equip characters with items
