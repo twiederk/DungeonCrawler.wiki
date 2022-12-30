@@ -1,5 +1,6 @@
 * Add level 2
 * Add monster (golem) to dungeon
+* Design inheritance of creature, character and monster classes
 * Implement hand-to-hand fight between character and monster
 * Allow fight between Linda & Leon against golem
 * Fix: character moves a **small** bit if there is a gap between its collision shape and the other collision shap
