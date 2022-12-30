@@ -12,20 +12,11 @@
 
 
 # To-Dos
+* Move attack to GameSystem (DnD5e)
+* Implement test for GameSystem.attack
+* Refactor filling of creature in GameLogic.create_characters/create_character
 * Remove orphans from tests
-* Attack just rolls a d20 => Die class
-* Damage is always 1 (no Weapon sofar)
-* Armor class is always 10
-* Monster has 2 hit points
-* Monster dies at 0 hit points
-* All attributes are stored in Creature
-* var attack = creature1.attack()
-* creature2.hit(attack)
-  - check if hit
-  - 
-
-
-
+* Check commits for strange/unnecessary changes
 
 
 # Know-How
@@ -34,4 +25,9 @@
 
 
 # Ideas
+* Give characters names
+* Play animation if attack misses
+* Play animation if attack hits
+* Play animation for attack
+* Play animation for different directions
 
