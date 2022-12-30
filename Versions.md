@@ -1,3 +1,9 @@
+# Version 0.7.0 (30.12.2022)
+* Added attack by pressing space
+* Added limits to the camera
+* Removed Background and MapRenderer scene
+
+
 # Version 0.6.0 (29.12.2022)
 * Added character moving turn by turn
 * Added camera points at moving character
