@@ -13,8 +13,6 @@
 
 
 # To-Dos
-* fix debugger warnings
-* fix tests
 * DoD
 
 
