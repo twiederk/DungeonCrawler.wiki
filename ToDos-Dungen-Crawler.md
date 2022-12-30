@@ -18,6 +18,7 @@
 
 
 # Know-How
+* [GUT: Butch Teaches Typing](https://www.youtube.com/@butchteachestyping6796)
 
 
 
