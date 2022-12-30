@@ -30,4 +30,5 @@
 * Play animation if attack hits
 * Play animation for attack
 * Play animation for different directions
+* Provide textures in 32x32px
 
