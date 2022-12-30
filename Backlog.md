@@ -1,6 +1,9 @@
 * Design inheritance of creature, character and monster classes
+* Create monsters in dungeon dynamically. Remove monster instance from node tree.
 * Add monster (golem) to dungeon
+* Add texture for monster
 * Implement hand-to-hand fight between character and monster
+* Add rules for attack (attack, armor class, damage, hit points, etc)
 * Allow fight between Linda & Leon against golem
 * Add level 2
 * Play adventure
