@@ -7,6 +7,7 @@
 * Add texture for monster
 * Allow fight between Linda & Leon against golem
 * Add level 2
+* Refactor directory structure of assets, everything in World seems to general for larger game
 * Play adventure
   * Create party of characters
   * Equip characters with items
@@ -17,7 +18,8 @@
   * Bard’s Tale screen setup for exploring dungeons
     * Display dungeon in 2d with position of party in upper left window (formerly know as ray-caster) 
 * Draw Hero Quest playground with TileMap
-* Assets
+* Assets from Humble Bundles
   * C:\Daten\projects\HumbleBundles\7soulsrpggraphics_dungeontileset.zip
   * C:\Daten\projects\HumbleBundles\segel2dcharactersbundle.zip
+  * Improve overview with pixel size, screenshots and more
 * Stay in touch with [Godot Kotlin/JVM](https://godot-kotl.in/en/stable/). Maybe implement littel Space Invader game
