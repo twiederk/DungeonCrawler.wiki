@@ -13,7 +13,6 @@
 
 # To-Dos
 * Implement tests for GameLogic.fight
-* Monster should send signal up, instead of calling up
 * Refactor filling of creature in GameLogic.create_characters/create_character
   * Improve tests for GameLogic.create_characters/create_character
 * Remove orphans from tests
