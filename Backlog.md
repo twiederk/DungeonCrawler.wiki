@@ -6,6 +6,13 @@
 * Create monsters in dungeon dynamically. Remove monster instance from node tree.
 * Add monster (golem) to dungeon
 * Add texture for monster
+* Give characters names
+* Play animation if attack misses
+* Play animation if attack hits
+* Play animation for attack
+* Play animation for different directions
+* Provide textures in 32x32px
+* Handle dead creatures in creatures list
 * Allow fight between Linda & Leon against golem
 * Add level 2
 * Refactor directory structure of assets, everything in World seems to general for larger game
