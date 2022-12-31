@@ -16,7 +16,6 @@
 * Refactor filling of creature in GameLogic.create_characters/create_character
   * Improve tests for GameLogic.create_characters/create_character
 * Remove orphans from tests
-* Check script for unnecessary/strange code
 
 
 
