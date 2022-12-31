@@ -1,3 +1,13 @@
+* Feedback from user1
+  * Who is the current player?
+  * In which direction is the player facing?
+  * Answer to what is the fun in the game?
+    * Walking around and exploring
+  * Answer to what is the current grade for the game?
+    * 2
+  * Answer to what is necessary to increase the grade?
+    * Add audio effects
+    * Add proper texture of Goblin
 * Watch videos of [GUT: Butch Teaches Typing](https://www.youtube.com/@butchteachestyping6796)
 * Check pixel size and image format of ActionPRG assets
 * Use constants for directions: const NORTH = Vector2(0, -STEP), const SOUTH = Vector2(0, STEP), const EAST = Vector2(STEP, 0), const WEST = Vector2(-STEP, 0)
