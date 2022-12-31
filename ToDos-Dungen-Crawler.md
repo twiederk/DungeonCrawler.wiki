@@ -13,11 +13,13 @@
 
 # To-Dos
 * Move attack to GameSystem (DnD5e)
+ * Implement tests for GameSystem.attack
   * creature must be attacked by current active creature
-* Implement test for GameSystem.attack
 * Refactor filling of creature in GameLogic.create_characters/create_character
+  * Improve tests for GameLogic.create_characters/create_character
 * Remove orphans from tests
 * Check commits for strange/unnecessary changes
+
 
 
 # Know-How
