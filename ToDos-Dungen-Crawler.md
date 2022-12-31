@@ -13,7 +13,7 @@
 
 # To-Dos
 * Move attack to GameSystem (DnD5e)
- * Implement tests for GameSystem.attack
+  * Implement tests for GameSystem.attack
   * creature must be attacked by current active creature
 * Refactor filling of creature in GameLogic.create_characters/create_character
   * Improve tests for GameLogic.create_characters/create_character
@@ -28,10 +28,4 @@
 
 
 # Ideas
-* Give characters names
-* Play animation if attack misses
-* Play animation if attack hits
-* Play animation for attack
-* Play animation for different directions
-* Provide textures in 32x32px
-* Handle dead creatures in creatures list
+
