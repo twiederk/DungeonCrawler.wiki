@@ -12,8 +12,10 @@
 
 
 # To-Dos
-* Implement tests for GameLogic.fight
+* Add getter und setter to Creature
+  * Implements tests using assert_accessors
 * Refactor filling of creature in GameLogic.create_characters/create_character
+  * Extract methods to separate script (GameInit)
   * Improve tests for GameLogic.create_characters/create_character
 * Remove orphans from tests
 
