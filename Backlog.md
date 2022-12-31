@@ -1,3 +1,6 @@
+* Check pixel size and image format of ActionPRG assets
+* Create Monster manual/dictionary reading data from Resource class/Textfile
+* Create Character manual/dictionary reading data from Resource class/Textfile
 * Create monsters in dungeon dynamically. Remove monster instance from node tree.
 * Add monster (golem) to dungeon
 * Add texture for monster
@@ -16,3 +19,4 @@
 * Assets
   * C:\Daten\projects\HumbleBundles\7soulsrpggraphics_dungeontileset.zip
   * C:\Daten\projects\HumbleBundles\segel2dcharactersbundle.zip
+* Stay in touch with [Godot Kotlin/JVM](https://godot-kotl.in/en/stable/). Maybe implement littel Space Invader game
