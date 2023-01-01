@@ -14,6 +14,9 @@
 
 
 # To-Dos
+* Use TDD to add Creature.hurt(damage: int) to reduce hit_points and send Signal "got_hurt" to Monster.
+* The monster plays the hurt sound (maybe the hit sound for now)
+* Replace line 10 in GameSystem with hurt() method.
 
 
 
