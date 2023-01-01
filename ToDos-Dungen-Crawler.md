@@ -1,5 +1,7 @@
 # Requirements
 ## Business
+* Play animation for attack
+* Add audio effects
 * [DONE] Add proper texture of Goblin
 * [DONE] Add 2nd monster (Goblin or Goblin chief)
 
