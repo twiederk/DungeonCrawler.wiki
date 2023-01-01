@@ -1,6 +1,5 @@
 # Requirements
 ## Business
-* Implement hand-to-hand fight between character and monster
 * Add rules for attack (attack, armor class, damage, hit points, etc)
 * Share on discord channel
 
