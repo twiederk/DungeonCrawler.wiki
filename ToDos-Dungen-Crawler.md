@@ -2,6 +2,7 @@
 ## Business
 * Add proper texture of Goblin
 * Add 2nd monster (Goblin or Goblin chief)
+* Add audio effects
 
 
 
