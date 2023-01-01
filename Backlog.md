@@ -9,6 +9,7 @@
     * Add audio effects
     * Add proper texture of Goblin
 * Watch videos of [GUT: Butch Teaches Typing](https://www.youtube.com/@butchteachestyping6796)
+* Read [GDScript style guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
 * Check pixel size and image format of ActionPRG assets
 * Use constants for directions: const NORTH = Vector2(0, -STEP), const SOUTH = Vector2(0, STEP), const EAST = Vector2(STEP, 0), const WEST = Vector2(-STEP, 0)
 * Implement hand-to-hand fight between character and monster
