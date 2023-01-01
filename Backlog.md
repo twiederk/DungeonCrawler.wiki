@@ -30,6 +30,7 @@
 * Refactor directory structure of assets, everything in World seems to general for larger game
 * Define features of MVP
 * Get feedback (Discord channels, own kids)
+* Share on discord channel
 * Play adventure
   * Create party of characters
   * Equip characters with items
