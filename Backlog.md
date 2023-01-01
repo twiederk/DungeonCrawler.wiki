@@ -1,6 +1,4 @@
 * Provide textures in 32x32px
-* Feature requests from users
-  * Add audio effects
 * Highlight the current character
 * Show direction the player is facing
   * Play animation for different directions
