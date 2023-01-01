@@ -2,7 +2,7 @@
 ## Business
 * Show direction the player is facing
   * Play animation for different directions
-* Add proper texture of Goblin
+* [DONE] Add proper texture of Goblin
 * Add 2nd monster (Goblin or Goblin chief)
 
 
