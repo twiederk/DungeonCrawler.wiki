@@ -11,9 +11,9 @@
 
 # To-Dos
 * Refactor filling of creature in GameLogic.create_characters/create_character
-  * Extract methods to separate script (GameInit)
-  * Improve tests for GameLogic.create_characters/create_character
-* Remove orphans from tests
+  * Improve tests for GameInit.create_characters/create_character
+  * Add tests for GameInit.create_monsters/create_monster
+  * Move code from Monster._ready to GameInit.create_monsters/create_monster
 
 
 
@@ -23,4 +23,4 @@
 
 
 # Ideas
-
+* Remove orphans from tests
