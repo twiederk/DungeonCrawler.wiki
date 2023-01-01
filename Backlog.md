@@ -8,6 +8,7 @@
   * Answer to what is necessary to increase the grade?
     * Add audio effects
     * Add proper texture of Goblin
+* Remove orphans from tests
 * Watch videos of [GUT: Butch Teaches Typing](https://www.youtube.com/@butchteachestyping6796)
 * Read [GDScript style guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
 * Check pixel size and image format of ActionPRG assets
