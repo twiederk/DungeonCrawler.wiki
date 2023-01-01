@@ -40,4 +40,4 @@
 
 # Know-How
   * Watch videos of [GUT: Butch Teaches Typing](https://www.youtube.com/@butchteachestyping6796)
-  * Read [GDScript style guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
+
