@@ -1,5 +1,5 @@
 # Version 0.8.0 (01.01.2023)
-# Add rules for attack (name, hit points, armor class, damage)
+* Add rules for attack (name, hit points, armor class, damage)
 
 
 # Version 0.7.0 (30.12.2022)
