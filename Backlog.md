@@ -26,6 +26,7 @@
 * Provide textures in 32x32px
 * Handle dead creatures in creatures list
 * Allow fight between Linda & Leon against golem
+* Create code template for tests in Godot editor
 * Add level 2
 * Add fog of war
 * Refactor directory structure of assets, everything in World seems to general for larger game
