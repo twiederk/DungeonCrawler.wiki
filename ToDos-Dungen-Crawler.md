@@ -1,7 +1,6 @@
 # Requirements
 ## Business
 * Add rules for attack (attack, armor class, damage, hit points, etc)
-* Share on discord channel
 
 
 
