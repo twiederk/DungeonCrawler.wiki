@@ -13,7 +13,6 @@
 * Refactor filling of creature in GameLogic.create_characters/create_character
   * Improve tests for GameInit.create_characters/create_character
   * Add tests for GameInit.create_monsters/create_monster
-  * Move code from Monster._ready to GameInit.create_monsters/create_monster
 
 
 
