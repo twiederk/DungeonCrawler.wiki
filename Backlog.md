@@ -1,3 +1,7 @@
+* Add treasure to dungeon (UF)
+* Get treasure when monster is killed (UF)
+* Add more monsters (UF)
+* Add more content (furniture) to dungeon (UF)
 * Provide textures in 32x32px
 * Show direction the player is facing
   * Play animation for different directions
