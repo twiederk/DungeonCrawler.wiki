@@ -1,7 +1,6 @@
 * Provide textures in 32x32px
+* Add audio effects
 * Highlight the current character
-* Show direction the player is facing
-  * Play animation for different directions
 * Implement hand-to-hand fight between character and monster
 * Create Monster manual/dictionary reading data from Resource class/Textfile
 * Create Character manual/dictionary reading data from Resource class/Textfile
