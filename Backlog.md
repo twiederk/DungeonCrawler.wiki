@@ -25,6 +25,7 @@
 * Handle dead creatures in creatures list
 * Allow fight between Linda & Leon against golem
 * Add level 2
+* Add fog of war
 * Refactor directory structure of assets, everything in World seems to general for larger game
 * Define features of MVP
 * Get feedback (Discord channels, own kids)
