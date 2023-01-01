@@ -1,5 +1,6 @@
 * Provide textures in 32x32px
-* Add audio effects
+* Show direction the player is facing
+  * Play animation for different directions
 * Highlight the current character
 * Implement hand-to-hand fight between character and monster
 * Create Monster manual/dictionary reading data from Resource class/Textfile
@@ -7,7 +8,6 @@
 * Give characters names
 * Play animation if attack misses
 * Play animation if attack hits
-* Play animation for attack
 * Handle dead creatures in creatures list
 * Allow fight between Linda & Leon against golem
 * Create code template for tests in Godot editor
