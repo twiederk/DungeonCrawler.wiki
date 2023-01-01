@@ -10,9 +10,6 @@
 
 
 # To-Dos
-* Implement test for GameLogic calling attack
-  * with killed defender
-  * with survived defender
 * Add getter und setter to Creature
   * Implements tests using assert_accessors
 * Refactor filling of creature in GameLogic.create_characters/create_character
