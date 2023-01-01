@@ -8,12 +8,12 @@
 
 ## Technical
 * Check pixel size and image format of ActionPRG assets
-* Check Segel 2D Characters Bundle (available creatures, available animations)
+* [DONE] Check Segel 2D Characters Bundle (available creatures, available animations)
 
 
 
 # To-Dos
-* DoR
+
 
 
 # Know-How
