@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add rules for attack (attack, armor class, damage, hit points, etc)
+* [DONE] Add rules for attack (name, hit points, armor class, damage)
 
 
 
@@ -10,9 +10,7 @@
 
 
 # To-Dos
-* Refactor filling of creature in GameLogic.create_characters/create_character
-  * Improve tests for GameInit.create_characters/create_character
-  * Add tests for GameInit.create_monsters/create_monster
+* DoD
 
 
 
