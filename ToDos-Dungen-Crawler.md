@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Play animation for attack
+* [DONE] Play animation for attack
 * [DONE] Add audio effects (UF)
 * [DONE] Add proper texture of Goblin
 * [DONE] Add 2nd monster (Goblin or Goblin chief)
