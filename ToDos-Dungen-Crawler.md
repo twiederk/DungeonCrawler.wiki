@@ -8,13 +8,13 @@
 ## Technical
 * Create Monster manual/dictionary reading data from Resource class/Textfile
 * Create Character manual/dictionary reading data from Resource class/Textfile
-* Give characters names
+* [DONE] Give characters names
 * [DONE] Remove orphans from tests
 
 
 
 # To-Dos
-* Replace in all occurence of get_node("Sprite") with get_texture and set_texture
+* set positions for monsters
 * Create Monster manual/dictionary reading data from Resource class/Textfile
 
 
