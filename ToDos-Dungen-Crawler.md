@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Convert Knight_01 and Knight_02 sprites to Sprite-Sheet with 64px size, transparent color and all necessary animations included
+* [DONE] Improve attack animation of both characters
 * Add more monsters (UF)
 
 
@@ -14,7 +14,7 @@
 
 
 # To-Dos
-* DoR
+
 
 
 # Know-How
