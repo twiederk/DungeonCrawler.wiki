@@ -1,3 +1,9 @@
+# Version 0.9.0 (02.01.2023)
+* Added attack animation to Character
+* Added hurt sound to Monster
+* Added 2nd monster to dungeon
+
+
 # Version 0.8.0 (01.01.2023)
 * Add rules for attack (name, hit points, armor class, damage)
 
