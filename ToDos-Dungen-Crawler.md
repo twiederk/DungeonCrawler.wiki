@@ -14,6 +14,8 @@
 
 
 # To-Dos
+* Replace in all occurence of get_node("Sprite") with get_texture and set_texture
+* Create Monster manual/dictionary reading data from Resource class/Textfile
 
 
 
