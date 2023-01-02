@@ -3,6 +3,9 @@
 * Add more content (furniture) to dungeon (UF)
   * Check Assets from Humble Bundles
 * Get treasure when monster is killed (UF)
+* Create Character manual/dictionary reading data from Resource class/Textfile
+* Load monster for MonsterDictionary from Resource class/Textfile
+* Load monster with positions from Resource class/Textfile
 * Add idle animation to characters
 * Add counting of movement steps of character
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
