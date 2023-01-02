@@ -1,3 +1,4 @@
+* Convert Knight_01 and Knight_02 sprites to Sprite-Sheet with 64px size, transparent color and all necessary animations included
 * Add counting of movement steps of character
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
 * Add treasure to dungeon (UF)
