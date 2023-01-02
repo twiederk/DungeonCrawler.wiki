@@ -1,6 +1,7 @@
 * Add treasure to dungeon (UF)
 * Get treasure when monster is killed (UF)
 * Add more content (furniture) to dungeon (UF)
+* Add idle animation to characters
 * Add counting of movement steps of character
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
 * Show direction the player is facing
