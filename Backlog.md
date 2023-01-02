@@ -1,6 +1,8 @@
 * Add treasure to dungeon (UF)
-* Get treasure when monster is killed (UF)
+  * Check Assets from Humble Bundles
 * Add more content (furniture) to dungeon (UF)
+  * Check Assets from Humble Bundles
+* Get treasure when monster is killed (UF)
 * Add idle animation to characters
 * Add counting of movement steps of character
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
