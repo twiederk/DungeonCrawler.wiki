@@ -20,6 +20,7 @@
 * Define features of MVP
 * Use constants for directions: const NORTH = Vector2(0, -STEP), const SOUTH = Vector2(0, STEP), const EAST = Vector2(STEP, 0), const WEST = Vector2(-STEP, 0)
 * Draw Hero Quest playground with TileMap
+* Add Belvador as Character
 
 # Get feedback
   * Discord channels
