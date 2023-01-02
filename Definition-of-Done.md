@@ -3,9 +3,7 @@
   * Passing: 24
   * Orphans: 53
   * Warning: 6
-* Godot debugger warnings:
-  * in tests: 6 and 42 orphans
-  * in game: 0
+* Godot debugger warnings: 0
 * squashed to one commit
 * merged into main branch
 * released version from main branch
