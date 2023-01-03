@@ -46,6 +46,7 @@
 # Know-How
 * Watch videos of [GUT: Butch Teaches Typing](https://www.youtube.com/@butchteachestyping6796)
   * [Gut: Mocking Input and Double Jumping](https://www.youtube.com/watch?v=SI3mZ3ynrTw)
-
+* [Best FREE Game Development Tools 2022](https://www.youtube.com/watch?v=fdLgLoOLdjs&list=PLIPN1rqO-3eHLonTbIUIDPq_AxCpVbuug&index=10)
+* [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
 
 
