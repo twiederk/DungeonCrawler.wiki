@@ -1,12 +1,9 @@
 # User Features
-* Add treasure to dungeon (UF)
 * Add more content (furniture) to dungeon (UF)
 * Get treasure when monster is killed (UF)
 
 # Features
-* Rename GameLogic to Game
-* Check Assets from Humble Bundles for treasure and furniture (stairs)
-* Add test for emit_signal
+* Fix Idle animation
 * Create Character manual/dictionary reading data from Resource class/text file
 * Load monster for MonsterDictionary from Resource class/text file
 * Load monster with positions from Resource class/text file
@@ -17,13 +14,10 @@
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
 * Show direction the player is facing
   * Play animation for different directions
-* Highlight the current character
 * Implement hand-to-hand fight between character and monster
 * Display damage done by character
 * Handle dead creatures
 * Allow fight between Linda & Leon against golem
-* Create code template for tests in Godot editor
-  * %APPDATA%\Godot\script_templates\, res://script_templates/
 * Add level 2
 * Add fog of war
 * Refactor directory structure of assets, everything in World seems to general for larger game
@@ -40,7 +34,7 @@
 # Play adventure
 * Create party of characters
 * Equip characters with items
-* Move around and Explore dungeons
+* Move around and explore dungeons
 * Turn based combat
 
 # Assets from Humble Bundles
