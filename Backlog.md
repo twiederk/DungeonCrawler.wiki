@@ -45,6 +45,7 @@
 # Know-How
 * Watch videos of [GUT: Butch Teaches Typing](https://www.youtube.com/@butchteachestyping6796)
   * [Gut: Mocking Input and Double Jumping](https://www.youtube.com/watch?v=cRKppa9R7ZQ)
+* [Shortcuts to Code Faster in the GDscript Editor (Godot tutorial)](https://www.youtube.com/watch?v=rMx35lyXCpk)
 * [Best FREE Game Development Tools 2022](https://www.youtube.com/watch?v=fdLgLoOLdjs&list=PLIPN1rqO-3eHLonTbIUIDPq_AxCpVbuug&index=10)
 * [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
 
