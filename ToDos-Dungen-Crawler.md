@@ -17,7 +17,7 @@
 
 
 # Know-How
-
+* [Creating script templates](https://docs.godotengine.org/en/stable/tutorials/scripting/creating_script_templates.html)
 
 
 # Ideas
