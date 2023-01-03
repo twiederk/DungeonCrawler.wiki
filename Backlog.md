@@ -19,6 +19,7 @@
 * Handle dead creatures
 * Allow fight between Linda & Leon against golem
 * Create code template for tests in Godot editor
+  * %APPDATA%\Godot\script_templates\, res://script_templates/
 * Add level 2
 * Add fog of war
 * Refactor directory structure of assets, everything in World seems to general for larger game
