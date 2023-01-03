@@ -1,6 +1,10 @@
+# User Features
 * Add treasure to dungeon (UF)
 * Add more content (furniture) to dungeon (UF)
 * Get treasure when monster is killed (UF)
+
+# Features
+* Rename GameLogic to Game
 * Check Assets from Humble Bundles for treasure and furniture (stairs)
 * Add test for emit_signal
 * Create Character manual/dictionary reading data from Resource class/text file
