@@ -1,3 +1,10 @@
+# Version 0.10.0 (03.01.2023)
+* Added more monsters to the dungeon
+* Added MonsterDictionary
+* Added improved animations for knights
+* Removed orphans in tests
+
+
 # Version 0.9.0 (02.01.2023)
 * Added attack animation to Character
 * Added hurt sound to Monster
