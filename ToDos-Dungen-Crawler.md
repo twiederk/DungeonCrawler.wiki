@@ -7,8 +7,7 @@
 
 ## Technical
 * Check Assets from Humble Bundles for treasure and furniture (stairs)
-* Create code template for tests in Godot editor
-  * `%APPDATA%\Godot\script_templates\`, `res://script_templates/`
+* [DONE] Create code template for GUT tests in Godot editor
 * [DONE] Rename GameLogic to Game
 * [DONE] Add test for emit_signal
 
