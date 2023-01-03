@@ -21,6 +21,6 @@
 
 
 # Ideas
-* Rename GameLogic to Game
+
 
 
