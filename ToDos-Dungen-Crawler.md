@@ -14,10 +14,9 @@
 
 
 # To-Dos
-* Implement pick up of item
-  * write tests
-  * item should disappear
-  * character should gain gold
+* write tests for picking up and item
+* character should gain gold
+* place more gold items in the dungeon
 
 
 
@@ -27,4 +26,7 @@
 
 # Ideas
 * Create overview of asset sets to show what they contain
+* Create ItemCatalog to provide items like the MonsterDictionary
+* Support different items (accessory, armor, boot, drops, food, glove, helmet, material, pill, potion, quest, ring, shield, skill, weapon)
+* Rename MonsterDictionary to MonsterHandbook
 
