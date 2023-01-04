@@ -24,7 +24,8 @@
 
 
 # Know-How
-
+* [Five Must Have Code Patterns for Your Godot Game](https://www.youtube.com/watch?v=oIrvZDDWxhU&t=0s)
+* [5 INVALUABLE Godot Code Patterns](https://www.youtube.com/watch?v=oIrvZDDWxhU&t=0s)
 
 
 # Ideas
