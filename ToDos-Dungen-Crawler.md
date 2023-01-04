@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Improve highlight effect
 * Select asset set to add treasures to the dungeon
   * Create overview of asset sets to show what they contain
 
