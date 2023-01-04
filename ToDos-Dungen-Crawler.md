@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Add treasure to dungeon (UF)
-* Highlight the current character
+* [DONE] Highlight the current character
 * Share on discord
 
 
