@@ -6,7 +6,6 @@
 
 
 ## Technical
-* Check Assets from Humble Bundles for treasure and furniture (stairs)
 * [DONE] Create code template for GUT tests in Godot editor
 * [DONE] Rename GameLogic to Game
 * [DONE] Add test for emit_signal
@@ -15,6 +14,9 @@
 
 # To-Dos
 * write tests for picking up and item
+  * GameInit.create_items
+  * Item._on_Item_body_entered
+  * Character._onItem_got_picked_up
 * character should gain gold
 * place more gold items in the dungeon
 
@@ -25,8 +27,10 @@
 
 
 # Ideas
-* Create overview of asset sets to show what they contain
+* Check Assets from Humble Bundles for treasure and furniture (stairs)
+  * Create overview of asset sets to show what they contain
 * Create ItemCatalog to provide items like the MonsterDictionary
 * Support different items (accessory, armor, boot, drops, food, glove, helmet, material, pill, potion, quest, ring, shield, skill, weapon)
 * Rename MonsterDictionary to MonsterHandbook
+* Add tests and refactor Game._ready() function
 
