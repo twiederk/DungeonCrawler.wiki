@@ -14,6 +14,7 @@
 
 
 # To-Dos
+* Fix tests with camera to check if child is added properly. How to test this with GUT (see tutorial project)
 
 
 
