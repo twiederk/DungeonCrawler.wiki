@@ -14,8 +14,10 @@
 
 
 # To-Dos
-* Select asset set to add treasures to the dungeon
-  * Create overview of asset sets to show what they contain
+* Implement pick up of item
+  * write tests
+  * item should disappear
+  * character should gain gold
 
 
 
@@ -24,4 +26,5 @@
 
 
 # Ideas
+* Create overview of asset sets to show what they contain
 
