@@ -33,4 +33,5 @@
 * Support different items (accessory, armor, boot, drops, food, glove, helmet, material, pill, potion, quest, ring, shield, skill, weapon)
 * Rename MonsterDictionary to MonsterHandbook
 * Add tests and refactor Game._ready() function
+* Add dictionary called dungeon which contains the dictionary characters, monsters and items. Maybe store in a separate script.
 
