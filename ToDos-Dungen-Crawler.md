@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* rename function from "got_picked_up" to picked
 * write tests for picking up and item
   * GameInit.create_items
   * Item._on_Item_body_entered
