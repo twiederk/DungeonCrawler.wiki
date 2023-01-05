@@ -15,8 +15,8 @@
 # To-Dos
 * write tests for picking up and item
   * GameInit.create_items
-  * Character._onItem_got_picked_up
 * character should gain gold
+  * Character._onItem_got_picked_up
 * place more gold items in the dungeon
 
 
