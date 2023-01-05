@@ -1,3 +1,9 @@
+# Version 0.11.0 (05.01.2023)
+* Added HighlightSape
+* Added Inventory and Item
+* Added pick up of gold
+
+
 # Version 0.10.0 (03.01.2023)
 * Added more monsters to the dungeon
 * Added MonsterDictionary
