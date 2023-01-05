@@ -1,13 +1,21 @@
 # Requirements
 ## Business
+* The game must end (Level completed)
+* Add counting of movement steps of character
+* Add turn handling. End turn of character after movement and action is performed and switch to next character
+* Share on discord
+
 
 
 ## Technical
+* Can GameSystem be a Reference instead of an Object?
+* Rename MonsterDictionary to MonsterHandbook
+* Add dictionary called dungeon which contains the dictionary characters, monsters and items. Maybe store in a separate script.
 
 
 
 # To-Dos
-* DoD
+* DoR
 
 
 
