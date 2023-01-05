@@ -1,13 +1,8 @@
 # Requirements
 ## Business
-* [DONE] Add treasure to dungeon (UF)
-* [DONE] Highlight the current character
 
 
 ## Technical
-* [DONE] Create code template for GUT tests in Godot editor
-* [DONE] Rename GameLogic to Game
-* [DONE] Add test for emit_signal
 
 
 
@@ -25,14 +20,4 @@
 
 
 # Ideas
-* Share on discord
-* Write down coding patterns in Godot
-* Can GameSystem be a Reference instead of an Object?
-* Check Assets from Humble Bundles for treasure and furniture (stairs)
-  * Create overview of asset sets to show what they contain
-* Create ItemCatalog to provide items like the MonsterDictionary
-* Support different items (accessory, armor, boot, drops, food, glove, helmet, material, pill, potion, quest, ring, shield, skill, weapon)
-* Rename MonsterDictionary to MonsterHandbook
-* Add tests and refactor Game._ready() function
-* Add dictionary called dungeon which contains the dictionary characters, monsters and items. Maybe store in a separate script.
 
