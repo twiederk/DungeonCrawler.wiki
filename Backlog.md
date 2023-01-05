@@ -3,14 +3,10 @@
 * Get treasure when monster is killed (UF)
 
 # Features
-* Share on discord
 * Write down coding patterns in Godot
-* Can GameSystem be a Reference instead of an Object?
 * Create ItemCatalog to provide items like the MonsterDictionary
 * Support different items (accessory, armor, boot, drops, food, glove, helmet, material, pill, potion, quest, ring, shield, skill, weapon)
-* Rename MonsterDictionary to MonsterHandbook
 * Add tests and refactor Game._ready() function
-* Add dictionary called dungeon which contains the dictionary characters, monsters and items. Maybe store in a separate script.
 * Fix Idle animation
 * Create Character manual/dictionary reading data from Resource class/text file
 * Load monster for MonsterDictionary from Resource class/text file
@@ -18,8 +14,6 @@
 * Load dungeon from Resource class/text file
   * How to handle resources?
 * Add idle animation to characters
-* Add counting of movement steps of character
-* Add turn handling. End turn of character after movement and action is performed and switch to next character
 * Show direction the player is facing
   * Play animation for different directions
 * Implement hand-to-hand fight between character and monster
@@ -30,7 +24,6 @@
 * Add fog of war
 * Refactor directory structure of assets, everything in World seems to general for larger game
 * Define features of MVP
-* The game must end (Level completed)
 * Use constants for directions: const NORTH = Vector2(0, -STEP), const SOUTH = Vector2(0, STEP), const EAST = Vector2(STEP, 0), const WEST = Vector2(-STEP, 0)
 * Draw Hero Quest playground with TileMap
 * Add Belvador as Character
