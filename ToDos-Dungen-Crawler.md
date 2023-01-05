@@ -8,9 +8,9 @@
 
 
 ## Technical
-* Can GameSystem be a Reference instead of an Object?
-* Add Suffix to scripts extending a sub class of Node
+* [DONE] GameSystem extends Reference instead of Object
 * Rename MonsterDictionary to MonsterHandbook
+* Add Suffix to scripts extending a sub class of Node
 * Add dictionary called dungeon which contains the dictionary characters, monsters and items. Maybe store in a separate script.
 
 
