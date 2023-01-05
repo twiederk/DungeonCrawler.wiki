@@ -15,11 +15,9 @@
 # To-Dos
 * write tests for picking up and item
   * GameInit.create_items
-  * Item._on_Item_body_entered
   * Character._onItem_got_picked_up
 * character should gain gold
 * place more gold items in the dungeon
-* rename signal got_hurt to hurt
 
 
 
