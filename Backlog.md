@@ -3,6 +3,14 @@
 * Get treasure when monster is killed (UF)
 
 # Features
+* Share on discord
+* Write down coding patterns in Godot
+* Can GameSystem be a Reference instead of an Object?
+* Create ItemCatalog to provide items like the MonsterDictionary
+* Support different items (accessory, armor, boot, drops, food, glove, helmet, material, pill, potion, quest, ring, shield, skill, weapon)
+* Rename MonsterDictionary to MonsterHandbook
+* Add tests and refactor Game._ready() function
+* Add dictionary called dungeon which contains the dictionary characters, monsters and items. Maybe store in a separate script.
 * Fix Idle animation
 * Create Character manual/dictionary reading data from Resource class/text file
 * Load monster for MonsterDictionary from Resource class/text file
@@ -40,7 +48,8 @@
 # Assets from Humble Bundles
 * C:\Daten\projects\HumbleBundles\7soulsrpggraphics_dungeontileset.zip
 * C:\Daten\projects\HumbleBundles\segel2dcharactersbundle.zip
-* Improve overview with pixel size, screenshots and more
+* Check Assets from Humble Bundles for treasure and furniture (stairs)
+  * Create overview of asset sets to show what they contain
 
 
 
