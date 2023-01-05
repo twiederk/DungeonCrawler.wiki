@@ -92,7 +92,7 @@ Inventory extends Reference -> Inventory
 - var _gold: int = 0
 * => Domain entry
 
-MonsterManual extends Reference -> Monstermanual
+MonsterManual extends Reference -> MonsterManual
 - var _dictionary: Dictionary = {}
 * => Domain entry
 
@@ -102,7 +102,6 @@ MonsterManual extends Reference -> Monstermanual
   * Character extends KinematicBody2D -> CharacterBody2D
   * Monster extends KinematicBody2D -> MonsterBody2D
   * Item extends Area2D -> Item2D
-
 
 
 
@@ -119,4 +118,5 @@ MonsterManual extends Reference -> Monstermanual
   * World holds data and method about the whole game
   * Level holds data and methods belonging to each level
   * GameInit becomes LevelInit
+* Create Script Item extends Reference. ItemArea2D becomes Composite with reference to Item holding gold variable.
 
