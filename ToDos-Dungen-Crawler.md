@@ -101,7 +101,7 @@ MonsterManual extends Reference -> MonsterManual
 * Rename 
   * Character extends KinematicBody2D -> CharacterBody2D
   * Monster extends KinematicBody2D -> MonsterBody2D
-  * Item extends Area2D -> Item2D
+  * Item extends Area2D -> ItemArea2D
 
 
 
