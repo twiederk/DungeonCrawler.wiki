@@ -29,6 +29,7 @@
 
 # Ideas
 * Write down coding patterns in Godot
+* Can GameSystem be a Reference instead of an Object?
 * Check Assets from Humble Bundles for treasure and furniture (stairs)
   * Create overview of asset sets to show what they contain
 * Create ItemCatalog to provide items like the MonsterDictionary
