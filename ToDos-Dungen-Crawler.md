@@ -102,10 +102,7 @@ MonsterManual extends Reference -> Monstermanual
   * Character extends KinematicBody2D -> CharacterBody2D
   * Monster extends KinematicBody2D -> MonsterBody2D
   * Item extends Area2D -> Item2D
-* Maybe Game can be devided into Script of World and (new) Level.
-  * World holds data and method about the whole game
-  * Level holds data and methods belonging to each level
-  * GameInit becomes LevelInit
+
 
 
 
@@ -118,4 +115,8 @@ MonsterManual extends Reference -> Monstermanual
 
 
 # Ideas
+* Maybe Game can be devided into Script of World and (new) Level.
+  * World holds data and method about the whole game
+  * Level holds data and methods belonging to each level
+  * GameInit becomes LevelInit
 
