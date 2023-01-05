@@ -1,6 +1,6 @@
 * all code committed to VCS
 * Tests:
-  * Passing: 31
+  * Passing: 39
   * Orphans: 0
   * Warning: 0
 * Godot debugger warnings: 0
