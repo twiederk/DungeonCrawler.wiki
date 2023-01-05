@@ -1,8 +1,7 @@
 # Requirements
 ## Business
-* Add treasure to dungeon (UF)
+* [DONE] Add treasure to dungeon (UF)
 * [DONE] Highlight the current character
-* Share on discord
 
 
 ## Technical
@@ -13,9 +12,7 @@
 
 
 # To-Dos
-* character should gain gold
-  * Character._onItem_got_picked_up
-* place more gold items in the dungeon
+* DoD
 
 
 
@@ -28,6 +25,7 @@
 
 
 # Ideas
+* Share on discord
 * Write down coding patterns in Godot
 * Can GameSystem be a Reference instead of an Object?
 * Check Assets from Humble Bundles for treasure and furniture (stairs)
