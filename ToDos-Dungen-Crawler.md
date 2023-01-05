@@ -19,6 +19,7 @@
   * Character._onItem_got_picked_up
 * character should gain gold
 * place more gold items in the dungeon
+* rename signal got_hurt to hurt
 
 
 
