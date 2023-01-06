@@ -16,7 +16,8 @@
 
 
 # To-Dos
-
+* Add a second item (material) with different number of gold
+* Add a weapon to which does more damage
 
 
 # Know-How
