@@ -13,6 +13,10 @@
 
 
 # To-Dos
+* move add_child(monster) to GameInit.createMonsters
+* add items to const dungeon and implement GameInit.createItems accordingly
+* set level_complete dynamically
+* add level_complete to const dungeon
 
 
 
