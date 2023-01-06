@@ -26,6 +26,8 @@
   * [Gut: Mocking Input and Double Jumping](https://www.youtube.com/watch?v=cRKppa9R7ZQ)
 * [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
 * [Godot scenes and scripts are classes](https://docs.godotengine.org/en/stable/getting_started/workflow/best_practices/what_are_godot_classes.html)
+* How to build for target plattform?
+
 
 
 # Ideas
@@ -34,4 +36,5 @@
   * Level holds data and methods belonging to each level
   * GameInit becomes LevelInit
 * Create Script Item extends Reference. ItemArea2D becomes Composite with reference to Item holding gold variable.
+* Publish release with every version. Add this point to DoD
 
