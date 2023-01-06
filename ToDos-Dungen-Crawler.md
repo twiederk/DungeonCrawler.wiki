@@ -23,15 +23,5 @@ DoD
 
 
 # Ideas
-* Maybe Game can be devided into Script of World and (new) Level.
-  * World holds data and method about the whole game
-  * Level holds data and methods belonging to each level
-  * GameInit becomes LevelInit
-* Create Script Item extends Reference. ItemArea2D becomes Composite with reference to Item holding gold variable.
-* Publish release with every version. Add this point to DoD
-* Move Fonts, Audio dir in Assets dir. Create dir for Images
-* Add counting of movement steps of character
-* Add turn handling. End turn of character after movement and action is performed and switch to next character
-* Share on discord
-* frame_coords of items should be human readable like Item.GOLD, instead of Vector(2, 30)
+
 
