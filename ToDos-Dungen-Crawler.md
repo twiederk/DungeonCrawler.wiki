@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* The game must end (Level completed)
+* [DONE] The game must end (Level completed)
 
 
 
@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Add tests for _on_Event_level_complete
 
 
 
