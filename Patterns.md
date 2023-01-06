@@ -1,0 +1,2 @@
+* [Five Must Have Code Patterns for Your Godot Game](https://www.youtube.com/watch?v=oIrvZDDWxhU) (Subclass sandbox, Command (Data clump), Feature tags, Fluent interface, State machine)
+* [5 INVALUABLE Godot Code Patterns](https://www.youtube.com/watch?v=UuEqUN98uZo) (Asynchronous Callbacks, Global Signal Bus, Object Pooling, Nodes as Components (get_parent, owner), Representing Game Data (Resource, Tables)
