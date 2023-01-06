@@ -8,14 +8,12 @@
 * [DONE] GameSystem extends Reference instead of Object
 * [DONE] Rename MonsterDictionary to MonsterHandbook
 * [DONE] Add Suffix to scripts extending a sub class of Node
-* Add dictionary called dungeon which contains the dictionary characters, monsters and items. Maybe store in a separate script.
+* [DONE] Add dictionary called dungeon which contains the dictionary characters, monsters and items.
 
 
 
 # To-Dos
-* set level_complete dynamically
-* add level_complete to const dungeon
-
+DoD
 
 
 # Know-How
