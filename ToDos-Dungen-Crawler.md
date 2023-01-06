@@ -38,4 +38,5 @@ DoD
 * Add counting of movement steps of character
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
 * Share on discord
+* frame_coords of items should be human readable like Item.GOLD, instead of Vector(2, 30)
 
