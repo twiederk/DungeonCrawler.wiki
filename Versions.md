@@ -1,3 +1,9 @@
+# Version 0.12.0 (06.01.2023)
+* Added level complete with HUD
+* Added dungeon dictionary
+* Restructured and renamed scenes, scripts and assets
+
+
 # Version 0.11.0 (05.01.2023)
 * Added HighlightSape
 * Added Inventory and Item
