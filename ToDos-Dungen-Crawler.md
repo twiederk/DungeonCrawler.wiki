@@ -21,8 +21,6 @@
 
 
 # Know-How
-* [Five Must Have Code Patterns for Your Godot Game](https://www.youtube.com/watch?v=oIrvZDDWxhU) (Subclass sandbox, Command (Data clump), Feature tags, Fluent interface, State machine)
-* [5 INVALUABLE Godot Code Patterns](https://www.youtube.com/watch?v=UuEqUN98uZo) (Asynchronous Callbacks, Global Signal Bus, Object Pooling, Nodes as Components (get_parent, owner), Representing Game Data (Resource, Tables)
 * Watch videos of [GUT: Butch Teaches Typing](https://www.youtube.com/@butchteachestyping6796)
   * [Gut: Mocking Input and Double Jumping](https://www.youtube.com/watch?v=cRKppa9R7ZQ)
 * [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
