@@ -16,6 +16,9 @@
 
 
 # To-Dos
+* The game must end (Level completed)
+  * Create HUD to display "Level completed", the collected gold and the a Start button to start the level again
+  * https://docs.godotengine.org/en/stable/getting_started/first_2d_game/06.heads_up_display.html
 
 
 
