@@ -1,9 +1,6 @@
 # Requirements
 ## Business
 * The game must end (Level completed)
-* Add counting of movement steps of character
-* Add turn handling. End turn of character after movement and action is performed and switch to next character
-* Share on discord
 
 
 
@@ -16,9 +13,7 @@
 
 
 # To-Dos
-* The game must end (Level completed)
-  * Create HUD to display "Level completed", the collected gold and the a Start button to start the level again
-  * https://docs.godotengine.org/en/stable/getting_started/first_2d_game/06.heads_up_display.html
+* Add tests for _on_Event_level_complete
 
 
 
@@ -41,4 +36,7 @@
 * Create Script Item extends Reference. ItemArea2D becomes Composite with reference to Item holding gold variable.
 * Publish release with every version. Add this point to DoD
 * Move Fonts, Audio dir in Assets dir. Create dir for Images
+* Add counting of movement steps of character
+* Add turn handling. End turn of character after movement and action is performed and switch to next character
+* Share on discord
 
