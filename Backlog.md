@@ -1,16 +1,10 @@
 # User Features
-* Add more content (furniture) to dungeon (UF)
 * Get treasure when monster is killed (UF)
 
 # Features
-* Share on discord
+* Game should stop when level is completed
 * Add counting of movement steps of character
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
-* Create Script Item extends Reference. ItemArea2D becomes Composite with reference to Item holding gold variable.
-* Move Fonts, Audio dir in Assets dir. Create dir for Images
-* frame_coords of items should be human readable like Item.GOLD, instead of Vector(2, 30)
-* Write down coding patterns in Godot
-* Create ItemCatalog to provide items like the MonsterDictionary
 * Support different items (accessory, armor, boot, drops, food, glove, helmet, material, pill, potion, quest, ring, shield, skill, weapon)
 * Add tests and refactor Game._ready() function
 * Fix Idle animation
@@ -33,7 +27,6 @@
 * Allow fight between Linda & Leon against golem
 * Add level 2
 * Add fog of war
-* Refactor directory structure of assets, everything in World seems to general for larger game
 * Define features of MVP
 * Draw Hero Quest playground with TileMap
 * Add Belvador as Character
@@ -53,6 +46,3 @@
 * C:\Daten\projects\HumbleBundles\segel2dcharactersbundle.zip
 * Check Assets from Humble Bundles for treasure and furniture (stairs)
   * Create overview of asset sets to show what they contain
-
-
-
