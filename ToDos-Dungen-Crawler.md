@@ -25,6 +25,7 @@
 * Watch videos of [GUT: Butch Teaches Typing](https://www.youtube.com/@butchteachestyping6796)
   * [Gut: Mocking Input and Double Jumping](https://www.youtube.com/watch?v=cRKppa9R7ZQ)
 * [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
+* [Godot scenes and scripts are classes](https://docs.godotengine.org/en/stable/getting_started/workflow/best_practices/what_are_godot_classes.html)
 
 
 # Ideas
