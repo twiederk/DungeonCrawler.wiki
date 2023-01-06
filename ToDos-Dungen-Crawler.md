@@ -37,4 +37,5 @@
   * GameInit becomes LevelInit
 * Create Script Item extends Reference. ItemArea2D becomes Composite with reference to Item holding gold variable.
 * Publish release with every version. Add this point to DoD
+* Move Fonts, Audio dir in Assets dir. Create dir for Images
 
