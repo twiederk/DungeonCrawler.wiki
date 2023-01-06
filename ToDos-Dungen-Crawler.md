@@ -1,14 +1,9 @@
 # Requirements
 ## Business
-* [DONE] The game must end (Level completed)
 
 
 
 ## Technical
-* [DONE] GameSystem extends Reference instead of Object
-* [DONE] Rename MonsterDictionary to MonsterHandbook
-* [DONE] Add Suffix to scripts extending a sub class of Node
-* [DONE] Add dictionary called dungeon which contains the dictionary characters, monsters and items.
 
 
 
