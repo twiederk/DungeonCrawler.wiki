@@ -16,6 +16,7 @@
 
 
 # To-Dos
+* CHECK: Import options of Icons.png
 * Add a second item (material) with different number of gold
 * Add a weapon to which does more damage
 
