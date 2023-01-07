@@ -32,6 +32,7 @@
 * Define features of MVP
 * Draw Hero Quest playground with TileMap
 * Add Belvador as Character
+* Update image in README.md
 
 # Get feedback
 * Discord channels
