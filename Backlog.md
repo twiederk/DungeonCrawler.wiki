@@ -1,8 +1,10 @@
 # User Features
 * Get treasure when monster is killed (UF)
+* Replace Goblins with bad
 
 # Features
 * Game should stop when level is completed
+* Add idle animation to all monsters
 * Add counting of movement steps of character
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
 * Support different items (accessory, armor, boot, drops, food, glove, helmet, material, pill, potion, quest, ring, shield, skill, weapon)
