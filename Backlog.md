@@ -33,6 +33,7 @@
 * Draw Hero Quest playground with TileMap
 * Add Belvador as Character
 * Update image in README.md
+* Use movement using RayTracing Node (see [Godot 3.0: Inheritance](https://www.youtube.com/watch?v=Z0w9Jviq57c&t=951s))
 
 # Get feedback
 * Discord channels
