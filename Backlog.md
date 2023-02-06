@@ -3,6 +3,7 @@
 * Replace Goblins with bad
 
 # Features
+* Search: `ultima 4 tileset`
 * Game should stop when level is completed
 * Add idle animation to all monsters
 * Add counting of movement steps of character
