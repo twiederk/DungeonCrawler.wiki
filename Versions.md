@@ -1,3 +1,7 @@
+# Version 0.13.0 (10.02.2023)
+*  Moved all resources to Assets directory
+
+
 # Version 0.12.0 (06.01.2023)
 * Added level complete with HUD
 * Added dungeon dictionary
