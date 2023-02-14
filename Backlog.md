@@ -4,6 +4,9 @@
 
 
 # Features
+* Create WorldMapScene using ultima 4 tileset ([Game File Hacking](https://jtauber.github.io/game-hacking/ultima4_pc/#shapes))
+* Search: `ultima 4 tileset`
+* Use movement using RayTracing Node (see [Godot 3.0: Inheritance](https://www.youtube.com/watch?v=Z0w9Jviq57c&t=951s))
 * Migrate to Godot 4
 * Restart game
 * Share on discord
@@ -14,7 +17,6 @@
 * Write down coding patterns in Godot
 * Add a second item (material) with different number of gold
 * Add a weapon to which does more damage
-* Search: `ultima 4 tileset`
 * Game should stop when level is completed
 * Add idle animation to all monsters
 * Add counting of movement steps of character
@@ -45,7 +47,6 @@
 * Draw Hero Quest playground with TileMap
 * Add Belvador as Character
 * Update image in README.md
-* Use movement using RayTracing Node (see [Godot 3.0: Inheritance](https://www.youtube.com/watch?v=Z0w9Jviq57c&t=951s))
 
 # Get feedback
 * Discord channels
