@@ -4,13 +4,10 @@
 
 
 ## Technical
-* Analyse ultima 4 world map
 
 
 
 # To-Dos
-* Checkout python project
-* Understand pyhton project
 
 
 
