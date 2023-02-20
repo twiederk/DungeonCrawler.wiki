@@ -8,9 +8,6 @@
 
 
 # To-Dos
-* Load world map
-* place player on world map
-* move player around
 
 
 
