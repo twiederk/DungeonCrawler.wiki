@@ -4,8 +4,9 @@
 
 
 # Features
-* Create WorldMapScene using ultima 4 tileset ([Game File Hacking](https://jtauber.github.io/game-hacking/ultima4_pc/#shapes))
-* Search: `ultima 4 tileset`
+* Add player on ultima world map 
+* Move player on ultima world map
+* Add collision to ultima tileset
 * Use movement using RayTracing Node (see [Godot 3.0: Inheritance](https://www.youtube.com/watch?v=Z0w9Jviq57c&t=951s))
 * Migrate to Godot 4
 * Restart game
