@@ -4,6 +4,8 @@
 
 
 # Features
+* Enter cities on world map
+* Enter battle
 * Migrate to Godot 4
 * Restart game
 * Share on discord
