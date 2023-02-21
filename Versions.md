@@ -1,3 +1,7 @@
+# Version 0.15.0 (21.02.2023)
+* Added player to world map
+
+
 # Version 0.14.0 (20.02.2023)
 * Added Ultima scene and script to load towns and world of Ultima IV
 
