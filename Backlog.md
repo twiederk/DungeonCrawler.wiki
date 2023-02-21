@@ -4,6 +4,7 @@
 
 
 # Features
+* remove unnecessary files in root directory
 * Enter cities on world map
 * Enter battle
 * Migrate to Godot 4
