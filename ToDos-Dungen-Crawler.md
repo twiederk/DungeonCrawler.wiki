@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Add player on ultima world map 
 * [DONE] Move player on ultima world map
-* Add collision to ultima tileset
+* [DONE] Add collision to ultima tileset
 
 
 ## Technical
