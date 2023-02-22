@@ -1,17 +1,15 @@
 # User Features
 * Get treasure when monster is killed (UF)
 * Replace Goblins with bat (UF)
+* Add more content (furniture) to dungeon (UF)
 
 
 # Features
-* Create own world map from Neckartal
-* Remove unnecessary files in root directory
 * Enter cities on world map
 * Enter battle
 * Migrate to Godot 4
 * Restart game
 * Share on discord
-* Add more content (furniture) to dungeon (UF)
 * Create Script Item extends Reference. ItemArea2D becomes Composite with reference to Item holding gold variable.
 * frame_coords of items should be human readable like Item.GOLD, instead of Vector(2, 30)
 * Create ItemCatalog to provide items like the MonsterDictionary
