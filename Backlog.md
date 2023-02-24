@@ -5,7 +5,6 @@
 
 
 # Features
-* Create own world map from Neckartal
 * Enter cities on world map
 * Enter battle
 * Fix HUD font and layout after migration to Godot 4
