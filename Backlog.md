@@ -5,9 +5,10 @@
 
 
 # Features
+* Remove unnecessary files in root directory
+* Create own world map from Neckartal
 * Enter cities on world map
 * Enter battle
-* Migrate to Godot 4
 * Restart game
 * Share on discord
 * Create Script Item extends Reference. ItemArea2D becomes Composite with reference to Item holding gold variable.
