@@ -25,8 +25,7 @@
     * player is placed below castle of lord british
     * move player with arrow keys
     * movement blocked by water and mountains
-* Backup source directory (godot3 -> godot4)
-* DoR
+* DESKTOP: Backup source directory (godot3 -> godot4)
 * Rename CharacterBody2D scene and script to CharacterBody
 * Open project with Godot 4
 * Check output of debugger
