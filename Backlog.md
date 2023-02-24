@@ -5,7 +5,7 @@
 
 
 # Features
-* Remove unnecessary files in root directory
+* HUD font and layout
 * Create own world map from Neckartal
 * Enter cities on world map
 * Enter battle
@@ -57,6 +57,24 @@
 * Equip characters with items
 * Move around and explore dungeons
 * Turn based combat
+
+* Manual test
+  * Main scene (F5)
+    * move player with arror keys
+    * movement blocked by walls, enemies and other player
+    * pick up gold bars
+    * switch to next player by pressing N-key
+    * attacking enemies by pressing space
+      * sound is playing
+      * hit with damage and missing is displayed in console
+      * killed enemie is removed from game
+    * move on blue diamons => Level Completed screen is displayed
+  * Ultima scene (F6)
+    * world map is loaded
+    * player is placed below castle of lord british
+    * move player with arrow keys
+    * movement blocked by water and mountains
+
 
 # Assets from Humble Bundles
 * C:\Daten\projects\HumbleBundles\7soulsrpggraphics_dungeontileset.zip
