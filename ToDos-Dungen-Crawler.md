@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Migrate to Godot 4
+* [DONE] Migrate to Godot 4
 
 
 
@@ -9,6 +9,15 @@
 
 
 # To-Dos
+* DESKTOP: Backup source directory (godot3 -> godot4)
+
+
+
+# Know-How
+* [Upgrading from Godot 3 to Godot 4](https://docs.godotengine.org/en/latest/tutorials/migrating/upgrading_to_godot_4.html)
+
+
+# Ideas
 * Manual test
   * Main scene (F5)
     * move player with arror keys
@@ -25,15 +34,5 @@
     * player is placed below castle of lord british
     * move player with arrow keys
     * movement blocked by water and mountains
-* DESKTOP: Backup source directory (godot3 -> godot4)
-* Complete dungeon with tilemap
 * HUD font and layout
-
-
-
-# Know-How
-* [Upgrading from Godot 3 to Godot 4¶](https://docs.godotengine.org/en/latest/tutorials/migrating/upgrading_to_godot_4.html)
-
-
-# Ideas
 
