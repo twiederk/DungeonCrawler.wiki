@@ -26,14 +26,9 @@
     * move player with arrow keys
     * movement blocked by water and mountains
 * DESKTOP: Backup source directory (godot3 -> godot4)
-* [DONE] Rename CharacterBody2D scene and script to CharacterBody
-* [DONE] Rename World to Combat
-* Open project with Godot 4
-* Check output of debugger
-* Run game
-  * Main scene (F5)
-  * Ultima scene (F6)
-
+* Complete dungeon with tilemap
+* HUD font and layout
+* Fix gut
 
 
 # Know-How
