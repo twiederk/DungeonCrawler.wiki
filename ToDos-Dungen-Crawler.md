@@ -27,7 +27,7 @@
     * movement blocked by water and mountains
 * DESKTOP: Backup source directory (godot3 -> godot4)
 * Rename CharacterBody2D scene and script to CharacterBody
-* Rename World to Battle
+* Rename World to Combat
 * Open project with Godot 4
 * Check output of debugger
 * Run game
