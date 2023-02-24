@@ -1,3 +1,6 @@
+# Verson 0.16.0 (24.02.2023)
+* Migrated to Godot 4
+
 # Version 0.15.0 (21.02.2023)
 * Added player to world map
 
