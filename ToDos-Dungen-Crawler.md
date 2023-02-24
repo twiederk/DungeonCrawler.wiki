@@ -28,19 +28,6 @@
 * DESKTOP: Backup source directory (godot3 -> godot4)
 * Complete dungeon with tilemap
 * HUD font and layout
-* Fix gut
-*** Run Summary ***
-All tests passed
-
-Totals
-Scripts:          10
-Passing tests     45
-Failing tests     0
-Risky tests       0
-Pending:          0
-Asserts:          89 of 89 passed
-
-45 passed 0 failed.  Tests finished in 0.7s
 
 
 
