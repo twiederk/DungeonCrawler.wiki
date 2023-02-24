@@ -1,6 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Migrate to Godot 4
 
 
 
@@ -18,21 +17,5 @@
 
 
 # Ideas
-* Manual test
-  * Main scene (F5)
-    * move player with arror keys
-    * movement blocked by walls, enemies and other player
-    * pick up gold bars
-    * switch to next player by pressing N-key
-    * attacking enemies by pressing space
-      * sound is playing
-      * hit with damage and missing is displayed in console
-      * killed enemie is removed from game
-    * move on blue diamons => Level Completed screen is displayed
-  * Ultima scene (F6)
-    * world map is loaded
-    * player is placed below castle of lord british
-    * move player with arrow keys
-    * movement blocked by water and mountains
-* HUD font and layout
+
 
