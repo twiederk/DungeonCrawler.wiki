@@ -9,7 +9,7 @@
 
 
 # To-Dos
-* document manual test
+* Manual test
   * Main scene (F5)
     * move player with arror keys
     * movement blocked by walls, enemies and other player
@@ -26,8 +26,8 @@
     * move player with arrow keys
     * movement blocked by water and mountains
 * DESKTOP: Backup source directory (godot3 -> godot4)
-* Rename CharacterBody2D scene and script to CharacterBody
-* Rename World to Combat
+* [DONE] Rename CharacterBody2D scene and script to CharacterBody
+* [DONE] Rename World to Combat
 * Open project with Godot 4
 * Check output of debugger
 * Run game
