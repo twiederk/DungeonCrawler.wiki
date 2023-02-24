@@ -44,22 +44,6 @@
 * Add level 2
 * Add fog of war
 * Define features of MVP
-* Draw Hero Quest playground with TileMap
 * Add Belvador as Character
 * Update image in README.md
 
-# Get feedback
-* Discord channels
-* Kids
-
-# Play adventure
-* Create party of characters
-* Equip characters with items
-* Move around and explore dungeons
-* Turn based combat
-
-# Assets from Humble Bundles
-* C:\Daten\projects\HumbleBundles\7soulsrpggraphics_dungeontileset.zip
-* C:\Daten\projects\HumbleBundles\segel2dcharactersbundle.zip
-* Check Assets from Humble Bundles for treasure and furniture (stairs)
-  * Create overview of asset sets to show what they contain
