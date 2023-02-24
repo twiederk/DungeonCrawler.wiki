@@ -5,10 +5,10 @@
 
 
 # Features
-* HUD font and layout
 * Create own world map from Neckartal
 * Enter cities on world map
 * Enter battle
+* Fix HUD font and layout after migration to Godot 4
 * Restart game
 * Share on discord
 * Create Script Item extends Reference. ItemArea2D becomes Composite with reference to Item holding gold variable.
@@ -17,7 +17,6 @@
 * Write down coding patterns in Godot
 * Add a second item (material) with different number of gold
 * Add a weapon to which does more damage
-* Game should stop when level is completed
 * Add idle animation to all monsters
 * Add counting of movement steps of character
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
