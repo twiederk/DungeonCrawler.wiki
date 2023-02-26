@@ -19,6 +19,9 @@
 
 
 # Game
+* Remove unused resources
+  * Battle
+  * Ultima
 * Add a weapon to which does more damage
 * Add level 2
 * Update image in README.md
