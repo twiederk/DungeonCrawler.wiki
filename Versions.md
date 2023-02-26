@@ -1,3 +1,9 @@
+# Version 0.18.0 (26.02.2023)
+* Added entering of locations
+* Added Hirschhorn castle
+* Added Kobold cave
+
+
 # Version 0.17.0 (26.02.2023)
 * Added Neckartal map
 
