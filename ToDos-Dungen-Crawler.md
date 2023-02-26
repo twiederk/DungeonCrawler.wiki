@@ -13,7 +13,7 @@
 
 
 # Know-How
-
+* Add transparent background to avatar
 
 
 # Ideas
