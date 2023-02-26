@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Enter cities on world map
+* [DONE] Enter cities on world map
 
 
 
