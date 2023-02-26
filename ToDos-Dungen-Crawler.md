@@ -1,6 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Enter cities on world map
 
 
 
@@ -17,6 +16,3 @@
 
 
 # Ideas
-* Add transparent background to avatar
-
-
