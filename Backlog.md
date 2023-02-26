@@ -1,8 +1,17 @@
-# User Features
+# User Feedback
 
 
 # World
 * Enter battle
+* Hirschhorn castle
+  * get quests
+  * get healing
+* Hirschhorn village
+  * get weapons and armor
+* Kobold cave
+  * first adventure
+  * first battle
+* Add transparent background to avatar
 
 
 # Battle
