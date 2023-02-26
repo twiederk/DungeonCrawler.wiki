@@ -1,9 +1,5 @@
 * all code committed to VCS
-* Tests:
-  * Passing: 36
-  * Orphans: 0
-  * Warning: 0
-* Godot debugger warnings: 0
+* Tests: 36
 * squashed to one commit
 * merged into main branch
 * released version from main branch
