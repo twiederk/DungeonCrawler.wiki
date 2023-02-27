@@ -1,7 +1,5 @@
-# User Feedback
-
-
 # World
+* Remove defeated encounter from map and set PlayerStats.start_position accordingly
 * Hirschhorn castle
   * get quests
   * get healing
@@ -13,7 +11,14 @@
 * Add transparent background to avatar
 
 
-# Battle
+# Dungeon
+* Create dwarfen mine as dungeon containing encounters with monsters and treasure
+* Add fog of war to dungoens 
+
+
+# Combat
+* Decide to use sprites from Ultima or from modern tileset
+* Refactor movement of charater from move_and_collide to Ray_Cast
 * Display damage done by character
 * Show direction the player is facing
   * Play animation for different directions
@@ -27,6 +32,7 @@
 
 
 # Game
+* Save Ultima code by extrancting it to own project
 * Remove unused resources
   * Battle
   * Ultima
