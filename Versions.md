@@ -1,3 +1,7 @@
+# Version 0.19.0 (27.02.2023)
+Added Encounter scene to enter combat
+
+
 # Version 0.18.0 (26.02.2023)
 * Added entering of locations
 * Added Hirschhorn castle
