@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Enter combat
+* [DONE] Enter combat
 
 
 
@@ -17,3 +17,6 @@
 
 
 # Ideas
+* Decide to use sprites from Ultima or from modern tileset
+* Remove defeated encounter from map and set PlayerStats.start_position accordingly
+* Refactor movement of charater from move_and_collide to Ray_Cast
