@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Enter battle
+* Enter combat
 
 
 
