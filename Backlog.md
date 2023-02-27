@@ -2,7 +2,6 @@
 
 
 # World
-* Enter battle
 * Hirschhorn castle
   * get quests
   * get healing
