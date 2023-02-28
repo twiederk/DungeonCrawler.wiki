@@ -1,3 +1,8 @@
+# Version 1.0.0 (28.02.2023)
+* Added sprites from Ultima to combat
+* Refactored movement of charater from move_and_collide to Ray_Cast
+
+
 # Version 0.19.0 (27.02.2023)
 Added Encounter scene to enter combat
 
