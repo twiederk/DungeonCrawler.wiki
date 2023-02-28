@@ -13,6 +13,7 @@
 # To-Dos
 * Replace Goblin 32x32 sprites with Skeleton 16x16 sprites
 * Use better background for combat
+* Rename class_name Game => Combat, GameInit, GameSystem?
 
 
 
