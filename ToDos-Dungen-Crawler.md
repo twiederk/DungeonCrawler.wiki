@@ -2,7 +2,6 @@
 ## Business
 * [DONE] Refactor movement of charater from move_and_collide to Ray_Cast
 * [DONE] Use Ultima sprites in combat
-* Remove defeated encounter from map and set PlayerStats.start_position accordingly
 
 
 
@@ -11,7 +10,6 @@
 
 
 # To-Dos
-* Rename class_name Game => Combat, GameSystem?
 
 
 
@@ -21,3 +19,4 @@
 
 # Ideas
 * Improve hightlight shape in combat
+* Remove defeated encounter from map and set PlayerStats.start_position accordingly
