@@ -22,3 +22,4 @@
 
 
 # Ideas
+* Improve hightlight shape in combat
