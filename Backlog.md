@@ -36,8 +36,6 @@
 
 
 # Game
-* Create application icon
-* Remove Ultima scenes, scripts and resources
 * Add a weapon to which does more damage
 * Add level 2
 * Update image in README.md
