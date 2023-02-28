@@ -37,7 +37,7 @@
 
 # Game
 * Create application icon
-* Save Ultima code by extrancting it to own project
+* Remove Ultima scenes, scripts and resources
 * Add a weapon to which does more damage
 * Add level 2
 * Update image in README.md
