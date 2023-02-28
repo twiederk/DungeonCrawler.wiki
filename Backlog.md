@@ -1,8 +1,3 @@
-* Refactor movement of charater from move_and_collide to Ray_Cast
-* Remove defeated encounter from map and set PlayerStats.start_position accordingly
-* Decide to use sprites from Ultima or from modern tileset
-
-
 # World
 * Hirschhorn castle
   * Add throne room with Lord of Hirschhorn (quests)
