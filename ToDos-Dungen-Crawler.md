@@ -11,9 +11,7 @@
 
 
 # To-Dos
-* Use better background for combat
 * Rename class_name Game => Combat, GameInit, GameSystem?
-* Use proper size for items
 
 
 
