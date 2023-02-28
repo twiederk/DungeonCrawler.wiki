@@ -21,6 +21,8 @@
 
 
 # Combat
+* Improve hightlight shape in combat
+* Remove defeated encounter from map and set PlayerStats.start_position accordingly
 * Display damage done by character
 * Show direction the player is facing
   * Play animation for different directions
@@ -34,10 +36,8 @@
 
 
 # Game
+* Create application icon
 * Save Ultima code by extrancting it to own project
-* Remove unused resources
-  * Battle
-  * Ultima
 * Add a weapon to which does more damage
 * Add level 2
 * Update image in README.md
