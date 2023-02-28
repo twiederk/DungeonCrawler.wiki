@@ -11,7 +11,7 @@
 
 
 # To-Dos
-* Rename class_name Game => Combat, GameInit, GameSystem?
+* Rename class_name Game => Combat, GameSystem?
 
 
 
