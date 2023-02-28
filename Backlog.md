@@ -1,8 +1,17 @@
-# World
+* Refactor movement of charater from move_and_collide to Ray_Cast
 * Remove defeated encounter from map and set PlayerStats.start_position accordingly
+* Decide to use sprites from Ultima or from modern tileset
+
+
+# World
 * Hirschhorn castle
-  * get quests
-  * get healing
+  * Add throne room with Lord of Hirschhorn (quests)
+  * Add stable with horses
+  * Add priest (healing)
+  * Add hunter
+  * Add dwarf (master of coin)
+  * Add 2nd floor with room of Linda and Leon
+  * Add cellar with dungeon
 * Hirschhorn village
   * get weapons and armor
 * Kobold cave
@@ -17,8 +26,6 @@
 
 
 # Combat
-* Decide to use sprites from Ultima or from modern tileset
-* Refactor movement of charater from move_and_collide to Ray_Cast
 * Display damage done by character
 * Show direction the player is facing
   * Play animation for different directions
