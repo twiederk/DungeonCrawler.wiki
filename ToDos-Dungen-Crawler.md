@@ -1,7 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Refactor movement of charater from move_and_collide to Ray_Cast
-* [DONE] Use Ultima sprites in combat
 
 
 
