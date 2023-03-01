@@ -1,3 +1,8 @@
+# Version 1.1.0 (01.03.2023)
+* Added end combat when last monster dies
+* Added application icon Removed Ultima resources
+
+
 # Version 1.0.0 (28.02.2023)
 * Added sprites from Ultima to combat
 * Refactored movement of charater from move_and_collide to Ray_Cast
