@@ -20,3 +20,4 @@
 
 
 # Ideas
+* Refactor or remove test in test_Combat, test_CombatInit and test_GameSystem
