@@ -12,7 +12,8 @@
 
 
 # To-Dos
-
+* Have general Map class for world, city and dungeon.
+* They should remove visited nodes in _ready()
 
 
 # Know-How
