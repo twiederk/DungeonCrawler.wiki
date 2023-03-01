@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Update image in README.md
+* [DONE] Update image in README.md
 * Remove defeated encounter from map and set PlayerStats.start_position accordingly
 * Add counting of movement steps of character
 * Add turn handling. End turn of character after movement and action is performed and switch to next character
