@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Create application icon ([Create ico files](https://www.youtube.com/watch?v=fkuZqJCFaog))
+* [DONE] Create application icon
 * [DONE] End combat when enemies are killed
 
 
