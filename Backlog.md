@@ -6,7 +6,7 @@
   * Add hunter
   * Add dwarf (master of coin)
   * Add 2nd floor with room of Linda and Leon
-  * Add cellar with dungeon
+  * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
 * Hirschhorn village
   * get weapons and armor
 * Kobold cave
@@ -22,12 +22,9 @@
 
 # Combat
 * Improve hightlight shape in combat
-* Remove defeated encounter from map and set PlayerStats.start_position accordingly
 * Display damage done by character
 * Show direction the player is facing
   * Play animation for different directions
-* Add counting of movement steps of character
-* Add turn handling. End turn of character after movement and action is performed and switch to next character
 * Implement hand-to-hand fight between character and monster
 * Allow fight between Linda & Leon against golem
 * Handle dead creatures
@@ -38,5 +35,8 @@
 # Game
 * Add a weapon to which does more damage
 * Add level 2
-* Update image in README.md
 * Write down coding patterns in Godot
+
+
+# Technical
+* Refactor or remove test in test_Combat, test_CombatInit and test_GameSystem
