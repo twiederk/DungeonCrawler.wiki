@@ -7,7 +7,7 @@
 
 ## Technical
 * [DONE] Remove Ultima scenes, scripts and resources
-* Remove LevelComplete scene
+* [DONE] Remove LevelComplete scene
 
 
 
