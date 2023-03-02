@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* turning must be possible even if no movement is left
 * Action ends turn of character
 
 
