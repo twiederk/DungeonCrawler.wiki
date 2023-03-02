@@ -13,6 +13,8 @@
 
 # To-Dos
 * Action ends turn of character
+  * Attack must set combat state to DONE
+  * At start of combat round set combat state to READY for all characters
 
 
 
