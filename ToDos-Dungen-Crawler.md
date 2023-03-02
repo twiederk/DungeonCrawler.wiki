@@ -12,8 +12,7 @@
 
 
 # To-Dos
-* Add tests for counting movement steps in Character
-* Add tests to check if the Character has movment steps left to move
+* Set movement for Linde and Leno
 
 
 # Know-How
