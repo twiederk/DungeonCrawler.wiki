@@ -13,6 +13,9 @@
 
 # To-Dos
 * Set movement when new combat round starts
+* turning must be possible even if no movement is left
+* Action ends turn of character
+
 
 
 # Know-How
@@ -21,3 +24,4 @@
 
 # Ideas
 * Game should start in hall of Hirschhorn castle
+* Display hitbox as red rectangle
