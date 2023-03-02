@@ -21,3 +21,4 @@
 
 
 # Ideas
+* Game should start in hall of Hirschhorn castle
