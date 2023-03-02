@@ -25,3 +25,5 @@
 # Ideas
 * Game should start in hall of Hirschhorn castle
 * Display hitbox as red rectangle
+* Rename LevelStats to MapStats
+* Remove load and save from LevelStats
