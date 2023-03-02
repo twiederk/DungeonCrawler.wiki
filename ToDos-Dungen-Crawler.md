@@ -12,7 +12,7 @@
 
 
 # To-Dos
-* Set movement for Linde and Leno
+* Set movement for Linda and Leon
 
 
 # Know-How
