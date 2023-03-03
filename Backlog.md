@@ -21,6 +21,9 @@
 
 
 # Combat
+* Is it possible to use different window ratio in combat (Project Settings -> Display -> Window -> Viewport Width/Height)?
+* Display name of character
+* Add health bar to Character and Monster
 * Improve hightlight shape in combat
 * Display damage done by character
 * Show direction the player is facing
