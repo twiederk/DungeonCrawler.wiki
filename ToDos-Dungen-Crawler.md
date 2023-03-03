@@ -12,7 +12,7 @@
 
 
 # To-Dos
-* Add test_Creature.test_attack
+* [DONE] Add test_Creature.test_attack
 * Add test_Creature.test_start_combat_round
 * fix test_Combat.test_process_combat_state_done
 
