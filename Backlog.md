@@ -37,8 +37,7 @@
 
 # Game
 * Add a weapon to which does more damage
-* Add level 2
-* Write down coding patterns in Godot
+* Add experience points and level advancement 
 
 
 # Technical
@@ -48,3 +47,4 @@
 * Encounter contains array of MonsterResources which is passed to Combat and used by CombatInit.create_monsters
 * Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
   * Add monsters to CombatOrder
+* Write down coding patterns in Godot
