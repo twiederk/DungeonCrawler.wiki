@@ -40,3 +40,8 @@
 
 # Technical
 * Refactor or remove test in test_Combat, test_CombatInit and test_GameSystem
+* Remove getter and setter from Creature
+* Replace MonsterManual with MonsterResource
+* Encounter contains array of MonsterResources which is passed to Combat and used by CombatInit.create_monsters
+* Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
+  * Add monsters to CombatOrder
