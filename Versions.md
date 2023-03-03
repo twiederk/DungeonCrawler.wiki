@@ -1,3 +1,10 @@
+# Version 1.2.0 (03.03.2023)
+* Updated in README.md
+* Added remove of defeated encounter from map
+* Added counting of movement steps of character
+* Added turn handling. End turn of character after action is performed and switch to next character
+
+
 # Version 1.1.0 (01.03.2023)
 * Added end combat when last monster dies
 * Added application icon Removed Ultima resources
