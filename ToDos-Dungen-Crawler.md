@@ -12,9 +12,9 @@
 
 
 # To-Dos
-* Action ends turn of character
-  * Attack must set combat state to DONE
-  * At start of combat round set combat state to READY for all characters
+* Add test_Creature.test_attack
+* Add test_Creature.test_start_combat_round
+* fix test_Combat.test_process_combat_state_done
 
 
 
