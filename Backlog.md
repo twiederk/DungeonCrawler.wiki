@@ -1,4 +1,5 @@
 # World
+* Game should start in hall of Hirschhorn castle
 * Hirschhorn castle
   * Add throne room with Lord of Hirschhorn (quests)
   * Add stable with horses
@@ -21,16 +22,16 @@
 
 
 # Combat
+* Add attack to monsters
+* Add movement to monsters
 * Is it possible to use different window ratio in combat (Project Settings -> Display -> Window -> Viewport Width/Height)?
+* Display hitbox as red rectangle
 * Display name of character
 * Add health bar to Character and Monster
 * Improve hightlight shape in combat
 * Display damage done by character
-* Show direction the player is facing
-  * Play animation for different directions
 * Implement hand-to-hand fight between character and monster
 * Allow fight between Linda & Leon against golem
-* Handle dead creatures
 * Add idle animation to all monsters
 * Add idle animation to characters
 
@@ -41,6 +42,9 @@
 
 
 # Technical
+* Rename LevelStats to MapStats
+* Remove load and save from LevelStats
+* Remove error messages in test_Combat.test_process_combat_state_done(): ERROR: Parameter "p_child" is null.
 * Refactor or remove test in test_Combat, test_CombatInit and test_GameSystem
 * Remove getter and setter from Creature
 * Replace MonsterManual with MonsterResource
