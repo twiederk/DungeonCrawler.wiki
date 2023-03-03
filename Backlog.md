@@ -37,6 +37,7 @@
 
 
 # Game
+* Play sound when player moves
 * Add a weapon to which does more damage
 * Add experience points and level advancement 
 
