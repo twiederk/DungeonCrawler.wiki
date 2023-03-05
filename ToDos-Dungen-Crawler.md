@@ -10,7 +10,12 @@
 
 
 # To-Dos
+* write tests to remove fog from position where player stands
+  * call this method in ready of FogOfWar tile set
+  * call this method every time the player moves
 * Due to moving only in four directions it is easy to determine the tiles which must be highlighted.
+* Rename KoboldCave to DwarfCave
+  * Update location on world map
 
 
 
