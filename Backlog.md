@@ -21,8 +21,7 @@
 
 # Dungeon
 * Use 32x32px in combat or scale = Vector2(2, 2)
-* Create dwarfen mine as dungeon containing encounters with monsters and treasure
-* Add fog of war to dungoens 
+
 
 
 # Combat
