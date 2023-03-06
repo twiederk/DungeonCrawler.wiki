@@ -10,6 +10,10 @@
 
 
 # To-Dos
+* _mirror_vector only mirrors from quadrant IV (+x, +y) to II (-x, -y)
+  * It must also mirror to quadrant I (+x, -y)
+  * It must also mirror to quadrant III (-x, +y)
+  * vectors on mirror axis only mirror once with their positive coordinate
 * write tests to remove clear_to_fog cells from FogOfWar tileset
 * write tests to remove fog from position where player stands
   * call this method in ready of FogOfWar tile set
