@@ -10,6 +10,7 @@
 
 
 # To-Dos
+* write tests to remove clear_to_fog cells from FogOfWar tileset
 * write tests to remove fog from position where player stands
   * call this method in ready of FogOfWar tile set
   * call this method every time the player moves
