@@ -13,6 +13,10 @@
 * write tests to remove fog from position where player stands
   * call this method in ready of FogOfWar tile set
   * call this method every time the player moves
+* remove print statements
+* remove manuall adding two vectors
+  * fog_to_clear.append(Vector2(map_position.x + mirror.x, map_position.y + mirror.y))
+  * fog_to_clear.append(Vector2(map_position.x + light_vector.x, map_position.y + light_vector.y))
 * Due to moving only in four directions it is easy to determine the tiles which must be highlighted.
 * Rename KoboldCave to DwarfCave
   * Update location on world map
