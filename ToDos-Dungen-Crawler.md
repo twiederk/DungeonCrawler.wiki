@@ -10,6 +10,7 @@
 
 
 # To-Dos
+* Use erase_cell
 * _mirror_vector only mirrors from quadrant IV (+x, +y) to II (-x, -y)
   * It must also mirror to quadrant I (+x, -y)
   * It must also mirror to quadrant III (-x, +y)
