@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Add encounters to kobold cave
-* Use 32x32px in combat or scale = Vector2(2, 2)
+* [DONE] Use 32x32px in combat or scale = Vector2(2, 2)
 
 
 
@@ -14,8 +14,6 @@
 
 
 # To-Dos
-* Remove const dungeon from Combat
-  * move characters to player stats
 
 
 
