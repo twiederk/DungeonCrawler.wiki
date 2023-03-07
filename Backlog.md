@@ -15,19 +15,14 @@
   * get weapons and armor
 * Kobold cave
   * Add first adventure
-  * Add encounters
   * Add chest
+  * Set camera limits
 * Add transparent background to avatar
 
 
 # Combat
 * Add attack to monsters
 * Add movement to monsters
-* Is it possible to use different window ratio in combat (Project Settings -> Display -> Window -> Viewport Width/Height)?
-* Display hitbox as red rectangle
-* Display name of character
-* Add health bar to Character and Monster
-* Improve hightlight shape in combat
 * Display damage done by character
 * Add idle animation to all monsters
 * Add idle animation to characters
@@ -43,6 +38,11 @@
 
 
 # Technical
+* Create one single Autoload named GameStats, which combines all Autoloads
+* Create algorithm to place monsters in combat
+* Create algorithm to place characters in combat
+* Remove getter and setter from Creature
+* Remove GameInit.create_items(), Item scene and script?
 * Rename LevelStats to MapStats
 * Remove load and save from LevelStats
 * Remove error messages in test_Combat.test_process_combat_state_done(): ERROR: Parameter "p_child" is null.
