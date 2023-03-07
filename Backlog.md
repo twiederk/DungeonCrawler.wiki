@@ -39,7 +39,8 @@
 # Game
 * Fog of war
   * Left tiles can be displayed in gray
-  * Clear cells only when avatar moves not every _process_physics call
+  * Clear cells only when avatar moves not every _process_physics call 
+    * Avatar can emit a signal when moving
 * Light source can have different radius and duration
 * Play sound when player moves
 * Add a weapon to which does more damage
