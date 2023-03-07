@@ -6,9 +6,9 @@
 
 
 ## Technical
-* [DONE] Encounter contains array of MonsterResources which is passed to Combat and used by CombatInit.create_monsters
+* [DONE] Encounter contains array of MonsterResources
 * [DONE] Replace MonsterManual with MonsterResource
-* Remove const dungeon from Combat 
+* [DONE] Remove const dungeon from Combat 
 * Fog of war: Clear cells only when avatar moves not every _process_physics call (Avatar can emit a signal when moving)
 
 
