@@ -15,7 +15,6 @@
 
 # To-Dos
 * Remove const dungeon from Combat
-  * remove items
   * move characters to player stats
 
 
@@ -29,3 +28,4 @@
 * Create algorithm to place characters in combat
 * Remove getter and setter from Creature
 * Create one single Autoload named GameStats, which combines all Autoloads
+* Remove GameInit.create_items(), Item scene and script?
