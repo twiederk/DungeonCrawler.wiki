@@ -10,12 +10,8 @@
 
 
 # To-Dos
-* Use erase_cell
-* write tests to remove clear_to_fog cells from FogOfWar tileset
 * write tests to remove fog from position where player stands
-  * call this method in ready of FogOfWar tile set
   * call this method every time the player moves
-* remove print statements in FogOfWar
 * remove manuall adding two vectors
   * fog_to_clear.append(Vector2(map_position.x + mirror.x, map_position.y + mirror.y))
   * fog_to_clear.append(Vector2(map_position.x + light_vector.x, map_position.y + light_vector.y))
