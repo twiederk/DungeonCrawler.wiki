@@ -21,7 +21,6 @@
 
 
 # Combat
-* Use 32x32px in combat or scale = Vector2(2, 2)
 * Add attack to monsters
 * Add movement to monsters
 * Is it possible to use different window ratio in combat (Project Settings -> Display -> Window -> Viewport Width/Height)?
@@ -30,8 +29,6 @@
 * Add health bar to Character and Monster
 * Improve hightlight shape in combat
 * Display damage done by character
-* Implement hand-to-hand fight between character and monster
-* Allow fight between Linda & Leon against golem
 * Add idle animation to all monsters
 * Add idle animation to characters
 
@@ -39,8 +36,6 @@
 # Game
 * Fog of war
   * Left tiles can be displayed in gray
-  * Clear cells only when avatar moves not every _process_physics call 
-    * Avatar can emit a signal when moving
 * Light source can have different radius and duration
 * Play sound when player moves
 * Add a weapon to which does more damage
@@ -52,8 +47,5 @@
 * Remove load and save from LevelStats
 * Remove error messages in test_Combat.test_process_combat_state_done(): ERROR: Parameter "p_child" is null.
 * Refactor or remove test in test_Combat, test_CombatInit and test_GameSystem
-* Remove getter and setter from Creature
-* Replace MonsterManual with MonsterResource
-* Encounter contains array of MonsterResources which is passed to Combat and used by CombatInit.create_monsters
 * Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
   * Add monsters to CombatOrder
