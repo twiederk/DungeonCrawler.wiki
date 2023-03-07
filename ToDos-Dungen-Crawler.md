@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add encounters to kobold cave
+* [DONE] Add encounters to kobold cave
 * [DONE] Use 32x32px in combat or scale = Vector2(2, 2)
 
 
@@ -14,6 +14,7 @@
 
 
 # To-Dos
+* Bug: Fog of war is lost after encounter
 
 
 
