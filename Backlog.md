@@ -23,6 +23,8 @@
 # Combat
 * Add attack to monsters
 * Add movement to monsters
+* Display when character hit (red circle abour monster)
+* Display when character missed (yellow circle above monster)
 * Display damage done by character
 * Add idle animation to all monsters
 * Add idle animation to characters
