@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Create dwarfen mine as dungeon containing encounters with monsters and treasure
-* Add fog of war to dungeons 
+* [DONE] Add fog of war to dungeons 
 
 
 
