@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* Draw areas in dungeon which can never be seen in black, that opening tiles with fog of war still show black.
 * Rename KoboldCave to DwarfCave
   * Update location on world map
 
