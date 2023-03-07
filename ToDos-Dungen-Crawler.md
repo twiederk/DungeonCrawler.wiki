@@ -14,7 +14,7 @@
 
 
 # To-Dos
-
+* Combat creates monsters from EncounterStats
 
 
 # Know-How
