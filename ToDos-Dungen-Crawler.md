@@ -10,8 +10,6 @@
 
 
 # To-Dos
-* write tests to remove fog from position where player stands
-  * 
 * remove manuall adding two vectors
   * fog_to_clear.append(Vector2(map_position.x + mirror.x, map_position.y + mirror.y))
   * fog_to_clear.append(Vector2(map_position.x + light_vector.x, map_position.y + light_vector.y))
