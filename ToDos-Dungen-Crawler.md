@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* Create dwarfen mine as dungeon containing encounters with monsters and treasure
-* [DONE] Add fog of war to dungeons 
+* [DONE] Add tunnels and rooms to kobold cave
+* [DONE] Add fog of war to kobold cave
 
 
 
@@ -10,8 +10,6 @@
 
 
 # To-Dos
-* Rename KoboldCave to DwarfCave
-  * Update location on world map
 
 
 
