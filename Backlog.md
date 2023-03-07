@@ -14,8 +14,9 @@
 * Hirschhorn village
   * get weapons and armor
 * Kobold cave
-  * first adventure
-  * first battle
+  * Add first adventure
+  * Add encounters
+  * Add chest
 * Add transparent background to avatar
 
 
@@ -40,6 +41,10 @@
 
 
 # Game
+* Fog of war
+  * Left tiles can be displayed in gray
+  * Clear cells only when avatar moves not every _process_physics call
+* Light source can have different radius and duration
 * Play sound when player moves
 * Add a weapon to which does more damage
 * Add experience points and level advancement 
