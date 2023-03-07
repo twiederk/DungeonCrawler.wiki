@@ -11,7 +11,7 @@
 
 # To-Dos
 * write tests to remove fog from position where player stands
-  * call this method every time the player moves
+  * 
 * remove manuall adding two vectors
   * fog_to_clear.append(Vector2(map_position.x + mirror.x, map_position.y + mirror.y))
   * fog_to_clear.append(Vector2(map_position.x + light_vector.x, map_position.y + light_vector.y))
@@ -27,6 +27,8 @@
 
 
 # Ideas
-* Left tiles can be displayed in gray
+* Fog of war
+  * Left tiles can be displayed in gray
+  * Clear cells only when avatar moves not every _process_physics call
 * Light source can have different radius and duration
 * Display light source in HUD with animation
