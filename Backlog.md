@@ -20,12 +20,8 @@
 * Add transparent background to avatar
 
 
-# Dungeon
-* Use 32x32px in combat or scale = Vector2(2, 2)
-
-
-
 # Combat
+* Use 32x32px in combat or scale = Vector2(2, 2)
 * Add attack to monsters
 * Add movement to monsters
 * Is it possible to use different window ratio in combat (Project Settings -> Display -> Window -> Viewport Width/Height)?
@@ -60,4 +56,3 @@
 * Encounter contains array of MonsterResources which is passed to Combat and used by CombatInit.create_monsters
 * Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
   * Add monsters to CombatOrder
-* Write down coding patterns in Godot
