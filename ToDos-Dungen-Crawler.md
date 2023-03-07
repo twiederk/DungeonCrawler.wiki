@@ -8,12 +8,15 @@
 ## Technical
 * [DONE] Encounter contains array of MonsterResources which is passed to Combat and used by CombatInit.create_monsters
 * [DONE] Replace MonsterManual with MonsterResource
-* Remove const dungeon from Combat
+* Remove const dungeon from Combat 
 * Fog of war: Clear cells only when avatar moves not every _process_physics call (Avatar can emit a signal when moving)
 
 
 
 # To-Dos
+* Remove const dungeon from Combat
+  * remove items
+  * move characters to player stats
 
 
 
@@ -25,3 +28,4 @@
 * Create algorithm to place monsters in combat
 * Create algorithm to place characters in combat
 * Remove getter and setter from Creature
+* Create one single Autoload named GameStats, which combines all Autoloads
