@@ -2,8 +2,12 @@
 * Tileset is to dark (black background)
   * water with light blue
   * land with light green
-* Game should start in hall of Hirschhorn castle
-* Hirschhorn castle
+* Hills on south coast of river are missing right tiles
+* Add boat to cross river
+## Hirschhorn castle
+  * Game should start in hall of Hirschhorn castle
+  * Fix walk through castle walls
+  * Replace swarmp around castle with grass and hills
   * Add throne room with Lord of Hirschhorn (quests)
   * Add stable with horses
   * Add priest (healing)
@@ -11,13 +15,12 @@
   * Add dwarf (master of coin)
   * Add 2nd floor with room of Linda and Leon
   * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
-* Hirschhorn village
+## Hirschhorn village
   * get weapons and armor
-* Kobold cave
+## Kobold cave
   * Add first adventure
   * Add chest
   * Set camera limits
-* Add transparent background to avatar
 
 
 # Combat
@@ -28,9 +31,11 @@
 * Display damage done by character
 * Add idle animation to all monsters
 * Add idle animation to characters
+* Support different combat grounds (grass, hill, dungeon)
 
 
 # Game
+* Add transparent background to avatar
 * Fog of war
   * Left tiles can be displayed in gray
 * Light source can have different radius and duration
