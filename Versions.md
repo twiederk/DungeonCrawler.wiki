@@ -1,3 +1,11 @@
+# Version 1.4.0 (07.03.2023)
+* Added array of MonsterResources to encounter
+* Added encounters to kobold cave
+* Replaced MonsterManual with MonsterResource
+* Added scale = Vector2(2, 2) to combat scene and use 16px steps
+* Fixed fog of war to clear tiles only when avatar moved
+
+
 # Version 1.3.0 (07.03.2023)
 * Added tunnels and rooms to kobold cave
 * Added fog of war to kobold cave
