@@ -1,3 +1,8 @@
+# Version 1.3.0 (07.03.2023)
+* Added tunnels and rooms to kobold cave
+* Added fog of war to kobold cave
+
+
 # Version 1.2.0 (03.03.2023)
 * Updated in README.md
 * Added remove of defeated encounter from map
