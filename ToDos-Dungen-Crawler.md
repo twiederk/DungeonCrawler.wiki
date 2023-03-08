@@ -1,8 +1,8 @@
 # Requirements
 ## Business
 * Game should start in hall of Hirschhorn castle
-* Fix walk through castle walls
-* Replace swarmp around castle with grass and hills
+* [DONE] Fix walk through castle walls
+* [DONE] Replace swarmp around castle with grass and hills
 * Place monster in one row instead of one column in combat that they don't overlap the health bar
 * Display when character hit (red circle abour monster)
 * Display when character missed (yellow circle above monster)
