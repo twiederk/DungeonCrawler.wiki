@@ -16,7 +16,6 @@
   * get weapons and armor
 ## Kobold cave
   * Add chest
-  * Set camera limits
 
 
 # Combat
