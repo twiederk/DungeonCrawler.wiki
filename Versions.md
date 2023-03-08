@@ -1,3 +1,10 @@
+# Version 1.5.0 (08.03.2023)
+* Added name to Character scene
+* Added health bar to monsters
+* Added display of CharacterHitbox as red square
+* Fixed bug of lost cleared fog cells
+
+
 # Version 1.4.0 (07.03.2023)
 * Added array of MonsterResources to encounter
 * Added encounters to kobold cave
