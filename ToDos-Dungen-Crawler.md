@@ -24,3 +24,4 @@
 
 
 # Ideas
+* Camera should not leave map
