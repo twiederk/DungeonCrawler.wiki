@@ -4,7 +4,7 @@
 * [DONE] Improve hightlight shape in combat
 * [DONE] Bug: Fog of war is lost after encounter
 * [DONE] Display hitbox as red rectangle
-* Add health bar to Monster
+* [DONE] Add health bar to Monster
 
 
 
@@ -13,7 +13,7 @@
 
 
 # To-Dos
-
+* DoD
 
 
 # Know-How
