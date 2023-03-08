@@ -3,7 +3,7 @@
 * [DONE] Display name of character
 * [DONE] Improve hightlight shape in combat
 * [DONE] Bug: Fog of war is lost after encounter
-* Display hitbox as red rectangle
+* [DONE] Display hitbox as red rectangle
 * Add health bar to Monster
 
 
