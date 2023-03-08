@@ -4,7 +4,7 @@
 * Display name of character
 * Add health bar to Monster
 * Improve hightlight shape in combat
-* Bug: Fog of war is lost after encounter
+* [DONE] Bug: Fog of war is lost after encounter
 
 
 
@@ -13,8 +13,7 @@
 
 
 # To-Dos
-* exported project to create release artifact
-* DoR
+
 
 
 # Know-How
