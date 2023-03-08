@@ -1,4 +1,5 @@
 # World
+* Add first adventure (bring something from the Kobold cave to Lord of Hirschhorn)
 * Tileset is to dark (black background)
   * water with light blue
   * land with light green
@@ -18,7 +19,6 @@
 ## Hirschhorn village
   * get weapons and armor
 ## Kobold cave
-  * Add first adventure
   * Add chest
   * Set camera limits
 
