@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Game should start in hall of Hirschhorn castle
+* [DONE] Game should start in hall of Hirschhorn castle
 * [DONE] Fix walk through castle walls
 * [DONE] Replace swarmp around castle with grass and hills
 * Place monster in one row instead of one column in combat that they don't overlap the health bar
