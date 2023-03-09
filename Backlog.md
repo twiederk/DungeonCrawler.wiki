@@ -18,6 +18,7 @@
 
 
 # Combat
+* Convert all sprites to 32x32
 * Add health bar to Character
 * Add attack to monsters
 * Add movement to monsters
