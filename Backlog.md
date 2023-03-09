@@ -1,4 +1,5 @@
 # World
+* Increase size of city and dungeon maps that now background is visible to the user
 * Add first adventure (bring something from the Kobold cave to Lord of Hirschhorn)
 * Tileset is to dark (black background)
   * water with light blue
