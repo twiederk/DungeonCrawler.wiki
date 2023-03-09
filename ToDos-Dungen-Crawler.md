@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Fix error messages in test FogOfWar.test_restore_cleared_cells(): ERROR: Attempted to use 'has' a variable of type 'Vector2' into a TypedArray of type 'Vector2i'.
+* [DONE] Fix error messages in test FogOfWar.test_restore_cleared_cells(): ERROR: Attempted to use 'has' a variable of type 'Vector2' into a TypedArray of type 'Vector2i'.
 * Refactor or remove tests in test_Combat, test_CombatInit and test_GameSystem
 
 
