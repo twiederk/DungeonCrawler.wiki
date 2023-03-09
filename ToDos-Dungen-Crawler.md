@@ -11,7 +11,6 @@
 
 
 ## Technical
-* Create one single Autoload named GameStats, which combines all Autoloads
 
 
 
