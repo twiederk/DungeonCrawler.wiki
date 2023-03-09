@@ -1,3 +1,10 @@
+# Version 1.6.0 (09.03.2023)
+* Added collision to castle walls
+* Added camera limits
+* Added HitEffect
+* Placed game start in castle Hirschhorn
+
+
 # Version 1.5.0 (08.03.2023)
 * Added name to Character scene
 * Added health bar to monsters
