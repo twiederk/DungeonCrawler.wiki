@@ -5,7 +5,7 @@
 * [DONE] Replace swarmp around castle with grass and hills
 * [DONE] Hills on south coast of river are missing right tiles
 * [DONE] Place monster in one row instead of one column in combat that they don't overlap the health bar
-* Set camera limits for maps
+* [DONE] Set camera limits for maps
 * Display when character hit (red circle abour monster)
 * Display when character missed (yellow circle above monster)
 
@@ -20,9 +20,10 @@
 * exported project to create release artifact
 
 
+
 # Know-How
 
 
 
 # Ideas
-* Camera should not leave map
+* Increase size of city and dungeon maps that now background is visible to the user
