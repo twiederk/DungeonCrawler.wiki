@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Add throne room with Lord of Hirschhorn (quests)
-* Increase size of city and dungeon maps that now background is visible to the user
+* [DONE] Increase size of city and dungeon maps that now background is visible to the user
 * [DONE] Add transparent background to avatar
 
 
