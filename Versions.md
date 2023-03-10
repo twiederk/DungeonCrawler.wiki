@@ -1,3 +1,9 @@
+# Version 1.8.0 (09.03.2023)
+* Added Dialogic
+* Added quest to Lord of Hirschhorn
+* Added TalkDetectionZone to Person Updated GUT
+
+
 # Version 1.7.0 (09.03.2023)
 * Added Lord of Hirschhorn
 * Improved maps of Hirschhorn castle and Kobold cave
