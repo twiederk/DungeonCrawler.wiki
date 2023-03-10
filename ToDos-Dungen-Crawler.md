@@ -19,7 +19,7 @@
 
 
 # Know-How
-
+* [Dialogic - Tutorial: Getting Started](https://github.com/coppolaemilio/dialogic/wiki/Tutorial:-Getting-Started)
 
 
 # Ideas
