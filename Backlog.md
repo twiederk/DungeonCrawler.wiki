@@ -1,5 +1,4 @@
 # World
-* Add first adventure (bring something from the Kobold cave to Lord of Hirschhorn)
 * Tileset is to dark (black background)
   * water with light blue
   * land with light green
@@ -43,7 +42,6 @@
 
 
 # Technical
-* Update GUT
 * Create algorithm to place monsters in combat
 * Create algorithm to place characters in combat
 * Remove getter and setter from Creature
