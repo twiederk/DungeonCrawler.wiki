@@ -43,6 +43,7 @@
 
 
 # Technical
+* Update GUT
 * Create algorithm to place monsters in combat
 * Create algorithm to place characters in combat
 * Remove getter and setter from Creature
