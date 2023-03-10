@@ -1,17 +1,15 @@
 # Requirements
 ## Business
-* [DONE] Add first quest to clean the Kobold cave from skeletons
-* [DONE] Add dialogic
+
 
 
 ## Technical
-* [DONE] Update GUT
 
 
 
 # To-Dos
-  
-
+* exported project to create release artifact
+* send Know-How links to OnlineKnowHowList project
 
 
 
