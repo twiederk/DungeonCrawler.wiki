@@ -5,6 +5,7 @@
   * land with light green
 * Add boat to cross river
 ## Hirschhorn castle
+  * Add throne room with Lord of Hirschhorn
   * Add stable with horses
   * Add priest (healing)
   * Add hunter
