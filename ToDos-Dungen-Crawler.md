@@ -5,7 +5,7 @@
 
 
 ## Technical
-* Update GUT
+* [DONE] Update GUT
 
 
 
