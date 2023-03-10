@@ -13,6 +13,7 @@
 * Remove dialog in _ready()
 * Implement starting of talking with persons
 * Lord of Hirschhorn should tell the players to clean the Kobold cave
+  
 
 
 
