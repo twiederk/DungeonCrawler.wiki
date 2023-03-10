@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add first quest (bring something from the Kobold cave to Lord of Hirschhorn)
+* [DONE] Add first quest to clean the Kobold cave from skeletons
 * [DONE] Add dialogic
 
 
@@ -10,10 +10,6 @@
 
 
 # To-Dos
-* Check keys of Dialogic
-* Remove dialog in _ready()
-* Implement starting of talking with persons
-* Lord of Hirschhorn should tell the players to clean the Kobold cave
   
 
 
