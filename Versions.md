@@ -1,3 +1,9 @@
+# Version 1.7.0 (09.03.2023)
+* Added Lord of Hirschhorn
+* Improved maps of Hirschhorn castle and Kobold cave
+* Fixed all tests
+
+
 # Version 1.6.0 (09.03.2023)
 * Added collision to castle walls
 * Added camera limits
