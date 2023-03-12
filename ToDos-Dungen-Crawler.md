@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* Heiler: "Hallo, ich bin der Heiler Pedro. Ich heile die Verletzten Menschen"
 * Oberer Händler: "Guten Morgen, möchtest du ein Brötchen? Es kostet einen Taler"
 * Mann in der Wirtschaft: "Komm herein, Nimm dir doch ein Glas Wein für 2 Taler"
 
