@@ -1,7 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Change shortcut for talk from T to R
-* [DONE] Add map of Hirschhorn village
 
 
 
@@ -20,3 +18,6 @@
 # Ideas
 * Add chest to Kobold cave
 * Remove History button 
+* Try other shortcut for talk (Enter key)
+* Bartender needs larger TalkDetectionZone
+* Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
