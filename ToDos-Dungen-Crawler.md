@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* Change "Bitte seht" to "Seht bitte"
 * Added "Passt auf euch auf"
 * Heiler: "Hallo, ich bin der Heiler Pedro. Ich heile die Verletzten Menschen"
 * Oberer Händler: "Guten Morgen, möchtest du ein Brötchen? Es kostet einen Taler"
