@@ -1,3 +1,8 @@
+# Version 1.9.0 (12.03.2023)
+* Added map of Hirschhorn village
+* Changed shortcut for talk from T to R
+
+
 # Version 1.8.0 (09.03.2023)
 * Added Dialogic
 * Added quest to Lord of Hirschhorn
