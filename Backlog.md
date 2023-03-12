@@ -12,10 +12,11 @@
   * Add 2nd floor with room of Linda and Leon
   * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
 ## Hirschhorn village
+  * Bartender needs larger TalkDetectionZone
+  * Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
   * get weapons and armor
 ## Kobold cave
   * Add chest
-
 
 # Combat
 * Convert all sprites to 32x32
@@ -29,6 +30,8 @@
 
 
 # Game
+* Try other shortcut for talk (Enter key)
+* Remove History button of dialogic
 * Add GameStartUI
 * Add GamePauseUI
 * Add GameOverUI
@@ -42,6 +45,7 @@
 
 
 # Technical
+* Use stable version of dialogic 2.0
 * Create algorithm to place monsters in combat
 * Create algorithm to place characters in combat
 * Remove getter and setter from Creature
