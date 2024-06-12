@@ -1,3 +1,9 @@
+# Version 1.10.0 (12.06.2024)
+* Added Goldhausen Village
+* Updated to Godot 4.2
+* Updated to GUT 9.2.1
+
+
 # Version 1.9.0 (12.03.2023)
 * Added map of Hirschhorn village
 * Changed shortcut for talk from T to R
