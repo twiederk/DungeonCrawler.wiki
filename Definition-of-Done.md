@@ -1,5 +1,5 @@
 * all code committed to VCS
-* Tests: 74
+* Tests: 74 (Passing: 67, Failing: 7)
 * squashed to one commit
 * merged into main branch
 * released version from main branch
