@@ -45,6 +45,7 @@
 
 
 # Technical
+* Use Node instead of RefCounted and attach them to scene (Inventory, GameSystem, Creature, CombatInit)
 * Use stable version of dialogic 2.0
 * Create algorithm to place monsters in combat
 * Create algorithm to place characters in combat
