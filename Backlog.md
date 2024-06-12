@@ -20,12 +20,9 @@
 
 # Combat
 * Convert all sprites to 32x32
-* Add health bar to Character
 * Add attack to monsters
 * Add movement to monsters
 * Display damage done by character
-* Add idle animation to all monsters
-* Add idle animation to characters
 * Support different combat grounds (grass, hill, dungeon)
 
 
@@ -45,13 +42,9 @@
 
 
 # Technical
-* Fix unit tests
-* Use Node instead of RefCounted and attach them to scene (Inventory, GameSystem, Creature, CombatInit)
 * Use stable version of dialogic 2.0
 * Create algorithm to place monsters in combat
 * Create algorithm to place characters in combat
 * Remove getter and setter from Creature
 * Remove GameInit.create_items(), Item scene and script?
 * Fix error messages in test_Combat.test_process_combat_state_done(): ERROR: Parameter "p_child" is null.
-* Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
-  * Add monsters to CombatOrder
