@@ -14,6 +14,7 @@
 
 
 # To-Dos
+* Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
 * Check if signals are used properly, like signal dead.
 * Remove debugger erros (Encounter.gd, Location.gd) and warnings
 
