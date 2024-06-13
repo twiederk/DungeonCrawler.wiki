@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Use Node instead of RefCounted and attach them to scene (Inventory, GameSystem, Creature, CombatInit)
 * Check if signals are used properly, like signal dead.  
 
 
