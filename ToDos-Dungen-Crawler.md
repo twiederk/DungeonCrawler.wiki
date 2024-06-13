@@ -8,14 +8,14 @@
 
 ## Technical
 * Fix unit tests
-* Use Node instead of RefCounted and attach them to scene (Inventory, GameSystem, Creature, CombatInit)
 * Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
   * Add monsters to CombatOrder
 
 
 
 # To-Dos
-  
+* Use Node instead of RefCounted and attach them to scene (Inventory, GameSystem, Creature, CombatInit)
+* Check if signals are used properly, like signal dead.  
 
 
 # Know-How
