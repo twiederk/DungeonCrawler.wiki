@@ -14,7 +14,8 @@
 
 
 # To-Dos
-* Check if signals are used properly, like signal dead.  
+* Check if signals are used properly, like signal dead.
+* Remove debugger erros (Encounter.gd, Location.gd) and warnings
 
 
 # Know-How
