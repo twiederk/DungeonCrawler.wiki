@@ -7,6 +7,7 @@
 
 
 ## Technical
+* Display sprites more clearly (nearest?)
 * Fix unit tests
 * Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
   * Add monsters to CombatOrder
