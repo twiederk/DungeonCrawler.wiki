@@ -12,12 +12,9 @@
 
 
 # To-Dos
-* Move all logic from Creature to Battler
-* Turn creature to hold only stats
-* Create Battler script to hold code shared by Character and Monster
+* Remove Combat._process(), use signal turn_endend instead
 * Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
   * Maybe create Scene for each Monster (Skeleton) and reuse Monster script
-* Check if signals are used properly, like signal dead.
 * Replace highlight with focus and Battler.focus() and Battler.unfocus()
 * Add red highlight for enemies
 * Let highlight blink
