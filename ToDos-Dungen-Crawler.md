@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add idle animation to monsters
+* [DONE] Add idle animation to monsters
 * Add idle animation to characters
 * Add health bar to Character
 
