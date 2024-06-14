@@ -14,11 +14,9 @@
 
 
 # To-Dos
-* Remove Skeleton sprite from Encounter and delete it totally from game then.
 * Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
   * Maybe create Scene for each Monster (Skeleton) and reuse Monster script
 * Check if signals are used properly, like signal dead.
-* Remove debugger erros (Encounter.gd, Location.gd) and warnings
 
 
 # Know-How
@@ -26,3 +24,4 @@
 
 
 # Ideas
+* Remove Skeleton sprite from Encounter and delete it totally from game then.
