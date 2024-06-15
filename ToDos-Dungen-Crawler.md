@@ -2,26 +2,19 @@
 ## Business
 * [DONE] Add idle animation to monsters
 * [DONE] Add idle animation to characters
-* Add monsters to Combat
+* [DONE] Add monsters to Combat
 
 
 
 ## Technical
+* [DONE] Refactor handling combat by replacing process function with handling by signals
+* [DONE] Refactor inheritance by turning Creature into CreatureStats and create new base class Battler for Character and Monster
+* Replace highlight with focus and Battler.focus() and Battler.unfocus()
 * Fix unit tests
 
 
 
 # To-Dos
-* Remove Combat._process(), use signal turn_endend instead
-```
-Linda rolls attack die [3]
-...and misses.
-Skeleton.action()
-Leon rolls attack die [8]
-...and misses.
-```
-* Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
-  * Maybe create Scene for each Monster (Skeleton) and reuse Monster script
 * Replace highlight with focus and Battler.focus() and Battler.unfocus()
 
 
@@ -37,3 +30,5 @@ Leon rolls attack die [8]
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
 * Add red highlight for enemies
 * Let highlight blink
+* Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
+  * Maybe create Scene for each Monster (Skeleton) and reuse Monster script
