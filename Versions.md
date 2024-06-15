@@ -1,3 +1,11 @@
+# Version 1.11.0 (15.06.2024)
+* Add idle animation to monsters and characters
+* Add monsters to Combat
+* Refactor handling combat by replacing process function with handling by signals
+* Refactor inheritance by turning Creature into CreatureStats and create new base class Battler for Character and Monster
+* Replace Combat.highlight with Battler.turn_indicator
+
+
 # Version 1.10.0 (12.06.2024)
 * Added Goldhausen Village
 * Updated to Godot 4.2
