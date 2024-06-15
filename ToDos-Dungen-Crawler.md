@@ -10,7 +10,6 @@
 * [DONE] Refactor handling combat by replacing process function with handling by signals
 * [DONE] Refactor inheritance by turning Creature into CreatureStats and create new base class Battler for Character and Monster
 * [DONE] Replace highlight with focus and Battler.focus() and Battler.unfocus()
-* Fix unit tests
 
 
 
@@ -23,6 +22,7 @@
 
 
 # Ideas
+* Fix unit tests
 * Turn indicator
   * render behind current battler
   * render in front of a other battlers
