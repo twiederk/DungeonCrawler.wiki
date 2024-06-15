@@ -9,7 +9,7 @@
 ## Technical
 * [DONE] Refactor handling combat by replacing process function with handling by signals
 * [DONE] Refactor inheritance by turning Creature into CreatureStats and create new base class Battler for Character and Monster
-* [DONE] Replace highlight with focus and Battler.focus() and Battler.unfocus()
+* [DONE] Replace Combat.highlight with Battler.turn_indicator
 
 
 
