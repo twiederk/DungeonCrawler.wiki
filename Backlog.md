@@ -19,10 +19,16 @@
   * Add chest
 
 # Combat
-* Convert all sprites to 32x32
-* Add attack to monsters
 * Add movement to monsters
-* Display damage done by character
+* Turn indicator
+  * render behind current battler
+  * render in front of a other battlers
+  * render in green for characters
+  * render in red for monsters
+  * blink
+* Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
+* Display damage done by battler
+* Display effect when attacked missed
 * Support different combat grounds (grass, hill, dungeon)
 
 
@@ -48,3 +54,7 @@
 * Remove getter and setter from Creature
 * Remove GameInit.create_items(), Item scene and script?
 * Fix error messages in test_Combat.test_process_combat_state_done(): ERROR: Parameter "p_child" is null.
+* Remove all singles (Encounter, Person) and use sprite sheet instead
+* Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
+* Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
+  * Maybe create Scene for each Monster (Skeleton) and reuse Monster script
