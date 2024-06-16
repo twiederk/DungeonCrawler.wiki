@@ -23,6 +23,7 @@
       * Use BFS to find shortest path
       * stop criteria: target reached or no more movement
     * move monster along the path (slowly)
+* Improve test: test_combat.test_get_battlefield
 
 
 # Know-How
