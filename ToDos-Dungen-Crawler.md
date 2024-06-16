@@ -12,8 +12,8 @@
 
 # To-Dos
 * Add attack to monsters
-  * Linda and Leon need armor class
   * print who is the target of the attacked
+  * Charater need get hurt
 
 
 
