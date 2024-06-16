@@ -12,8 +12,7 @@
 
 # To-Dos
 * Add attack to monsters
-  * print who is the target of the attacked
-  * Charater need get hurt
+  * Charater needs get hurt
 
 
 
