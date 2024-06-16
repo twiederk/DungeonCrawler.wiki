@@ -23,4 +23,5 @@
 
 
 # Ideas
+* Use readable font for text in combat
 
