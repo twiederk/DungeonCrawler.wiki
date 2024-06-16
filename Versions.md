@@ -1,9 +1,14 @@
+# Version 1.12.0 (16.06.2024)
+* Added health bar to Character
+* Added attack to monsters
+
+
 # Version 1.11.0 (15.06.2024)
-* Add idle animation to monsters and characters
-* Add monsters to Combat
-* Refactor handling combat by replacing process function with handling by signals
-* Refactor inheritance by turning Creature into CreatureStats and create new base class Battler for Character and Monster
-* Replace Combat.highlight with Battler.turn_indicator
+* Added idle animation to monsters and characters
+* Added monsters to Combat
+* Refactored handling combat by replacing process function with handling by signals
+* Refactored inheritance by turning Creature into CreatureStats and create new base class Battler for Character and Monster
+* Replaced Combat.highlight with Battler.turn_indicator
 
 
 # Version 1.10.0 (12.06.2024)
