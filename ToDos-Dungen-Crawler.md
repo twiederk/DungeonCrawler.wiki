@@ -23,5 +23,5 @@
 
 
 # Ideas
-* Use readable font for text in combat
+* Use readable font for text in combat (see bradley video)
 
