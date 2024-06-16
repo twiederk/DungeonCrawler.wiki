@@ -36,6 +36,7 @@
 * Display effect when attacked missed
 * Support different combat grounds (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
+* Display output text in window in game. This window can be shown or hidden.
 
 
 
