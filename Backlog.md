@@ -1,4 +1,6 @@
 # World
+* Buy or create tileset and replace Ultima tileset
+* Create list of required tiles and sprites
 * Tileset is to dark (black background)
   * water with light blue
   * land with light green
@@ -20,6 +22,9 @@
 
 # Combat
 * Add movement to monsters
+* Add skip turn
+* Add cast a spell
+* Display number of movement points
 * Turn indicator
   * render behind current battler
   * render in front of a other battlers
@@ -30,6 +35,8 @@
 * Display damage done by battler
 * Display effect when attacked missed
 * Support different combat grounds (grass, hill, dungeon)
+* Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
+
 
 
 # Game
