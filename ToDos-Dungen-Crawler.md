@@ -28,3 +28,5 @@
 * Replace MonsterResource with CreatureResource
 * Use Creature Resources also for Characters
 * Use CreatureResource to create characters and monsters in CombatInit
+* Add critical hit
+* Add fumble
