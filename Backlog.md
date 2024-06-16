@@ -21,6 +21,12 @@
   * Add chest
 
 # Combat
+* Combat should be startable as single scene (F6)
+* Use readable font for text in combat (see bradley video)
+  * What are the display/window settings in the game of bradley?
+* Replace MonsterResource with CreatureResource
+* Use Creature Resources also for Characters
+* Use CreatureResource to create characters and monsters in CombatInit
 * Add movement to monsters
 * Add skip turn
 * Add cast a spell
@@ -39,7 +45,6 @@
 * Display output text in window in game. This window can be shown or hidden.
 
 
-
 # Game
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
@@ -53,9 +58,12 @@
 * Play sound when player moves
 * Add a weapon to which does more damage
 * Add experience points and level advancement 
+* Add critical hit
+* Add fumble
 
 
 # Technical
+* Fix unit tests
 * Use stable version of dialogic 2.0
 * Create algorithm to place monsters in combat
 * Create algorithm to place characters in combat
