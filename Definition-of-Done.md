@@ -1,5 +1,5 @@
 * all code committed to VCS
-* Tests: ? (Passing: 28, Failing: 4, Orphans: 55, Warnings: 3)
+* Tests: 50 (Orphans: 8), test_Battler and test_GameSystem are broken
 * squashed to one commit
 * merged into main branch
 * released version from main branch
