@@ -6,22 +6,12 @@
 
 
 ## Technical
-* Fix unit tests
+* [DONE] Fix unit tests
 
 
 
 # To-Dos
-* NOT PARSABLE - test_Creature.gd => test_Battler, test_Character, test_Monster
-* OK - test_Character.gd
-* OK - test_Battler.gd
-* OK - test_CombatInit.gd
-* OK - test_Combat.gd
-* OK - test_GameSystem.gd
-* OK - test_Inventory.gd
-* OK - test_Item.gd
-* OK - test_LevelStats.gd
-* OK - test_FogOfWar.gd
-* OK - test_FogOfWarScene.gd
+
 
 
 
