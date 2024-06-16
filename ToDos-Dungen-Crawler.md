@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add health bar to Character
+* [DONE] Add health bar to Character
 * Add attack to monsters
 
 
@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* Add health bar to Character
 * Add attack to monsters
 * Check if characters are in reach
 * Attack first character in reach
