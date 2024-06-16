@@ -13,7 +13,7 @@
 # To-Dos
 * NOT PARSABLE - test_Creature.gd => test_Battler, test_Character, test_Monster
 * NOK - test_Character.gd
-* NOK - test_Monster.gd
+* OK - test_Battler.gd
 * OK - test_CombatInit.gd
 * OK - test_Combat.gd
 * OK - test_GameSystem.gd
