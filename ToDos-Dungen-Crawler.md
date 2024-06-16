@@ -12,10 +12,8 @@
 
 # To-Dos
 * Add attack to monsters
-* Check if characters are in reach
-* Attack first character in reach
-* Use readable font for text in combat (see bradley video)
-  * What are the display/window settings in the game of bradley?
+  * Check if characters are in reach
+  * Attack first character in reach
 
 
 
@@ -25,4 +23,6 @@
 
 # Ideas
 * Combat should be startable as single scene (F6)
+* Use readable font for text in combat (see bradley video)
+  * What are the display/window settings in the game of bradley?
 
