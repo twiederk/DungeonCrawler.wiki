@@ -12,8 +12,6 @@
 
 # To-Dos
 * Add attack to monsters
-  * Attack only Characters
-  * Skeleton an SkeletonChief needs damage
   * Linda and Leon need armor class
 
 
