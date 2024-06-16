@@ -23,4 +23,5 @@
 
 # Ideas
 * Use readable font for text in combat (see bradley video)
+* Combat should be startable as single scene (F6)
 
