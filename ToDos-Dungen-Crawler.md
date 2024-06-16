@@ -12,7 +12,8 @@
 
 # To-Dos
 * Add attack to monsters
-  * Charater needs get hurt
+  * Removed killed characters
+  * End combat when all characters are dead
 
 
 
@@ -26,3 +27,4 @@
   * What are the display/window settings in the game of bradley?
 * Replace MonsterResource with CreatureResource
 * Use Creature Resources also for Characters
+* Use CreatureResource to create characters and monsters in CombatInit
