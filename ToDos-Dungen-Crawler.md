@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Add health bar to Character
-* Add attack to monsters
+* [DONE] Add attack to monsters
 
 
 
@@ -11,9 +11,6 @@
 
 
 # To-Dos
-* Add attack to monsters
-  * Removed killed characters
-  * End combat when all characters are dead
 
 
 
