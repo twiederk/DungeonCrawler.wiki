@@ -12,8 +12,9 @@
 
 # To-Dos
 * Add attack to monsters
-  * Check if characters are in reach
-  * Attack first character in reach
+  * Attack only Characters
+  * Skeleton an SkeletonChief needs damage
+  * Linda and Leon need armor class
 
 
 
