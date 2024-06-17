@@ -15,15 +15,12 @@
 
 # To-Dos
 * Add movement to monsters
-  * find_target_position
-    * find nearest character
-    * find nearest free attack position to character
-      * How is the order of nearest free attack position?
-    * Evaluate proper BFS algorithm (Dijstra, BFS, AStar)
-      * Use BFS to find shortest path
-      * stop criteria: target reached or no more movement
-    * move monster along the path (slowly)
+  * find nearest character
+  * Implemente bfs to find shortest path
+    * stop criteria: target reached or no more movement
+  * move monster along the path (slowly)
 * Improve test: test_combat.test_get_battlefield
+* Check if monster is next to character if yes attack, if not move. Check again at end of movement if monster is next to player if yes attack
 
 
 # Know-How
