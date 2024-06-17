@@ -1,6 +1,6 @@
 # Combat
 * Combat should be startable as single scene (F6)
-* Use readable font for text in combat (see bradley video)
+* Use readable font for text in combat (see [bradley video](https://www.youtube.com/watch?v=LOhfqjmasi0&list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC&index=5&t=3643s))
   * What are the display/window settings in the game of bradley?
 * Add skip turn
 * Add cast a spell
@@ -17,6 +17,12 @@
 * Support different combat grounds (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
 * Display output text in window in game. This window can be shown or hidden.
+* Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
+  * Maybe create Scene for each Monster (Skeleton) and reuse Monster script
+* Create algorithm to place monsters in combat
+* Create algorithm to place characters in combat
+* Add critical hit
+* Add fumble
 
 
 # Game
@@ -32,8 +38,6 @@
 * Play sound when player moves
 * Add a weapon to which does more damage
 * Add experience points and level advancement 
-* Add critical hit
-* Add fumble
 
 # World
 * Buy or create tileset and replace Ultima tileset
@@ -61,12 +65,6 @@
 # Technical
 * Fix unit tests
 * Use stable version of dialogic 2.0
-* Create algorithm to place monsters in combat
-* Create algorithm to place characters in combat
-* Remove getter and setter from Creature
 * Remove GameInit.create_items(), Item scene and script?
-* Fix error messages in test_Combat.test_process_combat_state_done(): ERROR: Parameter "p_child" is null.
 * Remove all single sprites (Encounter, Person) and use sprite sheet instead
 * Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
-* Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
-  * Maybe create Scene for each Monster (Skeleton) and reuse Monster script
