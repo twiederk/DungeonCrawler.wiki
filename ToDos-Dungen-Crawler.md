@@ -14,6 +14,11 @@
 
 
 # To-Dos
+* Manhattan distance
+* Find target position
+  * all positions around characters which are free. Select the nearest.
+* Test to find path from lower right corner to upper left target
+* Muss die queue prioristiert werden?
 * Monster.action
   * check if character is in attached field
      * if yes attack him and end turn
