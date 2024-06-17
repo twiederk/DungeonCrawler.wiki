@@ -14,11 +14,15 @@
 
 
 # To-Dos
-* Add movement to monsters
-  * Implement stop criteria no more movement
-  * move monster along the path (slowly)
+* Monster.action
+  * check if character is in attached field
+     * if yes attack him and end turn
+     * if not move to neareast character
+       * animation of movement must be visible to player
+     * check if character is in attached field now
+       * if yes attack him and end turn
+       * if not end turn
 * Improve test: test_combat.test_get_battlefield
-* Check if monster is next to character if yes attack, if not move. Check again at end of movement if monster is next to player if yes attack
 
 
 # Know-How
