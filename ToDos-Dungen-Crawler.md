@@ -15,6 +15,10 @@
 
 # To-Dos
 * Manhattan distance
+```
+    fun manhattenDistance(other: Point2D): Int =
+        abs(x - other.x) + abs(y - other.y)
+```
 * Find target position
   * all positions around characters which are free. Select the nearest.
 * Test to find path from lower right corner to upper left target
