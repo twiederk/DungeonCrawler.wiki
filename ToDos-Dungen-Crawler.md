@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Test to find path from lower right corner to upper left target
 * Find target position
   * all positions around characters which are free. Select the nearest.
 * Monster.action
