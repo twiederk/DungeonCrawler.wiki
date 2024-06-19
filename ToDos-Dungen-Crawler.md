@@ -1,6 +1,12 @@
 # Requirements
 ## Business
 * Complete quest with skeletons in old mine
+  * Lord of Hirschhorn congrats player when skeleton chief is killed
+  * Improve KoboldCaveMap
+    * Layout
+    * Encounters
+  * Improve HirschhornCastleMap
+    * Rooms and walls
 * Improve readability of text (see [bradley video](https://www.youtube.com/watch?v=LOhfqjmasi0&list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC&index=5&t=3643s))
 
 
@@ -21,6 +27,7 @@
 
 # To-Dos
 * exported project to create release artifact
+* DoR
 
 
 
