@@ -1,3 +1,8 @@
+# Versioin 1.13.0 (19.06.2024)
+* Added movement to monsters
+* Fixed unit tests
+
+
 # Version 1.12.0 (16.06.2024)
 * Added health bar to Character
 * Added attack to monsters
