@@ -1,11 +1,13 @@
 # Combat
+* Bug: Monster is not attacking when it reaches character after movement
+* Bug: Monster doesn't show TurnIndicator
+* Improve display of HealthBar, Name and TurnIndicator of Character, so they do not overlap
 * Combat should be startable as single scene (F6)
-* Use readable font for text in combat (see [bradley video](https://www.youtube.com/watch?v=LOhfqjmasi0&list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC&index=5&t=3643s))
-  * What are the display/window settings in the game of bradley?
 * Add skip turn
 * Add cast a spell
 * Display number of movement points
 * Turn indicator
+  * improve graphic
   * render behind current battler
   * render in front of a other battlers
   * render in green for characters
@@ -14,11 +16,9 @@
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
 * Display damage done by battler
 * Display effect when attacked missed
-* Support different combat grounds (grass, hill, dungeon)
+* Support different battlefields (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
 * Display output text in window in game. This window can be shown or hidden.
-* Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
-  * Maybe create Scene for each Monster (Skeleton) and reuse Monster script
 * Create algorithm to place monsters in combat
 * Create algorithm to place characters in combat
 * Add critical hit
@@ -63,8 +63,7 @@
 
 
 # Technical
-* Fix unit tests
-* Use stable version of dialogic 2.0
+* Remove all debugger warnings during test execution
 * Remove GameInit.create_items(), Item scene and script?
 * Remove all single sprites (Encounter, Person) and use sprite sheet instead
-* Extract Combat.characters, Combat.character, Combat.character_pointer and next_character to CombatOrder
+* Use stable version of dialogic 2.0
