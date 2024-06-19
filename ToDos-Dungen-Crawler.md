@@ -25,3 +25,5 @@
 # Ideas
 * Bug: Monster is not attacking when it reaches character after movement
 * Bug: Monster doesn't show TurnIndicator
+* Improve graphic of TurnIndicator
+* Improve display of HealthBar, Name and TurnIndicator of Character, so they do not overlap
