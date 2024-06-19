@@ -14,7 +14,7 @@
 
 
 # To-Dos
-* Improve test: test_combat.test_get_battlefield
+* Fix unit tests
 
 
 
