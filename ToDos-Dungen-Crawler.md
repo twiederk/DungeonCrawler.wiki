@@ -5,12 +5,11 @@
 
 
 ## Technical
-* Fix unit tests
+* [DONE] Fix unit tests
 
 
 
 # To-Dos
-* Nil/Null errors- test_GameSystem
 
 
 
@@ -20,6 +19,7 @@
 
 
 # Ideas
+* Remove all debugger warnings during test execution
 * Complete quest with skeletons in old mine
 * Bug: Monster is not attacking when it reaches character after movement
 * Bug: Monster doesn't show TurnIndicator
