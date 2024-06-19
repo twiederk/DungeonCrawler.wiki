@@ -14,14 +14,7 @@
 
 
 # To-Dos
-* Monster.action
-  * check if character is in attached field
-     * if yes attack him and end turn
-     * if not move to neareast character
-       * animation of movement must be visible to player
-     * check if character is in attached field now
-       * if yes attack him and end turn
-       * if not end turn
+* animation of movement must be visible to player
 * Improve test: test_combat.test_get_battlefield
 
 
