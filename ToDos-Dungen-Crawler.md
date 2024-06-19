@@ -14,7 +14,18 @@
 
 
 # To-Dos
-* Fix unit tests
+* test_Battlefield
+* test_Battler
+* test_Character
+* test_Combat
+* test_CombatInit
+* test_FogOfWar
+* test_FogOfWarScene
+* test_GameSystem
+* test_Inventory
+* test_Item
+* test_LevelStats
+* test_Monster
 
 
 
