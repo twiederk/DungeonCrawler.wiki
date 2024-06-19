@@ -15,6 +15,8 @@
 
 # To-Dos
 * Improve test: test_combat.test_get_battlefield
+* Bug: Monster is not attacking when it reaches character after movement
+
 
 
 # Know-How
