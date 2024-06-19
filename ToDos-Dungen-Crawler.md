@@ -20,6 +20,7 @@
 
 
 # Ideas
+* Complete quest with skeletons in old mine
 * Bug: Monster is not attacking when it reaches character after movement
 * Bug: Monster doesn't show TurnIndicator
 * Improve graphic of TurnIndicator
