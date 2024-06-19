@@ -14,8 +14,6 @@
 
 
 # To-Dos
-* Find target position
-  * all positions around characters which are free. Select the nearest.
 * Monster.action
   * check if character is in attached field
      * if yes attack him and end turn
