@@ -6,15 +6,10 @@
 
 ## Technical
 * Fix unit tests
-* Replace MonsterResource with CreatureResource
-* Use CreatureResources also for Characters
-  * Replace dictionary of PlayerStats
-* Use CreatureResource to create characters and monsters in CombatInit
 
 
 
 # To-Dos
-* NOT PARSEABLE - test_Battler
 * Nil/Null errors- test_GameSystem
 
 
@@ -29,3 +24,10 @@
 * Bug: Monster doesn't show TurnIndicator
 * Improve graphic of TurnIndicator
 * Improve display of HealthBar, Name and TurnIndicator of Character, so they do not overlap
+* Replace MonsterResource with CreatureResource
+* Use CreatureResources also for Characters
+  * Replace dictionary of PlayerStats
+* Use CreatureResource to create characters and monsters in CombatInit
+* Restructure test
+  * use only on directory for all tests
+  * Tests, which instanciate a scene get the suffix Scene
