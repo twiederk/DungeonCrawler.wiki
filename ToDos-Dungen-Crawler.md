@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add movement to monsters
+* [DONE] Add movement to monsters
 
 
 
@@ -15,7 +15,6 @@
 
 # To-Dos
 * Improve test: test_combat.test_get_battlefield
-* Bug: Monster is not attacking when it reaches character after movement
 
 
 
@@ -24,3 +23,5 @@
 
 
 # Ideas
+* Bug: Monster is not attacking when it reaches character after movement
+* Bug: Monster doesn't show TurnIndicator
