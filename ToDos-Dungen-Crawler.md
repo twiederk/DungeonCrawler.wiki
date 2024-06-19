@@ -1,16 +1,14 @@
 # Requirements
 ## Business
-* [DONE] Add movement to monsters
 
 
 
 ## Technical
-* [DONE] Fix unit tests
 
 
 
 # To-Dos
-
+* exported project to create release artifact
 
 
 
