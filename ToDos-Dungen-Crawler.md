@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* animation of movement must be visible to player
 * Improve test: test_combat.test_get_battlefield
 
 
