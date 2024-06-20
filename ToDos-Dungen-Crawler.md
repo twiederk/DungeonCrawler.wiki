@@ -12,7 +12,7 @@
 
 
 ## Technical
-* Move Combat.TILE_SIZE to Battlefield.TILE_SIZE
+* [DONE] Move Combat.TILE_SIZE to Battlefield.TILE_SIZE
 * Use CreatureResources for Monsters and Characters
   * Replace MonsterResource with CreatureResource
   * Replace dictionary of PlayerStats
@@ -37,3 +37,8 @@
 
 
 # Ideas
+* Rename Combat to Battle
+* Battlefield.TILE_SIZE should only be used in Battlefield script
+  * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
+  * Move positioning of charaters and monsters from CombatInit to Battlefield
+  * move Battler.get_battlefield_position() to Battlefield
