@@ -14,11 +14,12 @@
 ## Technical
 * [DONE] Move Combat.TILE_SIZE to Battlefield.TILE_SIZE
 * Use CreatureResources for Monsters and Characters
-  * Replace MonsterResource with CreatureResource
-  * Replace dictionary of PlayerStats
-  * Use CreatureResource to create characters and monsters in CombatInit
-* Can Monster store MonsterResource directly? To avoid copying of each value from MonsterResource to Creature
-  * Maybe create Scene for each Monster (Skeleton) and reuse Monster script
+  * Replace dictionary of PlayerStats with CreatureStats
+    * Refactor CombatInit.create_charactors to use CreatureStats
+    * Delete dictionary of character data in Stats.gd
+    * Refactor CombatInit.create_monsters to use CreatureStats, which are created out of MonsterResource.to_creature_stats()
+    * Create a method in CombatInit, which creates Battlers out of CreatureStats, call it twice for characters and monsters
+    * Move functionallity from CombatInit to Battlefield
 * Restructure tests
   * use only on directory for all tests
   * Tests, which instanciate a scene get the suffix Scene
