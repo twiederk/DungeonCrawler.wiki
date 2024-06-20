@@ -30,6 +30,10 @@
 * exported project to create release artifact
 * Remove unused font
 
+* test_Character.gd => instantiate()
+* test_GameSystem.gd => instantiate()
+* test_FogOfWarScene.gd => instantiate()
+* test_MonsterScene.gd => instantiate()
 
 
 
