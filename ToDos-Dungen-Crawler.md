@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Display intro when game starts at Hirschhorn castle
 * [DONE] Add throne room with Lord of Hirschhorn to Hirschhorn castle
-* Display game version in lower left corner
+* [DONE] Display game version in lower left corner
 
 
 
