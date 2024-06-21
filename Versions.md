@@ -1,4 +1,11 @@
 # Version 1.14.0 (21.06.2024)
+* Add throne room with Lord of Hirschhorn to Hirschhorn castle
+* Display intro when game starts at Hirschhorn castle
+* Display game version in lower left corner
+* Rename Combat, CombatInit to Battle, BattleInit
+
+
+# Version 1.14.0 (21.06.2024)
 * Added Old Mine quest
 * Refactored CombatInit to use CreatureResources for Monsters and Characters
 
