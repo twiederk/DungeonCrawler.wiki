@@ -1,12 +1,6 @@
 # Requirements
 ## Business
-* Complete quest with skeletons in old mine
-  * Lord of Hirschhorn congrats player when skeleton chief is killed
-  * Improve KoboldCaveMap
-    * Layout
-    * Encounters
-  * Improve HirschhornCastleMap
-    * Rooms and walls
+* [DONE] Lord of Hirschhorn congrats player when skeleton chief is killed
 * [DONE] Improve readability of text (see [bradley video](https://www.youtube.com/watch?v=LOhfqjmasi0&list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC&index=5&t=3643s))
 
 
@@ -39,3 +33,4 @@
   * Combat.get_battlefield() always creates a new battlefield
   * Combat._ready() call Battlefield.new().place_characters and Battlefield.new().place_monsters
 * Add translation to game
+* Add spell "Summon Skeletons" to Skeleton chief 
