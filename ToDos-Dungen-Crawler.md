@@ -13,7 +13,7 @@
 
 ## Technical
 * [DONE] Move Combat.TILE_SIZE to Battlefield.TILE_SIZE
-* Use CreatureResources for Monsters and Characters
+* [DONE] Use CreatureResources for Monsters and Characters
 * Restructure tests
   * use only on directory for all tests
   * Tests, which instanciate a scene get the suffix Scene
