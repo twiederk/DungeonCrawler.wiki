@@ -1,4 +1,4 @@
-# Version 1.14.0 (21.06.2024)
+# Version 1.15.0 (21.06.2024)
 * Add throne room with Lord of Hirschhorn to Hirschhorn castle
 * Display intro when game starts at Hirschhorn castle
 * Display game version in lower left corner
