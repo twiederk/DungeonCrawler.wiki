@@ -12,7 +12,6 @@
 * Find solution for relationship of Combat and Battlefield
   * Combat.get_battlefield() always creates a new battlefield
   * Combat._ready() call Battlefield.new().place_characters and Battlefield.new().place_monsters
-* Learn to use variable Autoload variables and functions in dialogic
 
 
 
