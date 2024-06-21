@@ -14,17 +14,11 @@
 ## Technical
 * [DONE] Move Combat.TILE_SIZE to Battlefield.TILE_SIZE
 * [DONE] Use CreatureResources for Monsters and Characters
-* Restructure tests
-  * use only on directory for all tests
-  * Tests, which instanciate a scene get the suffix Scene
+* [DONE] Restructure tests
 
 
 
 # To-Dos
-* test_Character.gd => instantiate()
-* test_GameSystem.gd => instantiate()
-* test_FogOfWarScene.gd => instantiate()
-* test_MonsterScene.gd => instantiate()
 
 
 
