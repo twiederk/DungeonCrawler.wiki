@@ -8,7 +8,7 @@
 
 ## Technical
 * [DONE] Rename Combat, CombatInit to Battle, BattleInit
-* Rename EncounterStats to BattleStats or can the required stats passed, maybe via constructor?
+* [DONE] Remove EncounterStats
 * [DONE] Solve relationship between Battle and Battlefield
 
 
