@@ -7,7 +7,7 @@
     * Encounters
   * Improve HirschhornCastleMap
     * Rooms and walls
-* Improve readability of text (see [bradley video](https://www.youtube.com/watch?v=LOhfqjmasi0&list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC&index=5&t=3643s))
+* [DONE] Improve readability of text (see [bradley video](https://www.youtube.com/watch?v=LOhfqjmasi0&list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC&index=5&t=3643s))
 
 
 
@@ -39,3 +39,6 @@
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
   * Move positioning of charaters and monsters from CombatInit to Battlefield
   * move Battler.get_battlefield_position() to Battlefield
+* Find solution for relationship of Combat and Battlefield
+  * Combat.get_battlefield() always creates a new battlefield
+  * Combat._ready() call Battlefield.new().place_characters and Battlefield.new().place_monsters
