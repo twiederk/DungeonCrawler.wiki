@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Display intro when game starts at Hirschhorn castle
-* Add throne room with Lord of Hirschhorn to Hirschhorn castle
+* [DONE] Add throne room with Lord of Hirschhorn to Hirschhorn castle
 * Display game version in lower left corner
 
 
