@@ -21,10 +21,7 @@
 
 
 # To-Dos
-* Replace dictionary of PlayerStats with CreatureStats
-  * Create a method in CombatInit, which creates Battlers out of CreatureStats, call it twice for characters and monsters
-  * Move functionallity from CombatInit to Battlefield
-
+* Fix bug in battle, when somehow no path is found. Seems like wrong attack_position
 * test_Character.gd => instantiate()
 * test_GameSystem.gd => instantiate()
 * test_FogOfWarScene.gd => instantiate()
