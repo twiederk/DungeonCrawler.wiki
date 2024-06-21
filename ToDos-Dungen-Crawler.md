@@ -1,8 +1,7 @@
 # Requirements
 ## Business
+* [DONE] Display intro when game starts at Hirschhorn castle
 * Add throne room with Lord of Hirschhorn to Hirschhorn castle
-* Display intro when game starts at Hirschhorn castle
-  * "_Ihr seid Prinzessen Linda und Ritter Leon im Dienste des Grafen von Hirschhorn. Der Graf hat euch in seinen Thronsaal beordert, um euch einen Auftrag zu erteilen._"
 * Display game version in lower left corner
 
 
