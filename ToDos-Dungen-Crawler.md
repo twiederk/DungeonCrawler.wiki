@@ -21,8 +21,6 @@
 
 
 # To-Dos
-* exported project to create release artifact
-
 * Replace dictionary of PlayerStats with CreatureStats
   * Refactor CombatInit.create_charactors to use CreatureStats
   * Delete dictionary of character data in Stats.gd
