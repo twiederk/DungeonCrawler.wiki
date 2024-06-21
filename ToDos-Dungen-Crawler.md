@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Rename Combat, CombatInit to Battle, BattleInit
+* [DONE] Rename Combat, CombatInit to Battle, BattleInit
 * Rename EncounterStats to BattleStats or can the required stats passed, maybe via constructor?
 * Find solution for relationship of Combat and Battlefield
   * Combat.get_battlefield() always creates a new battlefield
