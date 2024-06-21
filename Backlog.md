@@ -1,13 +1,8 @@
 # Combat
-* Rename Combat to Battle
-* Rename EncounterStats to BattleStats
 * Battlefield.TILE_SIZE should only be used in Battlefield script
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
   * Move positioning of charaters and monsters from CombatInit to Battlefield
   * move Battler.get_battlefield_position() to Battlefield
-* Find solution for relationship of Combat and Battlefield
-  * Combat.get_battlefield() always creates a new battlefield
-  * Combat._ready() call Battlefield.new().place_characters and Battlefield.new().place_monsters
 * Bug: Monster is not attacking when it reaches character after movement
 * Bug: Monster doesn't show TurnIndicator
 * Improve display of HealthBar, Name and TurnIndicator of Character, so they do not overlap
@@ -36,8 +31,6 @@
 
 
 # Game
-* Display intro when game starts at Hirschhorn castle
-  * "_Ihr seid Prinzessen Linda und Ritter Leon im Dienste des Grafen von Hirschhorn. Der Graf hat euch in seinen Thronsaal beordert, um euch einen Auftrag zu erteilen._"
 * Add translation to game
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
@@ -60,7 +53,6 @@
   * land with light green
 * Add boat to cross river
 ## Hirschhorn castle
-  * Add throne room with Lord of Hirschhorn
   * Add stable with horses
   * Add priest (healing)
   * Add hunter
@@ -76,9 +68,7 @@
 
 
 # Technical
-* Display game version in lower left corner
 * Remove all debugger warnings during test execution
 * Remove GameInit.create_items(), Item scene and script?
 * Remove all single sprites (Encounter, Person) and use sprite sheet instead
-* Update dialogic
-* Learn to use variable properly in dialogic
+* Use stable version Dialogic 2.0
