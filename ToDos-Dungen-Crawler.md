@@ -21,7 +21,6 @@
 
 
 # To-Dos
-* Fix bug in battle, when somehow no path is found. Seems like wrong attack_position
 * test_Character.gd => instantiate()
 * test_GameSystem.gd => instantiate()
 * test_FogOfWarScene.gd => instantiate()
