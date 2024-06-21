@@ -31,6 +31,7 @@
 
 
 # Game
+* Party gets XPs from Graf of Horrified after solving the old mine quest
 * Add real D&D values to characters and monsters
 * CreatureStats of characters must be retained after battle
 * Add translation to game
