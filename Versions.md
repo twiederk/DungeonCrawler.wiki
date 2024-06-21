@@ -1,4 +1,9 @@
-# Versioin 1.13.0 (19.06.2024)
+# Version 1.14.0 (21.06.2024)
+* Added Old Mine quest
+* Refactored CombatInit to use CreatureResources for Monsters and Characters
+
+
+# Version 1.13.0 (19.06.2024)
 * Added movement to monsters
 * Fixed unit tests
 
