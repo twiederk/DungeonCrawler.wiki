@@ -31,6 +31,8 @@
 
 
 # Game
+* Add real D&D values to characters and monsters
+* CreatureStats of characters must be retained after battle
 * Add translation to game
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
