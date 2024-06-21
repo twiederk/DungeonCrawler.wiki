@@ -22,8 +22,6 @@
 
 # To-Dos
 * Replace dictionary of PlayerStats with CreatureStats
-  * Refactor CombatInit.create_charactors to use CreatureStats
-  * Delete dictionary of character data in Stats.gd
   * Refactor CombatInit.create_monsters to use CreatureStats, which are created out of MonsterResource.to_creature_stats()
   * Create a method in CombatInit, which creates Battlers out of CreatureStats, call it twice for characters and monsters
   * Move functionallity from CombatInit to Battlefield
