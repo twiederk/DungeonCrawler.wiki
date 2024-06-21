@@ -14,12 +14,6 @@
 ## Technical
 * [DONE] Move Combat.TILE_SIZE to Battlefield.TILE_SIZE
 * Use CreatureResources for Monsters and Characters
-  * Replace dictionary of PlayerStats with CreatureStats
-    * Refactor CombatInit.create_charactors to use CreatureStats
-    * Delete dictionary of character data in Stats.gd
-    * Refactor CombatInit.create_monsters to use CreatureStats, which are created out of MonsterResource.to_creature_stats()
-    * Create a method in CombatInit, which creates Battlers out of CreatureStats, call it twice for characters and monsters
-    * Move functionallity from CombatInit to Battlefield
 * Restructure tests
   * use only on directory for all tests
   * Tests, which instanciate a scene get the suffix Scene
@@ -28,7 +22,13 @@
 
 # To-Dos
 * exported project to create release artifact
-* Remove unused font
+
+* Replace dictionary of PlayerStats with CreatureStats
+  * Refactor CombatInit.create_charactors to use CreatureStats
+  * Delete dictionary of character data in Stats.gd
+  * Refactor CombatInit.create_monsters to use CreatureStats, which are created out of MonsterResource.to_creature_stats()
+  * Create a method in CombatInit, which creates Battlers out of CreatureStats, call it twice for characters and monsters
+  * Move functionallity from CombatInit to Battlefield
 
 * test_Character.gd => instantiate()
 * test_GameSystem.gd => instantiate()
