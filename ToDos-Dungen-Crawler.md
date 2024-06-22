@@ -6,9 +6,9 @@
     * Create algorithm to place monsters in combat
     * Create algorithm to place characters in combat
   * Display when character has died (UF)
-  * send end turn command only after the monster has moved (check await command)
+  * Send end turn command only after the monster has moved (check await command)
 * Hirschhorn castle
-  * Characters can walk over guards (UF)
+  * [DONE] Characters can walk over guards (UF)
   * [DONE] Fix typo: Prinzessen -> Prinzessin, beordert -> gerufen (UF)
 * World
   * I want to keep the button pressed to move (UF)
