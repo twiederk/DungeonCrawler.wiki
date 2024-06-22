@@ -9,7 +9,7 @@
   * send end turn command only after the monster has moved (check await command)
 * Hirschhorn castle
   * Characters can walk over guards (UF)
-  * Fix typo: Prinzessen -> Prinzessin, beordert -> gerufen (UF)
+  * [DONE] Fix typo: Prinzessen -> Prinzessin, beordert -> gerufen (UF)
 * World
   * I want to keep the button pressed to move (UF)
 
