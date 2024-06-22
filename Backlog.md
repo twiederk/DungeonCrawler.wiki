@@ -1,13 +1,16 @@
+* Combat
+  * send end turn command only after the monster has moved (check await command)
+  * Leon should start the battle
+  * Bug: Monster is not attacking when it reaches character after movement
+  * Bug: Monster doesn't show TurnIndicator
+  * Add real D&D values to characters and monsters
+* Hirschhorn castle
+  * Characters can walk over guards
+  * Fix type: Prinzessen -> Prinzessin
+
+
 # Combat
-* Leon should start the battle
-* Battlefield.TILE_SIZE should only be used in Battlefield script
-  * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
-  * Move positioning of charaters and monsters from CombatInit to Battlefield
-  * move Battler.get_battlefield_position() to Battlefield
-* Bug: Monster is not attacking when it reaches character after movement
-* Bug: Monster doesn't show TurnIndicator
-* Improve display of HealthBar, Name and TurnIndicator of Character, so they do not overlap
-* Combat should be startable as single scene (F6)
+* CreatureStats of characters must be retained after battle
 * Add skip turn
 * Add cast a spell
 * Add spell "Summon Skeletons" to Skeleton chief 
@@ -29,12 +32,11 @@
 * Create algorithm to place characters in combat
 * Add critical hit
 * Add fumble
+* Improve display of HealthBar, Name and TurnIndicator of Character, so they do not overlap
 
 
 # Game
-* Party gets XPs from Graf of Horrified after solving the old mine quest
-* Add real D&D values to characters and monsters
-* CreatureStats of characters must be retained after battle
+* Party gets XPs from Graf of Hirschhorn after solving the old mine quest
 * Add translation to game
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
@@ -49,6 +51,10 @@
 * Add a weapon to which does more damage
 * Add experience points and level advancement 
 
+# Story
+* A necromancer summons skeleton in the old mine
+
+
 # World
 * Buy or create tileset and replace Ultima tileset
 * Create list of required tiles and sprites
@@ -57,8 +63,6 @@
   * land with light green
 * Add boat to cross river
 ## Hirschhorn castle
-  * Characters can walk over guards
-  * Fix type: Prinzessen -> Prinzessin
   * Add stable with horses
   * Add priest (healing)
   * Add hunter
@@ -79,3 +83,7 @@
 * Remove GameInit.create_items(), Item scene and script?
 * Remove all single sprites (Encounter, Person) and use sprite sheet instead
 * Use stable version Dialogic 2.0
+* Battlefield.TILE_SIZE should only be used in Battlefield script
+  * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
+  * move Battler.get_battlefield_position() to Battlefield
+* Combat should be startable as single scene (F6)
