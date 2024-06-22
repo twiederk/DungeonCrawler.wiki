@@ -11,7 +11,7 @@
   * [DONE] Characters can walk over guards (UF)
   * [DONE] Fix typo: Prinzessen -> Prinzessin, beordert -> gerufen (UF)
 * World
-  * I want to keep the button pressed to move (UF)
+  * [DONE] Move Avatar with pressed movement buttons (UF)
 
 
 ## Technical
