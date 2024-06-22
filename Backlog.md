@@ -1,4 +1,5 @@
 # Combat
+* Leon should start the battle
 * Battlefield.TILE_SIZE should only be used in Battlefield script
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
   * Move positioning of charaters and monsters from CombatInit to Battlefield
@@ -56,6 +57,8 @@
   * land with light green
 * Add boat to cross river
 ## Hirschhorn castle
+  * Characters can walk over guards
+  * Fix type: Prinzessen -> Prinzessin
   * Add stable with horses
   * Add priest (healing)
   * Add hunter
@@ -66,6 +69,7 @@
   * Bartender needs larger TalkDetectionZone
   * Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
   * get weapons and armor
+  * Bug: The Avatar can leave the map to the right of the village
 ## Kobold cave
   * Add chest
 
