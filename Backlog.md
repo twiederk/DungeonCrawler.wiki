@@ -1,15 +1,20 @@
 * Combat
   * send end turn command only after the monster has moved (check await command)
-  * Leon should start the battle
-  * Bug: Monster is not attacking when it reaches character after movement
-  * Bug: Monster doesn't show TurnIndicator
-  * Add real D&D values to characters and monsters
+  * Leon should start the battle (UF)
 * Hirschhorn castle
-  * Characters can walk over guards
-  * Fix type: Prinzessen -> Prinzessin
+  * Characters can walk over guards (UF)
+  * Fix typo: Prinzessen -> Prinzessin, beordert -> gerufen (UF)
+* World
+  * I want to keep the button pressed to move (UF)
+  
+
+  
 
 
 # Combat
+* Add real D&D values to characters and monsters
+* Bug: Monster is not attacking when it reaches character after movement
+* Bug: Monster doesn't show TurnIndicator
 * CreatureStats of characters must be retained after battle
 * Add skip turn
 * Add cast a spell
@@ -24,15 +29,18 @@
   * blink
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
 * Display damage done by battler
-* Display effect when attacked missed
+* Display effect when attacked missed (UF)
 * Support different battlefields (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
 * Display output text in window in game. This window can be shown or hidden.
-* Create algorithm to place monsters in combat
-* Create algorithm to place characters in combat
+* Monsters are to far away (UF)
+  * Create algorithm to place monsters in combat
+  * Create algorithm to place characters in combat
 * Add critical hit
 * Add fumble
 * Improve display of HealthBar, Name and TurnIndicator of Character, so they do not overlap
+* Display when character has died (UF)
+* When player loses the combat he loses the game and the Start menu should be displayed
 
 
 # Game
@@ -41,6 +49,11 @@
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
 * Add GameStartUI
+  * Add Start game button
+  * Add Load game button
+  * Display title image
+  * Display title
+  * Display version number in start menu and remove it from world
 * Add GamePauseUI
 * Add GameOverUI
 * Add save and load game
@@ -56,6 +69,7 @@
 
 
 # World
+* Check camera limits of all villages
 * Buy or create tileset and replace Ultima tileset
 * Create list of required tiles and sprites
 * Tileset is to dark (black background)
@@ -69,8 +83,10 @@
   * Add dwarf (master of coin)
   * Add 2nd floor with room of Linda and Leon
   * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
+  * Count of Hirschhorn should reward characters when quest of old mine is solved
 ## Hirschhorn village
   * Bartender needs larger TalkDetectionZone
+  * Healer should heal characters (UF)
   * Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
   * get weapons and armor
   * Bug: The Avatar can leave the map to the right of the village
