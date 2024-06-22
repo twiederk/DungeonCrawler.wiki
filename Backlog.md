@@ -1,6 +1,10 @@
 * Combat
-  * send end turn command only after the monster has moved (check await command)
   * Leon should start the battle (UF)
+  * Monsters are to far away (UF)
+    * Create algorithm to place monsters in combat
+    * Create algorithm to place characters in combat
+  * Display when character has died (UF)
+  * send end turn command only after the monster has moved (check await command)
 * Hirschhorn castle
   * Characters can walk over guards (UF)
   * Fix typo: Prinzessen -> Prinzessin, beordert -> gerufen (UF)
@@ -33,13 +37,9 @@
 * Support different battlefields (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
 * Display output text in window in game. This window can be shown or hidden.
-* Monsters are to far away (UF)
-  * Create algorithm to place monsters in combat
-  * Create algorithm to place characters in combat
 * Add critical hit
 * Add fumble
 * Improve display of HealthBar, Name and TurnIndicator of Character, so they do not overlap
-* Display when character has died (UF)
 * When player loses the combat he loses the game and the Start menu should be displayed
 
 
@@ -65,7 +65,8 @@
 * Add experience points and level advancement 
 
 # Story
-* A necromancer summons skeleton in the old mine
+Skeletons have recently been spotted in the area around the old mine. They are making the area unsafe. The heroes have to determine where the skeletons come from. The skeletons are summoned by a necromancer in the old mine. The Necromancer used to live in the village of Hirschhorn. The heroes first have to gather information about the Necromancer so that they can enter the old mine. In the old mine they have to defeat the Necromancer.
+
 
 
 # World
