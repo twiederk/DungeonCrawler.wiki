@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Combat
-  * Leon should start the battle (UF)
+  * [DONE] Leon should start the battle (UF)
   * Monsters are to far away (UF)
     * Create algorithm to place monsters in combat
     * Create algorithm to place characters in combat
