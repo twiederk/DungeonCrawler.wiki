@@ -19,7 +19,7 @@
 
 
 # To-Dos
-
+* Bug: Avatar moves to far and can be placed on other side of river!!!
 
 
 # Know-How
