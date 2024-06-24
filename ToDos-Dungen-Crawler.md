@@ -8,7 +8,7 @@
   * [DONE] Monsters are to far away (UF)
     * [DONE] Create algorithm to place monsters in combat
     * [DONE] Create algorithm to place characters in combat
-  * Display when character has died (UF)
+  * [DONE] Display when character has died (UF)
   * Send end turn command only after the monster has moved (check await command)
 * World
   * Move Avatar with pressed movement buttons (UF)
