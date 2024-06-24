@@ -6,12 +6,10 @@
 * Combat
   * [DONE] Leon should start the battle (UF)
   * [DONE] Monsters are to far away (UF)
-    * [DONE] Create algorithm to place monsters in combat
-    * [DONE] Create algorithm to place characters in combat
-  * [DONE] Display when character has died (UF)
-  * Send end turn command only after the monster has moved (check await command)
-* World
-  * Move Avatar with pressed movement buttons (UF)
+    * [DONE] Create algorithm to place monsters in battle
+    * [DONE] Create algorithm to place characters in battle
+  * [DONE] Display dead body when character has died (UF)
+  * [DONE] Send end turn command only after the monster has moved (check await command)
 
 
 ## Technical
@@ -28,4 +26,9 @@
 
 
 # Ideas
-* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
+* Combat
+  * Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
+  * Hide facing direction (red square) when charater is dead
+  * Add attack animation and send end_turn() after animation is finished
+* World
+  * Move Avatar with pressed movement buttons (UF)
