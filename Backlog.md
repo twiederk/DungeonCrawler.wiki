@@ -1,7 +1,5 @@
 # Combat
 * Add real D&D values to characters and monsters
-* Bug: Monster is not attacking when it reaches character after movement
-* Bug: Monster doesn't show TurnIndicator
 * CreatureStats of characters must be retained after battle
 * Add skip turn
 * Add cast a spell
