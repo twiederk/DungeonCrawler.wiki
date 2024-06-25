@@ -6,9 +6,9 @@
 * Combat
   * [DONE] Leon should start the battle (UF)
   * [DONE] Monsters are to far away (UF)
+  * [DONE] Display dead body when character has died (UF)
     * [DONE] Create algorithm to place monsters in battle
     * [DONE] Create algorithm to place characters in battle
-  * [DONE] Display dead body when character has died (UF)
   * [DONE] Send end turn command only after the monster has moved (check await command)
 
 
