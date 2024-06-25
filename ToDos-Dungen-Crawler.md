@@ -22,8 +22,6 @@
   * test_Battlefield: nil
   * test_BattleInit: nil
   * test_Battler: assertion error
-  * test_Charactrr: assertion error
-
 
 
 
