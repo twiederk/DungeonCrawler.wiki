@@ -26,4 +26,4 @@
 
 
 # Ideas
-
+* Remove sound when text is displayed with Dialogic
