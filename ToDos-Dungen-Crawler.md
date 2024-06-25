@@ -20,7 +20,6 @@
 * Fix unit test
   * test_Battle: nil
   * test_Battlefield: nil
-  * test_BattleInit: nil
 
 
 
