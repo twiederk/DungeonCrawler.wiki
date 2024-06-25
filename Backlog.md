@@ -1,6 +1,8 @@
+# Story
+Skeletons have recently been spotted in the area around the old mine. They are making the area unsafe. The heroes have to determine where the skeletons come from. The skeletons are summoned by a necromancer in the old mine. The Necromancer used to live in the village of Hirschhorn. The heroes first have to gather information about the Necromancer so that they can enter the old mine. In the old mine they have to defeat the Necromancer.
+
+
 # Combat
-* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
-* Hide facing direction (red square) when charater is dead
 * Add attack animation and send end_turn() after animation is finished
 * Display name of battler who is on turn
 * Add real D&D values to characters and monsters
@@ -49,20 +51,17 @@
 * Add a weapon to which does more damage
 * Add experience points and level advancement 
 
-# Story
-Skeletons have recently been spotted in the area around the old mine. They are making the area unsafe. The heroes have to determine where the skeletons come from. The skeletons are summoned by a necromancer in the old mine. The Necromancer used to live in the village of Hirschhorn. The heroes first have to gather information about the Necromancer so that they can enter the old mine. In the old mine they have to defeat the Necromancer.
 
 
 
 # World
-* Move Avatar with pressed movement buttons (UF)
+* Add boat to cross river (UF)
 * Check camera limits of all villages
 * Buy or create tileset and replace Ultima tileset
 * Create list of required tiles and sprites
 * Tileset is to dark (black background)
   * water with light blue
   * land with light green
-* Add boat to cross river
 ## Hirschhorn castle
   * Add stable with horses
   * Add priest (healing)
@@ -72,11 +71,8 @@ Skeletons have recently been spotted in the area around the old mine. They are m
   * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
   * Count of Hirschhorn should reward characters when quest of old mine is solved
 ## Hirschhorn village
-  * Bartender needs larger TalkDetectionZone
   * Healer should heal characters (UF)
-  * Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
   * get weapons and armor
-  * Bug: The Avatar can leave the map to the right of the village
 ## Kobold cave
   * Add chest
 
