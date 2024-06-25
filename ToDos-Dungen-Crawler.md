@@ -17,8 +17,7 @@
 
 
 # To-Dos
-* Fix unit test
-  * test_Battle: nil
+* DoD
 
 
 
