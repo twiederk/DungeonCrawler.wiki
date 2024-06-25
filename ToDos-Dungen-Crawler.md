@@ -1,15 +1,6 @@
 # Requirements
 ## Business
-* Hirschhorn castle
-  * [DONE] Characters can walk over guards (UF)
-  * [DONE] Fix typo: Prinzessen -> Prinzessin, beordert -> gerufen (UF)
-* Combat
-  * [DONE] Leon should start the battle (UF)
-  * [DONE] Monsters are to far away (UF)
-  * [DONE] Display dead body when character has died (UF)
-    * [DONE] Create algorithm to place monsters in battle
-    * [DONE] Create algorithm to place characters in battle
-  * [DONE] Send end turn command only after the monster has moved (check await command)
+
 
 
 ## Technical
@@ -17,7 +8,7 @@
 
 
 # To-Dos
-* DoD
+* exported project to create release artifact
 
 
 
