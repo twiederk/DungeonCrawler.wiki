@@ -7,7 +7,7 @@
 * World
   * Move Avatar with pressed movement buttons (UF)
 * Combat
-  * Hide facing direction (red square) when charater is dead
+  * [DONE] Hide facing direction (red square) when charater is dead
 
 
 
@@ -27,3 +27,4 @@
 
 # Ideas
 * Remove sound when text is displayed with Dialogic
+* Analyse why it takes long to close the game
