@@ -1,3 +1,10 @@
+# Version 1.16.0 (25.06.2024)
+* Leon starts first in battle
+* Created Battlefield scene and added it to Battle. Implemented placement of battlers using markers of Battlefield scene
+* Display dead character body
+* Implemented movement with movement timer
+
+
 # Version 1.15.0 (21.06.2024)
 * Add throne room with Lord of Hirschhorn to Hirschhorn castle
 * Display intro when game starts at Hirschhorn castle
