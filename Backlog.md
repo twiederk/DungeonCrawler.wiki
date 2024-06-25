@@ -1,4 +1,8 @@
 # Combat
+* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
+* Hide facing direction (red square) when charater is dead
+* Add attack animation and send end_turn() after animation is finished
+* Display name of battler who is on turn
 * Add real D&D values to characters and monsters
 * CreatureStats of characters must be retained after battle
 * Add skip turn
@@ -51,6 +55,7 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # World
+* Move Avatar with pressed movement buttons (UF)
 * Check camera limits of all villages
 * Buy or create tileset and replace Ultima tileset
 * Create list of required tiles and sprites
