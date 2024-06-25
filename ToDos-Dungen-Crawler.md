@@ -1,9 +1,18 @@
 # Requirements
 ## Business
+* Hirschhorn Village
+  * Bartender needs larger TalkDetectionZone (UF)
+  * Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
+  * Bug: The Avatar can leave the map to the right of the village
+* World
+  * Move Avatar with pressed movement buttons (UF)
+* Combat
+  * Hide facing direction (red square) when charater is dead
 
 
 
 ## Technical
+* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
 
 
 
