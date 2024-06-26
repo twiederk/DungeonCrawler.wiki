@@ -69,6 +69,7 @@ Skeletons have recently been spotted in the area around the old mine. They are m
   * Add dwarf (master of coin)
   * Add 2nd floor with room of Linda and Leon
   * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
+  * Count of Hirschhorn should give characters gold so they could buy armor and weapon and other equipment
   * Count of Hirschhorn should reward characters when quest of old mine is solved
 ## Hirschhorn village
   * Healer should heal characters (UF)
