@@ -28,3 +28,4 @@
 * Remove sound when text is displayed with Dialogic
 * Analyse why it takes long to close the game
 * Change root node of Person from CharacterBody2D to Node2D
+* Each Map needs its own subdirectory for timelines: Dialogic/HirschhornVillage, Dialogic/HirschhornCastle
