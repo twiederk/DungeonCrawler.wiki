@@ -3,7 +3,7 @@
 * Hirschhorn Village
   * [DONE] Bartender needs larger TalkDetectionZone (UF)
   * Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
-  * Bug: The Avatar can leave the map to the right of the village
+  * [DONE] Bug: The Avatar can leave the map to the right of the village
 * World
   * Move Avatar with pressed movement buttons (UF)
 * Combat
