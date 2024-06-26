@@ -2,8 +2,9 @@
 ## Business
 * Hirschhorn Village
   * [DONE] Bartender needs larger TalkDetectionZone (UF)
-  * Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
-  * [DONE] Bug: The Avatar can leave the map to the right of the village
+  * [DONE] Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
+  * [DONE] Bug: Camera limits allow to show areas outside of Hirschhorn villages
+  * Bug: The Avatar can leave the map to the right of the village
 * World
   * Move Avatar with pressed movement buttons (UF)
 * Combat
@@ -27,6 +28,7 @@
 # Ideas
 * Remove sound when text is displayed with Dialogic
 * Analyse why it takes long to close the game
-* Change root node of Person from CharacterBody2D to Node2D
+* Person scene: change root node from CharacterBody2D to Node2D
+* Location scene: property scene name should be of type PackedScene
 * Each Map needs its own subdirectory for timelines: Dialogic/HirschhornVillage, Dialogic/HirschhornCastle
 * Framer in HirschhornVillage needs timeline
