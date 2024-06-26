@@ -18,6 +18,10 @@
 
 
 # To-Dos
+* Person scene: change root node from CharacterBody2D to Area2D
+* Location scene: property scene name should be of type PackedScene
+* Framer in HirschhornVillage needs timeline
+* Each Map needs its own subdirectory for timelines: Dialogic/HirschhornVillage, Dialogic/HirschhornCastle
 
 
 
@@ -28,7 +32,3 @@
 # Ideas
 * Remove sound when text is displayed with Dialogic
 * Analyse why it takes long to close the game
-* Person scene: change root node from CharacterBody2D to Node2D
-* Location scene: property scene name should be of type PackedScene
-* Each Map needs its own subdirectory for timelines: Dialogic/HirschhornVillage, Dialogic/HirschhornCastle
-* Framer in HirschhornVillage needs timeline
