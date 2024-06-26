@@ -31,7 +31,6 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # Game
-* Party gets XPs from Graf of Hirschhorn after solving the old mine quest
 * Add translation to game
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
@@ -71,6 +70,7 @@ Skeletons have recently been spotted in the area around the old mine. They are m
   * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
   * Count of Hirschhorn should give characters gold so they could buy armor and weapon and other equipment
   * Count of Hirschhorn should reward characters when quest of old mine is solved
+  * Party should get XPs after solving the old mine quest
 ## Hirschhorn village
   * Healer should heal characters (UF)
   * get weapons and armor
