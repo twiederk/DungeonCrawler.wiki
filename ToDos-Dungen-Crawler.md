@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Hirschhorn Village
-  * Bartender needs larger TalkDetectionZone (UF)
+  * [DONE] Bartender needs larger TalkDetectionZone (UF)
   * Avatar always appears on bridge after leaving Hirschhorn village and can't get to castle then
   * Bug: The Avatar can leave the map to the right of the village
 * World
@@ -29,3 +29,4 @@
 * Analyse why it takes long to close the game
 * Change root node of Person from CharacterBody2D to Node2D
 * Each Map needs its own subdirectory for timelines: Dialogic/HirschhornVillage, Dialogic/HirschhornCastle
+* Framer in HirschhornVillage needs timeline
