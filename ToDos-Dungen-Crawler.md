@@ -19,8 +19,12 @@
 
 # To-Dos
 * MapBorders
+  * Which position must be set? Area2D, CollisionShape2D or Rect2?
+  * fix test
   * arguments: limit and tile_size
-  * north: 0, 0, limit.x, tile_size
+  * south:
+  * east:
+  * west
 * Person scene: change root node from CharacterBody2D to Area2D
 * Location scene: property scene name should be of type PackedScene
 * Framer in HirschhornVillage needs timeline
