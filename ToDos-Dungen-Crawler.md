@@ -18,13 +18,6 @@
 
 
 # To-Dos
-* MapBorders
-  * Which position must be set? Area2D, CollisionShape2D or Rect2?
-  * fix test
-  * arguments: limit and tile_size
-  * south:
-  * east:
-  * west
 * Person scene: change root node from CharacterBody2D to Area2D
 * Location scene: property scene name should be of type PackedScene
 * Framer in HirschhornVillage needs timeline
@@ -39,3 +32,4 @@
 # Ideas
 * Remove sound when text is displayed with Dialogic
 * Analyse why it takes long to close the game
+* Create World/Maps folder to move all maps in this folder
