@@ -18,7 +18,9 @@
 
 
 # To-Dos
-* BorderScene: Top, bottom, left, right rect which block the avatar. There size is set using the tilemap size like the camera limits
+* MapBorders
+  * arguments: limit and tile_size
+  * north: 0, 0, limit.x, tile_size
 * Person scene: change root node from CharacterBody2D to Area2D
 * Location scene: property scene name should be of type PackedScene
 * Framer in HirschhornVillage needs timeline
