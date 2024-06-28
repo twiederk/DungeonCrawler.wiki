@@ -34,3 +34,4 @@
 * Framer in HirschhornVillage needs timeline
 * Each Map needs its own subdirectory for timelines: Dialogic/HirschhornVillage, Dialogic/HirschhornCastle
 * Check IntelliJ with Godot und Github Copilot
+* Replace use of "ui_*" actions for movement with own action in Avactar.gd
