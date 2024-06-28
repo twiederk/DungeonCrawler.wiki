@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Bug: Talk to count of Hirschhorn doesn's work anymore
+* [DONE] Bug: Talk to count of Hirschhorn doesn's work anymore
 * Framer in HirschhornVillage needs timeline
 * CreatureStats of characters must be retained after battle
 * Remove sound when text is displayed with Dialogic
