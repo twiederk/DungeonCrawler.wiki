@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Animate persons you can talk to
+* [DONE] Animate persons you can talk to
 * Add more story line
 
 
