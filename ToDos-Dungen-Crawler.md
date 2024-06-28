@@ -2,8 +2,8 @@
 ## Business
 * [DONE] Bug: Talk to count of Hirschhorn doesn's work anymore
 * [DONE] Framer in HirschhornVillage needs timeline
+* [DONE] Remove sound when text is displayed with Dialogic
 * CreatureStats of characters must be retained after battle
-* Remove sound when text is displayed with Dialogic
 
 
 
