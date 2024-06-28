@@ -26,3 +26,4 @@
 
 # Ideas
 * Display characters stats
+* Position Avatar according to to the side he entered Hirschhorn village
