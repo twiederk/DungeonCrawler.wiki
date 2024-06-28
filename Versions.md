@@ -1,3 +1,8 @@
+# Version 1.19.0 (28.06.2024)
+* Added animation to persons you can talk to
+* Added more story line
+
+
 # Version 1.18.0 (28.06.2024)
 * Added timeline to framer in Hirschhorn village
 * Removed sound when text is displayed with Dialogic
