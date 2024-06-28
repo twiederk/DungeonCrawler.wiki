@@ -11,7 +11,7 @@
 * [DONE] Create World/Maps folder to move all maps in this folder
 * [DONE] Each Map needs its own subdirectory for timelines: Dialogic/HirschhornVillage, Dialogic/HirschhornCastle
 * Replace use of "ui_*" actions for movement with own action in Avactar.gd
-* Check IntelliJ with Godot und Github Copilot
+* [DONE] Check IntelliJ with Godot und Github Copilot
 
 
 
@@ -28,3 +28,4 @@
 * Display characters stats
 * Position Avatar according to to the side he entered Hirschhorn village
 * Animate persons you can talk to
+* Animate environment (water, fountain)
