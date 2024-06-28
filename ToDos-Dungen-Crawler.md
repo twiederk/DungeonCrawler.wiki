@@ -8,10 +8,10 @@
 
 
 ## Technical
-* Create World/Maps folder to move all maps in this folder
+* [DONE] Create World/Maps folder to move all maps in this folder
 * Each Map needs its own subdirectory for timelines: Dialogic/HirschhornVillage, Dialogic/HirschhornCastle
-* Check IntelliJ with Godot und Github Copilot
 * Replace use of "ui_*" actions for movement with own action in Avactar.gd
+* Check IntelliJ with Godot und Github Copilot
 
 
 
