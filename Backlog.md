@@ -1,10 +1,11 @@
 # Story
 Skeletons have recently been spotted in the area around the old mine. They are making the area unsafe. The heroes have to determine where the skeletons come from. The skeletons are summoned by a necromancer in the old mine. The Necromancer used to live in the village of Hirschhorn. The heroes first have to gather information about the Necromancer so that they can enter the old mine. In the old mine they have to defeat the Necromancer.
-
+## Old mine quest
+* The gate of the old mine is closed and the characters must get the key to the mine first.
+* The characters must search through the room of Jakob in Hirschhorn village to get more information about his background story (maybe he is a powerful wizard, but his wife died by one of his experiements and he got insane about this)
 
 
 # Combat
-* CreatureStats of characters must be retained after battle
 * Add attack animation and send end_turn() after animation is finished
 * Display name of battler who is on turn
 * Add real D&D values to characters and monsters
@@ -32,6 +33,9 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # Game
+* Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
+* Bug: Dialogic displays "n]"
+* Bug: Avatar moves when selecting choices in Dialog timeline
 * Display characters stats
 * Add translation to game
 * Try other shortcut for talk (Enter key)
@@ -51,15 +55,13 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 * Play sound when player moves
 * Add a weapon to which does more damage
 * Add experience points and level advancement 
-
-
+* Release game on steam
 
 
 # World
-* Animate environment (water, fountain)
 * Add boat to cross river (UF)
+* Animate environment (water, fountain)
 * Buy or create tileset and replace Ultima tileset
-* Create list of required tiles and sprites
 * Tileset is to dark (black background)
   * water with light blue
   * land with light green
@@ -82,15 +84,12 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # Technical
-* Remove all debugger warnings during test execution
+* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
 * Remove GameInit.create_items(), Item scene and script?
-* Remove all single sprites (Encounter, Person) and use sprite sheet instead
+* Remove all debugger warnings during test execution
 * Use stable version Dialogic 2.0
 * Battlefield.TILE_SIZE should only be used in Battlefield script
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
   * move Battler.get_battlefield_position() to Battlefield
-* Combat should be startable as single scene (F6)
-* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
 * Analyse why it takes long to close the game
-* Person scene: change root node from CharacterBody2D to Area2D
 * Location scene: property scene name should be of type PackedScene
