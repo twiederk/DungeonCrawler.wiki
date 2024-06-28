@@ -1,3 +1,9 @@
+# Version 1.18.0 (28.06.2024)
+* Added timeline to framer in Hirschhorn village
+* Removed sound when text is displayed with Dialogic
+* Bug Fix: Talk to persons didn't start
+
+
 # Version 1.17.0 (28.06.2024)
 * Added Avatar movement with pressed keys
 * Bug Fix: Avatar bound to map
