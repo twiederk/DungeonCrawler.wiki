@@ -1,3 +1,9 @@
+# Version 1.17.0 (28.06.2024)
+* Added Avatar movement with pressed keys
+* Bug Fix: Avatar bound to map
+* Bug Fix: Camera shows only map
+
+
 # Version 1.16.0 (25.06.2024)
 * Leon starts first in battle
 * Created Battlefield scene and added it to Battle. Implemented placement of battlers using markers of Battlefield scene
