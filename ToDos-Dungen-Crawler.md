@@ -25,6 +25,7 @@
 
 
 # Ideas
+* Bug: Talk to count of Hirschhorn doesn's work anymore
 * Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
 * Remove sound when text is displayed with Dialogic
 * Analyse why it takes long to close the game
