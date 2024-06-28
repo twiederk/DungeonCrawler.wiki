@@ -6,14 +6,13 @@
   * [DONE] Bug: Camera limits allow to show areas outside of Hirschhorn villages
   * [DONE] Bug: The Avatar can leave the map to the right of the village
 * World
-  * Move Avatar with pressed movement buttons (UF)
+  * [DONE] Move Avatar with pressed movement buttons (UF)
 * Combat
   * [DONE] Hide facing direction (red square) when charater is dead
 
 
 
 ## Technical
-* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
 
 
 
@@ -26,6 +25,7 @@
 
 
 # Ideas
+* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
 * Remove sound when text is displayed with Dialogic
 * Analyse why it takes long to close the game
 * Create World/Maps folder to move all maps in this folder
