@@ -2,7 +2,9 @@
 Skeletons have recently been spotted in the area around the old mine. They are making the area unsafe. The heroes have to determine where the skeletons come from. The skeletons are summoned by a necromancer in the old mine. The Necromancer used to live in the village of Hirschhorn. The heroes first have to gather information about the Necromancer so that they can enter the old mine. In the old mine they have to defeat the Necromancer.
 
 
+
 # Combat
+* CreatureStats of characters must be retained after battle
 * Add attack animation and send end_turn() after animation is finished
 * Display name of battler who is on turn
 * Add real D&D values to characters and monsters
@@ -30,6 +32,7 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # Game
+* Display characters stats
 * Add translation to game
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
@@ -53,6 +56,7 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # World
+* Animate environment (water, fountain)
 * Add boat to cross river (UF)
 * Buy or create tileset and replace Ultima tileset
 * Create list of required tiles and sprites
@@ -72,6 +76,7 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 ## Hirschhorn village
   * Healer should heal characters (UF)
   * get weapons and armor
+  * Position Avatar according to to the side he entered Hirschhorn village
 ## Kobold cave
   * Add chest
 
