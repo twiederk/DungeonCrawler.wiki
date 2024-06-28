@@ -6,7 +6,6 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 * Add attack animation and send end_turn() after animation is finished
 * Display name of battler who is on turn
 * Add real D&D values to characters and monsters
-* CreatureStats of characters must be retained after battle
 * Add skip turn
 * Add cast a spell
 * Add spell "Summon Skeletons" to Skeleton chief 
@@ -55,7 +54,6 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 # World
 * Add boat to cross river (UF)
-* Check camera limits of all villages
 * Buy or create tileset and replace Ultima tileset
 * Create list of required tiles and sprites
 * Tileset is to dark (black background)
@@ -87,3 +85,7 @@ Skeletons have recently been spotted in the area around the old mine. They are m
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
   * move Battler.get_battlefield_position() to Battlefield
 * Combat should be startable as single scene (F6)
+* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
+* Analyse why it takes long to close the game
+* Person scene: change root node from CharacterBody2D to Area2D
+* Location scene: property scene name should be of type PackedScene
