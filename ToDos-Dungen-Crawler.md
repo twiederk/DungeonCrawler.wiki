@@ -11,10 +11,6 @@
 * Add doors to Hirschhorn Castle
 ### Hirschhorn village
 * Healer Pedro should heal characters (UF)
-* Typos:
-  * Healer Pedro: "wir brauchen Heilung?" <= remove question mark
-  * Healer Pedro: "Ich dachte Jakob wollte (s)ich"
-  * Healer Pedro: "Add Gehabt euch wohl option"
 
 
 
