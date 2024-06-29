@@ -4,7 +4,7 @@
 * Display "You Won" when the player won the battle, currently it player is uncertain when the battle end so "suddenly" (UF)
 * [DONE] Choose different starting frame for each monster, so they don't "dance" together
 ### Dialogic
-* Bug: All persons in Hirschhorn village talk, as the skeletons are already defeated (UF)
+* [DONE] Bug: All persons in Hirschhorn village talk, as the skeletons are already defeated (UF)
 * [DONE] Bug: Dialogic displays "n]" (UF)
 * [DONE] Bug: Avatar moves when selecting choices in Dialog timeline (UF)
 ### Hirschhorn village
