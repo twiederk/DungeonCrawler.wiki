@@ -22,6 +22,7 @@
 
 # To-Dos
 * Fix unit tests
+* Fix debugger warnings in Avatar.gd
 
 
 # Know-How
