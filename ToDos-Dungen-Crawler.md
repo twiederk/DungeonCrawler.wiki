@@ -5,7 +5,7 @@
 * [DONE] Choose different starting frame for each monster, so they don't "dance" together
 ### Dialogic
 * Bug: All persons in Hirschhorn village talk, as the skeletons are already defeated (UF)
-* Bug: Dialogic displays "n]" (UF)
+* [DONE] Bug: Dialogic displays "n]" (UF)
 * [DONE] Bug: Avatar moves when selecting choices in Dialog timeline (UF)
 ### Hirschhorn village
 * Healer Pedro should heal characters (UF)
