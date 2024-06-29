@@ -2,7 +2,7 @@
 ## Business
 ### Battle
 * Display "You Won" when the player won the battle, currently it player is uncertain when the battle end so "suddenly" (UF)
-* Choose different starting frame for each monster, so they don't "dance" together
+* [DONE] Choose different starting frame for each monster, so they don't "dance" together
 ### Dialogic
 * Bug: All persons in Hirschhorn village talk, as the skeletons are already defeated (UF)
 * Bug: Dialogic displays "n]" (UF)
@@ -21,7 +21,7 @@
 
 
 # To-Dos
-
+* Fix unit tests
 
 
 # Know-How
