@@ -6,6 +6,7 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # Combat
+* Display effect when attacked missed (UF)
 * Add healing spell
 * Add animation to healing spell
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
@@ -27,7 +28,6 @@ Skeletons have recently been spotted in the area around the old mine. They are m
   * blink
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
 * Display damage done by battler
-* Display effect when attacked missed (UF)
 * Support different battlefields (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
 * Display output text in window in game. This window can be shown or hidden.
