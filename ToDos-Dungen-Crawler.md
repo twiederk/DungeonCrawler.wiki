@@ -30,4 +30,5 @@
 
 
 # Ideas
+* private variables and functions names should start with an underscore (_)
   
