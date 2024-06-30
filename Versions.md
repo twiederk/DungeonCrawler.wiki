@@ -1,3 +1,8 @@
+# Version 1.20.0 (30.06.2024)
+* Added BattleEndPanel
+* Added healing of party at Hirschhorn village
+
+
 # Version 1.19.0 (28.06.2024)
 * Added animation to persons you can talk to
 * Added more story line
