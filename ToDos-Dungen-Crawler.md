@@ -34,4 +34,6 @@
 * Close BattleEndPanel by pressing space
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
 * Allow to set speed of monster movement animation
+* Add healing spell
+* Add animation to healing spell
   
