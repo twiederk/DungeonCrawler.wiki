@@ -36,4 +36,5 @@
 * Allow to set speed of monster movement animation
 * Add healing spell
 * Add animation to healing spell
+* PlayerStats.character_stats should be private (_character_stats)
   
