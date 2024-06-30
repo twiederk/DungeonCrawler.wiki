@@ -15,7 +15,7 @@
 ## Technical
 * [DONE] Remove all single sprites (Encounter, Person) and use sprite sheet instead
 * [DONE] Person scene: change root node from CharacterBody2D to Area2D
-* CreatureStats of characters must be retained after battle
+* [DONE] CreatureStats of characters must be retained after battle
 * Create list of required tiles and sprites
 
 
