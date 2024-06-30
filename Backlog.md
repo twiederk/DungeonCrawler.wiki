@@ -6,6 +6,10 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # Combat
+* Add healing spell
+* Add animation to healing spell
+* Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
+* Close BattleEndPanel by pressing space
 * Characters should not be able to attack other characters
 * Add attack animation and send end_turn() after animation is finished
 * Display name of battler who is on turn
@@ -34,6 +38,7 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # Game
+* Allow to set speed of monster movement animation
 * Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
 * Display characters stats
 * Add translation to game
@@ -82,12 +87,14 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # Technical
+* private variables and functions names should start with an underscore (_)
+* PlayerStats.character_stats should be private (_character_stats)
 * Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
 * Remove GameInit.create_items(), Item scene and script?
 * Remove all debugger warnings during test execution
-* Use stable version Dialogic 2.0
 * Battlefield.TILE_SIZE should only be used in Battlefield script
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
   * move Battler.get_battlefield_position() to Battlefield
 * Analyse why it takes long to close the game
 * Location scene: property scene name should be of type PackedScene
+* Use stable version Dialogic 2.0
