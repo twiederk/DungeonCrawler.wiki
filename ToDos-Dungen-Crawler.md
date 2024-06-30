@@ -33,4 +33,5 @@
 * private variables and functions names should start with an underscore (_)
 * Close BattleEndPanel by pressing space
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
+* Allow to set speed of monster movement animation
   
