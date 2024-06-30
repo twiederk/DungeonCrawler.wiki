@@ -1,11 +1,14 @@
 # Story
-Skeletons have recently been spotted in the area around the old mine. They are making the area unsafe. The heroes have to determine where the skeletons come from. The skeletons are summoned by a necromancer in the old mine. The Necromancer used to live in the village of Hirschhorn. The heroes first have to gather information about the Necromancer so that they can enter the old mine. In the old mine they have to defeat the Necromancer.
 ## Old mine quest
+Skeletons have recently been spotted in the area around the old mine. They are making the area unsafe. The heroes have to determine where the skeletons come from. The skeletons are summoned by a necromancer in the old mine. The Necromancer used to live in the village of Hirschhorn. The heroes first have to gather information about the Necromancer so that they can enter the old mine. In the old mine they have to defeat the Necromancer.
 * The gate of the old mine is closed and the characters must get the key to the mine first.
 * The characters must search through the room of Jakob in Hirschhorn village to get more information about his background story (maybe he is a powerful wizard, but his wife died by one of his experiements and he got insane about this)
+## Island quest
+In the wood is a lake with an island. On the island is a tower and skeleton. The heros must borrow a boat from a fisher living at the lake. With the boat they can cross the river and kill the skeletons and free the tower.
 
 
 # Combat
+* The health bar of the characters are hidden (UF)
 * Display effect when attacked missed (UF)
 * Add healing spell
 * Add animation to healing spell
@@ -38,6 +41,9 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # Game
+* Add boat to cross river (UF)
+* Why is Leon hurt? (UF)
+* Explain controls at start of game (UF)
 * Allow to set speed of monster movement animation
 * Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
 * Display characters stats
@@ -63,7 +69,8 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 
 
 # World
-* Add boat to cross river (UF)
+* Add flood and dry-out to river (UF)
+* Why do the people now have a black background? (UF)
 * Animate environment (water, fountain)
 * Buy or create tileset and replace Ultima tileset
 * Tileset is to dark (black background)
@@ -82,8 +89,6 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 ## Hirschhorn village
   * get weapons and armor
   * Position Avatar according to to the side he entered Hirschhorn village
-## Kobold cave
-  * Add chest
 
 
 # Technical
