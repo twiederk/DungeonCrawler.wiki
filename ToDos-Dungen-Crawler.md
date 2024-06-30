@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 ### Hirschhorn village
-* Healer Pedro should heal characters (UF)
+* [DONE] Healer Pedro should heal characters (UF)
 ### Battle
 * [DONE] Display "You Won" when the player won the battle, currently it player is uncertain when the battle end so "suddenly" (UF)
 * [DONE] Choose different starting frame for each monster, so they don't "dance" together
