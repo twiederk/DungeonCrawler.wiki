@@ -12,10 +12,7 @@
 
 
 # To-Dos
-* Rename sub directory: OldMine to OLD_MINE
-* Move Dialogic variable gameIntro to C_HRN sub directory
-* Display text when players enter old mine for first time
-
+* Dialogic variables should have the same name as the according timelines
 
 
 # Know-How
