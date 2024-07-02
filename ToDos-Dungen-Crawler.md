@@ -12,7 +12,10 @@
 
 
 # To-Dos
-
+* Document naming convention of Dialogic directories
+* Rename sub directory: OldMine to OLD_MINE
+* Move Dialogic variable gameIntro to C_HRN sub directory
+* Display text when players enter old mine for first time
 
 
 
