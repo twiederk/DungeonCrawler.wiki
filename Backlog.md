@@ -13,7 +13,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * Add healing spell
 * Add animation to healing spell
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
-* Close BattleEndPanel by pressing space
 * Characters should not be able to attack other characters
 * Add attack animation and send end_turn() after animation is finished
 * Display name of battler who is on turn
