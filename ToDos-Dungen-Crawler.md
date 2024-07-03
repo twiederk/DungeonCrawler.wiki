@@ -15,7 +15,7 @@
 
 # To-Dos
 * Check how items work in battle
-* Ceh
+* Check also version 0.12.0
 * Create a new scene for a chest
   * Display sprite of chest from sprite sheet
   * allow to pick up chest with avatar
