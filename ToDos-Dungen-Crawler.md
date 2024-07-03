@@ -14,7 +14,14 @@
 
 
 # To-Dos
-* Dialogic variables should have the same name as the according timelines
+* Create a new scene for a chest
+  * Display sprite of chest from sprite sheet
+  * allow to pick up chest with avatar
+* Display content of chest
+  * create mockup
+    * rectangle window in front of game
+    * Heading chest at the top
+    * below image and name of item, in this case 300 cold coins
 
 
 # Know-How
