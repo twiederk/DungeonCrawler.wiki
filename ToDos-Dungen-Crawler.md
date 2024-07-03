@@ -18,10 +18,10 @@
   * Display sprite of chest from sprite sheet
   * allow to pick up chest with avatar
 * Display content of chest
-  * create mockup
-    * rectangle window in front of game
-    * Heading chest at the top
-    * below image and name of item, in this case 300 cold coins
+  * see ChestMockup in assets project
+  * rectangle window in front of game
+  * Heading chest at the top
+  * below image and name of item, in this case 300 cold coins
 
 
 # Know-How
