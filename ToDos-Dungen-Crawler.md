@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Add chest to old mine
-* Close BattleEndPanel by pressing space
+* [DONE] Close BattleEndPanel by pressing space
 * [DONE] Display timeline by entering Old Mine and by completing quest of Old Mine
 * [DONE] EndBattlePanel display "Sieg!" instead of "You won"
 * [DONE] On the way to Heidelberg there is a wood tile which looks like the avatar is standing in the river.
