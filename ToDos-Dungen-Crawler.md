@@ -14,15 +14,9 @@
 
 
 # To-Dos
-* Check how items work in battle
-* Check also version 0.12.0
-* Create a new scene for a chest
-  * Display sprite of chest from sprite sheet
-  * allow to pick up chest with avatar
 * Display content of chest
-  * see ChestMockup in assets project
-  * rectangle window in front of game
-  * Heading chest at the top
+  * Why are the three items (gold) displayed on top of each other?
+  * Arrange name of item properly centered to image of item
   * below image and name of item, in this case 300 cold coins
 
 
