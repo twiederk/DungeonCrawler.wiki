@@ -106,3 +106,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * Analyse why it takes long to close the game
 * Location scene: property scene name should be of type PackedScene
 * Use stable version Dialogic 2.0
+* Create MonsterManual based on spread sheets (see start of [Inventory System and Loot Table](https://www.youtube.com/watch?v=lZy_tVcJhm4))
+* Create Items based on spread sheets (see start of [Inventory System and Loot Table](https://www.youtube.com/watch?v=lZy_tVcJhm4))
+
