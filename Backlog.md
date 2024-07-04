@@ -29,7 +29,7 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
   * render in red for monsters
   * blink
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
-* Display damage done by battler
+* Display damage done by battler (see [Damage Popups](https://www.youtube.com/watch?v=a_gK4A7SjRI))
 * Support different battlefields (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
 * Display output text in window in game. This window can be shown or hidden.
@@ -46,6 +46,10 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * Allow to set speed of monster movement animation
 * Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
 * Display characters stats
+  * Create own scene
+  * Display idle animation of character
+  * Display character name as title
+  * Display Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add translation to game
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
