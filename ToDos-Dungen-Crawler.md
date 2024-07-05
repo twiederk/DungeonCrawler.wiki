@@ -14,8 +14,10 @@
 
 
 # To-Dos
+* Check if the item sprite sheet can be removed
+* Update Graphic_Usage.txt file
+* Check out video [Inventory System and Loot Table - Godot 4](https://www.youtube.com/watch?v=lZy_tVcJhm4)
 * Display content of chest
-  * Why are the three items (gold) displayed on top of each other?
   * Arrange name of item properly centered to image of item
   * below image and name of item, in this case 300 cold coins
 
