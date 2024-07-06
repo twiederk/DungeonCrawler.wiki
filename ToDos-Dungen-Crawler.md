@@ -14,9 +14,8 @@
 
 
 # To-Dos
-* Check if the item sprite sheet can be removed
-* Update Graphic_Usage.txt file
 * Check out video [Inventory System and Loot Table - Godot 4](https://www.youtube.com/watch?v=lZy_tVcJhm4)
+  * continue at 06:04
 * Display content of chest
   * Arrange name of item properly centered to image of item
   * below image and name of item, in this case 300 cold coins
