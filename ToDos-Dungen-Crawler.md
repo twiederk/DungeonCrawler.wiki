@@ -26,3 +26,4 @@
 * Create weapon resources out of DnD5 spread sheet
 * Create armor resources out of DnD5 spread sheet
 * Create good resources out of DnD5 spread sheet
+* Add loot table to skeleton and skeleton chief
