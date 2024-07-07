@@ -43,6 +43,10 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * Add boat to cross river (UF)
 * Why is Leon hurt? (UF)
 * Explain controls at start of game (UF)
+* Create weapon resources out of DnD5 spread sheet
+* Create armor resources out of DnD5 spread sheet
+* Create good resources out of DnD5 spread sheet
+* Add loot table to skeleton and skeleton chief
 * Allow to set speed of monster movement animation
 * Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
 * Display characters stats
@@ -95,6 +99,8 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # Technical
+* Clean up naming of Autoloads
+* Update GUT
 * private variables and functions names should start with an underscore (_)
 * PlayerStats.character_stats should be private (_character_stats)
 * Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
