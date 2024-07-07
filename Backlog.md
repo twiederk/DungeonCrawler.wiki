@@ -8,7 +8,9 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # User Feedback
-* Where is Jakob? I don't know how to continue after talking with Pedro
+* After picking up sword: "Do have better ... now?" (UF)
+* Gold coin icon: "What is this?" (UF)
+* Where is Jakob? I don't know how to continue after talking with Pedro (UF)
 * The health bar of the characters are hidden (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
