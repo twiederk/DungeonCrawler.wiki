@@ -14,9 +14,7 @@
 
 
 # To-Dos
-* Display content of chest
-  * Arrange name of item properly centered to image of item
-  * below image and name of item, in this case 300 cold coins
+
 
 
 # Know-How
@@ -25,3 +23,6 @@
 
 # Ideas
 * Clean up naming of Autoloads
+* Create weapon resources out of DnD5 spread sheet
+* Create armor resources out of DnD5 spread sheet
+* Create good resources out of DnD5 spread sheet
