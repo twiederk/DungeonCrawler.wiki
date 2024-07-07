@@ -1,3 +1,8 @@
+# Version 1.21.0 (07.07.2024)
+* Added items to Old Mine
+* Bug Fix: Old Mine quest was solved by just leaving the Old Mine
+
+
 # Version 1.20.0 (30.06.2024)
 * Added BattleEndPanel
 * Added healing of party at Hirschhorn village
