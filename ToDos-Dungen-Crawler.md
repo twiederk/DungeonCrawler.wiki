@@ -24,3 +24,4 @@
 
 
 # Ideas
+* Clean up naming of Autoloads
