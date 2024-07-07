@@ -7,9 +7,17 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 In the wood is a lake with an island. On the island is a tower and skeleton. The heros must borrow a boat from a fisher living at the lake. With the boat they can cross the river and kill the skeletons and free the tower.
 
 
-# Combat
+# User Feedback
+* Where is Jakob? I don't know how to continue after talking with Pedro
 * The health bar of the characters are hidden (UF)
 * Display effect when attacked missed (UF)
+* Add boat to cross river (UF)
+* Explain controls at start of game (UF)
+* Add flood and dry-out to river (UF)
+* Why do the people now have a black background? (UF)
+
+
+# Combat
 * Add healing spell
 * Add animation to healing spell
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
@@ -40,9 +48,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # Game
-* Add boat to cross river (UF)
-* Why is Leon hurt? (UF)
-* Explain controls at start of game (UF)
 * Create weapon resources out of DnD5 spread sheet
 * Create armor resources out of DnD5 spread sheet
 * Create good resources out of DnD5 spread sheet
@@ -76,8 +81,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # World
-* Add flood and dry-out to river (UF)
-* Why do the people now have a black background? (UF)
 * Animate environment (water, fountain)
 * Buy or create tileset and replace Ultima tileset
 * Tileset is to dark (black background)
