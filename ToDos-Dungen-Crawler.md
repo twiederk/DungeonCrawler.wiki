@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add chest to old mine
+* [DONE] Add treasure to old mine
 * [DONE] Close BattleEndPanel by pressing space
 * [DONE] Display timeline by entering Old Mine and by completing quest of Old Mine
 * [DONE] EndBattlePanel display "Sieg!" instead of "You won"
@@ -14,7 +14,7 @@
 
 
 # To-Dos
-
+DoD
 
 
 # Know-How
