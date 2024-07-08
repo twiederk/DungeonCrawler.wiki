@@ -13,7 +13,8 @@
 
 
 # To-Dos
-
+Bug: Hide CharacterScreen in Goldhausen
+Bug: CharacterScreen can't be shown in Old Mine
 
 
 # Know-How
