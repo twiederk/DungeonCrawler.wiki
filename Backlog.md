@@ -11,10 +11,9 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * After picking up sword: "Do have better ... now?" (UF)
 * Gold coin icon: "What is this?" (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
-* The health bar of the characters are hidden (UF)
+* Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
-* Explain controls at start of game (UF)
 * Add flood and dry-out to river (UF)
 * Why do the people now have a black background? (UF)
 
@@ -23,7 +22,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * Add healing spell
 * Add animation to healing spell
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
-* Characters should not be able to attack other characters
 * Add attack animation and send end_turn() after animation is finished
 * Display name of battler who is on turn
 * Add real D&D values to characters and monsters
@@ -39,13 +37,11 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
   * render in red for monsters
   * blink
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
-* Display damage done by battler (see [Damage Popups](https://www.youtube.com/watch?v=a_gK4A7SjRI))
 * Support different battlefields (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
 * Display output text in window in game. This window can be shown or hidden.
 * Add critical hit
 * Add fumble
-* Improve display of HealthBar, Name and TurnIndicator of Character, so they do not overlap
 * When player loses the combat he loses the game and the Start menu should be displayed
 
 
@@ -56,11 +52,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * Add loot table to skeleton and skeleton chief
 * Allow to set speed of monster movement animation
 * Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
-* Display characters stats
-  * Create own scene
-  * Display idle animation of character
-  * Display character name as title
-  * Display Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add translation to game
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
