@@ -21,4 +21,5 @@
 
 
 # Ideas
-
+* CharacterScreen should stay hidden or shown in maps depending on selection (add state to PlayerStats)
+* Update CharacterWidgets when Pedro heals the characters
