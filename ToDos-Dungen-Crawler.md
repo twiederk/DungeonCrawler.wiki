@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Check why hit points aren't displayed properly
 * Add CharacterScreen to all maps
 * Add CharacterScreen to battle
 * Implement health bar with colors
