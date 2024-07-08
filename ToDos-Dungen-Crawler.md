@@ -17,7 +17,7 @@
 
 
 # To-Dos
-
+* Add minus sign to damage popup
 
 
 # Know-How
