@@ -27,3 +27,5 @@
 # Ideas
 * Avatar can move while ItemPickupScreen is displayed
 * Continue button on ItemPickupScreen can lose focus, maybe just close item pickup screen by pressing space
+* Create Battler scene and inherit Monster and Character from it
+  * replace `const scene = preload` with `@export var`
