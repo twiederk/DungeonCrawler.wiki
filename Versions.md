@@ -1,3 +1,8 @@
+# Version 1.22.0 (08.07.2024)
+* Display characters stats
+* Display damage done by battler
+
+
 # Version 1.21.0 (07.07.2024)
 * Added items to Old Mine
 * Bug Fix: Old Mine quest was solved by just leaving the Old Mine
