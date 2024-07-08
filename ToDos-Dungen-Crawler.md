@@ -25,3 +25,5 @@
 
 
 # Ideas
+* Avatar can move while ItemPickupScreen is displayed
+* Continue button on ItemPickupScreen can lose focus, maybe just close item pickup screen by pressing space
