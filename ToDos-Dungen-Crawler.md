@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Display characters stats
+* [DONE] Display characters stats
 * [DONE] Leon should start game with full health (UF)
 * [DONE] Display damage done by battler (see [Damage Popups](https://www.youtube.com/watch?v=a_gK4A7SjRI))
 * [DONE] Bug: Items reappear after reloading Old Mine (UF)
@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Add CharacterScreen to all maps
 
 
 
