@@ -14,8 +14,6 @@
 
 # To-Dos
 * Add CharacterScreen to all maps
-* Add CharacterScreen to battle
-* Implement health bar with colors
 
 
 
