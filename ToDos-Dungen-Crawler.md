@@ -17,8 +17,10 @@
 
 
 # To-Dos
-* Add minus sign to damage popup
-* Implement CharacterScreen.add_slot(character)
+* Check why hit points aren't displayed properly
+* Add CharacterScreen to all maps
+* Add CharacterScreen to battle
+* Implement health bar with colors
 
 
 
