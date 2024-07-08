@@ -18,6 +18,8 @@
 
 # To-Dos
 * Add minus sign to damage popup
+* Implement CharacterScreen.add_slot(character)
+
 
 
 # Know-How
