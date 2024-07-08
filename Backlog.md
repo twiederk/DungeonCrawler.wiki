@@ -7,7 +7,6 @@ Skeletons have recently been spotted in the area around the old mine. They are m
 In the wood is a lake with an island. On the island is a tower and skeleton. The heros must borrow a boat from a fisher living at the lake. With the boat they can cross the river and kill the skeletons and free the tower.
 
 
-
 # User Feedback
 * After picking up sword: "Do have better ... now?" (UF)
 * Gold coin icon: "What is this?" (UF)
@@ -23,7 +22,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * Create Battler scene and inherit Monster and Character from it
   * replace `const scene = preload` with `@export var`
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
-* Remove name and health bar from Character scene
 * Add healing spell
 * Add animation to healing spell
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
@@ -54,7 +52,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * Create weapon resources out of DnD5 spread sheet
 * Create armor resources out of DnD5 spread sheet
 * Create good resources out of DnD5 spread sheet
-* Add loot table to skeleton and skeleton chief
 * Allow to set speed of monster movement animation
 * Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
 * Add translation to game
@@ -102,7 +99,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # Technical
-* Clean up naming of Autoloads
 * Update GUT
 * private variables and functions names should start with an underscore (_)
 * PlayerStats.character_stats should be private (_character_stats)
