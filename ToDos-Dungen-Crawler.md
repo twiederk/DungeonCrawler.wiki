@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Leon should start game with full health (UF)
+* [DONE] Leon should start game with full health (UF)
 * Display characters stats
   * Create own scene
   * Display idle animation of character
@@ -12,7 +12,7 @@
 
 
 ## Technical
-* Characters should not be able to attack other characters
+* [DONE] Characters should not be able to attack other characters
 
 
 
