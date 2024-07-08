@@ -7,7 +7,7 @@
   * Display character name as title
   * Display Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Display damage done by battler (see [Damage Popups](https://www.youtube.com/watch?v=a_gK4A7SjRI))
-* Bug: Items reappear after reloading Old Mine (UF)
+* [DONE] Bug: Items reappear after reloading Old Mine (UF)
 
 
 
