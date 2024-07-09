@@ -15,7 +15,7 @@
 
 
 # To-Dos
-* Check NecromanceEncounter
+
 
 
 # Know-How
