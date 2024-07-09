@@ -1,9 +1,9 @@
 # Requirements
 ## Business
 * Add loot table to skeleton and skeleton chief
-* Remove name and health bar from Character scene
-* Bug: Hide CharacterScreen in Goldhausen
-* Bug: CharacterScreen can't be shown in Old Mine
+* Hide name and health bar from Character scene
+* [DONE] Bug: Hide CharacterScreen in Goldhausen
+* [DONE] Bug: CharacterScreen can't be shown in Old Mine
 
 
 
