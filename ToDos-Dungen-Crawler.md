@@ -23,4 +23,5 @@
 
 
 # Ideas
-* When Character dies in battle, the CharaterWidget must still be shown in the CharacterScreen
+* Dead character should be displayed as dead when Battle starts
+* Dead character should displayed dead body in CharacterWidget
