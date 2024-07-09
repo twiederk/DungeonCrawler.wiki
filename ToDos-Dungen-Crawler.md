@@ -25,3 +25,4 @@
 # Ideas
 * Dead character should be displayed as dead when Battle starts
 * Dead character should displayed dead body in CharacterWidget
+* Remove name and health bar from Character
