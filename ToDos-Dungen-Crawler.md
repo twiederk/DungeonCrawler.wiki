@@ -10,7 +10,7 @@
 
 
 ## Technical
-* Clean up naming of Autoloads
+* [DONE] Clean up naming of Autoloads
 
 
 
@@ -23,4 +23,4 @@
 
 
 # Ideas
-
+* When Character dies in battle, the CharaterWidget must still be shown in the CharacterScreen
