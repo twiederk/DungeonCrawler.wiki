@@ -16,6 +16,8 @@
 
 # To-Dos
 * Battle ends even when there are still drop items available
+* Monsters must be drawn on top of dropped items
+* Characters must be able to pickup dropped items
 
 
 # Know-How
@@ -23,6 +25,8 @@
 
 
 # Ideas
+* Added loot table class, which replaces loot table files
+* Replace ItemData autoload with propery dynamically filled dictionary of items (weapons, armor, goods)
 * Dead character should be displayed as dead when Battle starts
 * Dead character should displayed dead body in CharacterWidget
 * Remove name and health bar from Character
