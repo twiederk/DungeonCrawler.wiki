@@ -8,6 +8,7 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # User Feedback
+* CharacterWidgets should be smaller (UF)
 * After picking up sword: "Do have better ... now?" (UF)
 * Gold coin icon: "What is this?" (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
@@ -19,6 +20,9 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # Combat
+* Dead character should displayed dead body in CharacterWidget
+* Dead character should be displayed as dead when Battle starts
+* Monster may drop no item
 * Create Battler scene and inherit Monster and Character from it
   * replace `const scene = preload` with `@export var`
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
@@ -99,6 +103,8 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # Technical
+* Remove name and health bar from Character
+* Add signal max_hit_points changed to CreatureStats and connect it to CharacterWidget
 * Update GUT
 * private variables and functions names should start with an underscore (_)
 * PlayerStats.character_stats should be private (_character_stats)
