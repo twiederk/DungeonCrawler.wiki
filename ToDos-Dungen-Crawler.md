@@ -26,6 +26,7 @@
 
 
 # Ideas
+* Monster should also be able to drop no item
 * Added loot table class, which replaces loot table files
 * Replace ItemData autoload with propery dynamically filled dictionary of items (weapons, armor, goods)
 * Dead character should be displayed as dead when Battle starts
