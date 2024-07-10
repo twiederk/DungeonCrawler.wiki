@@ -15,7 +15,7 @@
 
 
 # To-Dos
-
+* Battle ends even when there are still drop items available
 
 
 # Know-How
