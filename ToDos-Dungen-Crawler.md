@@ -24,6 +24,7 @@
 
 
 # Ideas
+* CharacterWidgets should be smaller (UF)
 * BattleEndScreen should disappear with next input event
 * ItemPickupScreen should disappear with next input event
 * Monster may drop no item
