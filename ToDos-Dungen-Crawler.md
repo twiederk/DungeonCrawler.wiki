@@ -15,9 +15,8 @@
 
 
 # To-Dos
-* Battle ends even when there are still drop items available
+* Battle ends even when there are still items available
 * Characters must be able to pickup dropped items
-* Remove items from OldMineMap
 
 
 
