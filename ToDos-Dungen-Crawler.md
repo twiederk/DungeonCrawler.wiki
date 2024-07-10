@@ -18,7 +18,7 @@
 * Battle ends even when there are still drop items available
 * Characters must be able to pickup dropped items
 * Remove items from OldMineMap
-* There is also a change to drop no item
+
 
 
 # Know-How
@@ -26,7 +26,7 @@
 
 
 # Ideas
-* Monster should also be able to drop no item
+* Monster may drop no item
 * Added loot table class, which replaces loot table files
 * Replace ItemData autoload with propery dynamically filled dictionary of items (weapons, armor, goods)
 * Dead character should be displayed as dead when Battle starts
