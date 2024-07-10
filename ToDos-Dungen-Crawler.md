@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* Monster should signal item_dropped to battle, to instanciate item in battle
 * Battle ends even when there are still drop items available
 * Characters must be able to pickup dropped items
 
