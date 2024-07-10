@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add loot table to skeleton and skeleton chief
+* [DONE] Add loot table to skeleton and skeleton chief
 * [DONE] CharacterScreen should stay hidden or shown in maps depending on selection (add state to PlayerStats)
 * [DONE] Update CharacterWidgets when Pedro heals the characters
 * [DONE] Hide name and health bar from Character scene
@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* If an item is picked up by a character, it must be removed from Battle.items array. If not the battle never ends.
 * Fix unit tests
 
 
@@ -25,7 +24,8 @@
 
 
 # Ideas
-* Avatar doesn't need to be a CharacterBody, use Area2D instead
+* BattleEndScreen should disappear with next input event
+* ItemPickupScreen should disappear with next input event
 * Monster may drop no item
 * Added loot table class, which replaces loot table files
 * Replace ItemData autoload with propery dynamically filled dictionary of items (weapons, armor, goods)
