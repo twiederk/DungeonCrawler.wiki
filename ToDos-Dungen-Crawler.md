@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* Test manually if Avatar can still pickup items
 * If an item is picked up by a character, it must be removed from Battle.items array. If not the battle never ends.
 * Fix unit tests
 
