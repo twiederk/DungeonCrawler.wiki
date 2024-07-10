@@ -26,6 +26,7 @@
 
 
 # Ideas
+* Avatar doesn't need to be a CharacterBody, use Area2D instead
 * Monster may drop no item
 * Added loot table class, which replaces loot table files
 * Replace ItemData autoload with propery dynamically filled dictionary of items (weapons, armor, goods)
