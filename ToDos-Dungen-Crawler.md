@@ -15,8 +15,8 @@
 
 
 # To-Dos
-* Battle ends even when there are still items available
-* Characters must be able to pickup dropped items
+* Test manually if Avatar can still pickup items
+* If an item is picked up by a character, it must be removed from Battle.items array. If not the battle never ends.
 * Fix unit tests
 
 
