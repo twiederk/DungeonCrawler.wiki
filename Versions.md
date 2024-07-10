@@ -1,3 +1,7 @@
+# Version 1.23.0 (10.07.2024)
+* Added loot table
+
+
 # Version 1.22.0 (08.07.2024)
 * Display characters stats
 * Display damage done by battler
