@@ -19,6 +19,7 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # Combat
+* Monster attack to fast. It is unclear which monster did the damage.
 * Bug: If more than one item is dropped in the same place. The state PlayerStats.display_item_pickup_screen gets wrong. Maybe display items in one ItemPickupScreen then.
 * Dead character should displayed dead body in CharacterWidget
 * Dead character should be displayed as dead when Battle starts
