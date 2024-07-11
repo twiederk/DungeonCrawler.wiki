@@ -2,8 +2,6 @@
 ## Business
 * [DONE] Bug: No items are dropped in exported game (https://www.youtube.com/watch?v=R5xNcB5Zbzs)
 * [DONE] CharacterWidgets should be smaller (UF)
-* BattleEndScreen should disappear with next input event
-* ItemPickupScreen should disappear with next input event
 
 
 
