@@ -1,8 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Bug: No items are dropped in exported game (https://www.youtube.com/watch?v=R5xNcB5Zbzs)
-* [DONE] CharacterWidgets should be smaller (UF)
-* [DONE] Avoid movement of Avatar and Character when ItemPickupScreen is displayed
 
 
 
@@ -11,7 +8,7 @@
 
 
 # To-Dos
-* DoD
+* exported project to create release artifact
 
 
 
