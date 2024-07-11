@@ -1,3 +1,7 @@
+# Version 1.23.1 (11.07.2024)
+* Bug Fix: No items are dropped in exported game
+
+
 # Version 1.23.0 (10.07.2024)
 * Added loot table
 
