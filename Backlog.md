@@ -19,6 +19,7 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # Combat
+* Bug: If more than one item is dropped in the same place. The state PlayerStats.display_item_pickup_screen gets wrong. Maybe display items in one ItemPickupScreen then.
 * Dead character should displayed dead body in CharacterWidget
 * Dead character should be displayed as dead when Battle starts
 * Monster may drop no item
@@ -102,6 +103,8 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # Technical
+* Added loot table class, which replaces loot table files
+* Replace ItemData autoload with propery dynamically filled dictionary of items (weapons, armor, goods)
 * Remove name and health bar from Character
 * Add signal max_hit_points changed to CreatureStats and connect it to CharacterWidget
 * Update GUT
