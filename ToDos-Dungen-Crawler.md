@@ -21,3 +21,4 @@
 
 
 # Ideas
+* Bug: If more than one item is dropped in the same place. The state PlayerStats.display_item_pickup_screen gets wrong. Maybe display items in one ItemPickupScreen then.
