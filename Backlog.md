@@ -8,7 +8,6 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # User Feedback
-* CharacterWidgets should be smaller (UF)
 * After picking up sword: "Do have better ... now?" (UF)
 * Gold coin icon: "What is this?" (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
