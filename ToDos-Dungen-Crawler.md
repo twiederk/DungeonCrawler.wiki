@@ -9,7 +9,6 @@
 
 
 # To-Dos
-* exported project to create release artifact
 * Overwrite Battler.get_damage() in Character
 * Need a least two weapons (Axe, Sword)
 * WeaponResource needs damage property
@@ -18,6 +17,9 @@
   * check YouTube videos
   * check solution in d20framework
   * character can have an inventory
+  * CharacterStats
+    * creature_stats
+    * inventory
 
 
 
