@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Bug: No items are dropped in exported game (https://www.youtube.com/watch?v=R5xNcB5Zbzs)
+* [DONE] Bug: No items are dropped in exported game (https://www.youtube.com/watch?v=R5xNcB5Zbzs)
 * BattleEndScreen should disappear with next input event
 * ItemPickupScreen should disappear with next input event
 
