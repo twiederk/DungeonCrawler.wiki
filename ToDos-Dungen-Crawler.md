@@ -9,7 +9,6 @@
 
 
 # To-Dos
-* Create new weapons: dagger, quarterstaff, mace, flail, rusted sword
 
 
 
@@ -18,6 +17,7 @@
 
 
 # Ideas
+* Create new weapons: dagger, quarterstaff, mace, flail, rusted sword
 * Use weapons from DnD
 * loot can be created out of inventory of monster
 
