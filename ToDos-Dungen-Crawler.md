@@ -9,11 +9,8 @@
 
 
 # To-Dos
-* Overwrite Battler.get_damage() in Character
-* Add weapons for Monsters
 * Create new weapons: dagger, quarterstaff, mace, flail, rusted sword
 * Use die roll to determine damage of weapon
-* Create concept for Character how to equip a weapon
 
 
 
