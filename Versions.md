@@ -1,3 +1,7 @@
+# Version 1.24.0 (12.07.2024)
+* Add damage based on weapon of character
+
+
 # Version 1.23.1 (11.07.2024)
 * Bug Fix: No items are dropped in exported game
 
