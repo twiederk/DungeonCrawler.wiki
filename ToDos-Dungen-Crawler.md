@@ -9,8 +9,9 @@
 
 
 # To-Dos
-* Create new weapons: dagger, quarterstaff, mace, flail, rusted sword
+* Replace type of WeaponResource.damage from int to Damage
 * Use die roll to determine damage of weapon
+* Create new weapons: dagger, quarterstaff, mace, flail, rusted sword
 
 
 
