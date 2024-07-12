@@ -10,13 +10,11 @@
 
 # To-Dos
 * Overwrite Battler.get_damage() in Character
-* How to create the WeaponResource for Axe and Sword. Easiest way is hardcoded WeaponResources files
+* Add weapons for Monsters
+* Create new weapons: dagger, quarterstaff, mace, flail, rusted sword
+* Use die roll to determine damage of weapon
 * Create concept for Character how to equip a weapon
-  * check solution in d20framework
-  * character can have an inventory
-  * CharacterStats
-    * creature_stats
-    * inventory
+* loot can be created out of inventory of monster
 
 
 
@@ -25,4 +23,5 @@
 
 
 # Ideas
+* Use weapons from DnD
 
