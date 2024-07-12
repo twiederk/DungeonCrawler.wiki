@@ -13,7 +13,7 @@
 
 
 # To-Dos
-* Check videos for healing animation
+* Watch videos in "Später ansehen" playlist
 * Maybe Damage doesn't need to be a Resource anymore
 * Only create WeaponResource from weapon spread sheet when column texture is filled.
 
