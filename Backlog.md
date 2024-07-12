@@ -1,7 +1,4 @@
 # User Feedback
-* Add animation to healing spell (UF)
-* Monster attack to fast. It is unclear which monster did the damage. (UF)
-* Dead character should be displayed as dead when Battle starts (UF)
 * Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
@@ -47,9 +44,6 @@
 
 # Game
 * Loot can be created out of inventory of monster
-* Create new weapons: dagger, quarterstaff, mace, flail, rusted sword
-* Use weapons from DnD
-* Create weapon resources out of DnD5 spread sheet
 * Create armor resources out of DnD5 spread sheet
 * Create good resources out of DnD5 spread sheet
 * Allow to set speed of monster movement animation
