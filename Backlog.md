@@ -1,34 +1,26 @@
-# Story
-## Old mine quest
-Skeletons have recently been spotted in the area around the old mine. They are making the area unsafe. The heroes have to determine where the skeletons come from. The skeletons are summoned by a necromancer in the old mine. The Necromancer used to live in the village of Hirschhorn. The heroes first have to gather information about the Necromancer so that they can enter the old mine. In the old mine they have to defeat the Necromancer.
-* The gate of the old mine is closed and the characters must get the key to the mine first.
-* The characters must search through the room of Jakob in Hirschhorn village to get more information about his background story (maybe he is a powerful wizard, but his wife died by one of his experiements and he got insane about this)
-## Island quest
-In the wood is a lake with an island. On the island is a tower and skeleton. The heros must borrow a boat from a fisher living at the lake. With the boat they can cross the river and kill the skeletons and free the tower.
-
-
 # User Feedback
+* Add animation to healing spell (UF)
+* Monster attack to fast. It is unclear which monster did the damage. (UF)
+* Dead character should be displayed as dead when Battle starts (UF)
 * Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
-* After picking up sword: "Do have better ... now?" (UF)
-* Gold coin icon: "What is this?" (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
+  * I need a hint. Where to go (place) or who to ask (person). (UF)
 * Add flood and dry-out to river (UF)
 * Why do the people now have a black background? (UF)
 
 
+
 # Combat
-* Monster attack to fast. It is unclear which monster did the damage.
 * Bug: If more than one item is dropped in the same place. The state PlayerStats.display_item_pickup_screen gets wrong. Maybe display items in one ItemPickupScreen then.
 * Dead character should displayed dead body in CharacterWidget
-* Dead character should be displayed as dead when Battle starts
 * Monster may drop no item
 * Create Battler scene and inherit Monster and Character from it
   * replace `const scene = preload` with `@export var`
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
+* Add defend action
 * Add healing spell
-* Add animation to healing spell
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
 * Add attack animation and send end_turn() after animation is finished
 * Display name of battler who is on turn
@@ -54,6 +46,9 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 
 
 # Game
+* Loot can be created out of inventory of monster
+* Create new weapons: dagger, quarterstaff, mace, flail, rusted sword
+* Use weapons from DnD
 * Create weapon resources out of DnD5 spread sheet
 * Create armor resources out of DnD5 spread sheet
 * Create good resources out of DnD5 spread sheet
@@ -89,18 +84,19 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
   * water with light blue
   * land with light green
 ## Hirschhorn castle
-  * Count of Hirschhorn should give characters gold so they could buy armor and weapon and other equipment
-  * Count of Hirschhorn should reward characters when quest of old mine is solved
-  * Party should get XPs after solving the old mine quest
-  * Add stable with horses
-  * Add priest (healing)
-  * Add hunter
-  * Add dwarf (master of coin)
-  * Add 2nd floor with room of Linda and Leon
-  * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
+* Walls are often build from secret door tile, use normal wall instead
+* Count of Hirschhorn should give characters gold so they could buy armor and weapon and other equipment
+* Count of Hirschhorn should reward characters when quest of old mine is solved
+* Party should get XPs after solving the old mine quest
+* Add stable with horses
+* Add priest (healing)
+* Add hunter
+* Add dwarf (master of coin)
+* Add 2nd floor with room of Linda and Leon
+* Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
 ## Hirschhorn village
-  * get weapons and armor
-  * Position Avatar according to to the side he entered Hirschhorn village
+* get weapons and armor
+* Position Avatar according to to the side he entered Hirschhorn village
 
 
 # Technical
@@ -122,4 +118,3 @@ In the wood is a lake with an island. On the island is a tower and skeleton. The
 * Use stable version Dialogic 2.0
 * Create MonsterManual based on spread sheets (see start of [Inventory System and Loot Table](https://www.youtube.com/watch?v=lZy_tVcJhm4))
 * Create Items based on spread sheets (see start of [Inventory System and Loot Table](https://www.youtube.com/watch?v=lZy_tVcJhm4))
-
