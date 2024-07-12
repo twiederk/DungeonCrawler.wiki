@@ -1,4 +1,6 @@
 # Story
+The characters serve as pages or squires at the court of Lord von Hirschhorn. The Lord von Hirschhorn gives them tasks so that they can prove themselves and gain experience
+# Quests
 ## Old mine quest
 Skeletons have recently been spotted in the area around the old mine. They are making the area unsafe. The heroes have to determine where the skeletons come from. The skeletons are summoned by a necromancer in the old mine. The Necromancer used to live in the village of Hirschhorn. The heroes first have to gather information about the Necromancer so that they can enter the old mine. In the old mine they have to defeat the Necromancer.
 * The gate of the old mine is closed and the characters must get the key to the mine first.
