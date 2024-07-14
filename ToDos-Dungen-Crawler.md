@@ -13,6 +13,7 @@
 
 # To-Dos
 * Assign proper textures to new weapons
+* Turn csv in TXT Resources
 
 
 
