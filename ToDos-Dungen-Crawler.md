@@ -1,7 +1,6 @@
 # Requirements
 ## Business
 * Add animation to healing spell (UF)
-* Monster attack to fast. It is unclear which monster did the damage. (UF)
 * [DONE] Dead character should be displayed as dead when Battle starts (UF)
 
 
@@ -24,4 +23,5 @@
 
 
 # Ideas
+* Monster attack to fast. It is unclear which monster did the damage. (UF)
 
