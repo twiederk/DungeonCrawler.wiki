@@ -1,3 +1,8 @@
+# Version 1.25.0 (14.07.2024)
+* Added display of dead character at start of battle
+* Added database to store weapons
+
+
 # Version 1.24.0 (12.07.2024)
 * Add damage based on weapon of character
 
