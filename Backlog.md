@@ -53,6 +53,7 @@
 * Remove History button of dialogic
 * Add GameStartUI
   * Add Start game button
+    * Remove PlayerStats.load_characters() form ItemData.ready()
   * Add Load game button
   * Display title image
   * Display title
