@@ -1,19 +1,18 @@
 # Requirements
 ## Business
-* Add animation to healing spell (UF)
 * [DONE] Dead character should be displayed as dead when Battle starts (UF)
 
 
 
 ## Technical
 * [DONE] Create new weapons
-* Add tables for weapon resources
-  * Store data in table and export it cvs file
-  * Load data from csv file
+* [DONE] Add tables for weapon resources
+  * [DONE] Store data in table and export it cvs file
+  * [DONE] Load data from csv file
+
 
 
 # To-Dos
-* Use access data base and export data to csv
 
 
 
@@ -23,5 +22,6 @@
 
 
 # Ideas
+* Add animation to healing spell (UF)
 * Monster attack to fast. It is unclear which monster did the damage. (UF)
 
