@@ -2,7 +2,7 @@
 ## Business
 * Add animation to healing spell (UF)
 * Monster attack to fast. It is unclear which monster did the damage. (UF)
-* Dead character should be displayed as dead when Battle starts (UF)
+* [DONE] Dead character should be displayed as dead when Battle starts (UF)
 
 
 
