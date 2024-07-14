@@ -13,8 +13,6 @@
 
 
 # To-Dos
-* Get weapons of Linda and Leon via weapon_id and ItemData
-  * Remove sword.tres and axe.tres
 * Use access data base and export data to csv
 
 
