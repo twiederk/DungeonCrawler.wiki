@@ -1,4 +1,6 @@
 # User Feedback
+* Add animation to healing spell (UF)
+* Monster attack to fast. It is unclear which monster did the damage. (UF)
 * Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
@@ -10,6 +12,7 @@
 
 
 # Combat
+* Display weapon of character who is on turn
 * Bug: If more than one item is dropped in the same place. The state PlayerStats.display_item_pickup_screen gets wrong. Maybe display items in one ItemPickupScreen then.
 * Dead character should displayed dead body in CharacterWidget
 * Monster may drop no item
