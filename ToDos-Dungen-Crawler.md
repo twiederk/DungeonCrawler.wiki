@@ -22,4 +22,5 @@
 
 # Ideas
 * Monster attack to fast. It is unclear which monster did the damage. (UF)
+* Use access data base and export data to csv
 
