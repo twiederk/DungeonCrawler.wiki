@@ -12,9 +12,7 @@
 
 
 # To-Dos
-* Watch videos in "Später ansehen" playlist
-* Maybe Damage doesn't need to be a Resource anymore
-* Only create WeaponResource from weapon spread sheet when column texture is filled.
+* Assign proper textures to new weapons
 
 
 
@@ -24,4 +22,4 @@
 
 # Ideas
 * Monster attack to fast. It is unclear which monster did the damage. (UF)
-
+* Remove get_item() from ItemData
