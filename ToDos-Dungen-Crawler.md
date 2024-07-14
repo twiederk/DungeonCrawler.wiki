@@ -24,4 +24,6 @@
 # Ideas
 * Add animation to healing spell (UF)
 * Monster attack to fast. It is unclear which monster did the damage. (UF)
+* Display weapon of character who is on turn
+
 
