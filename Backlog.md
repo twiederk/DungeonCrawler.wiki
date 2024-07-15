@@ -1,7 +1,12 @@
-# User Feedback
 * Add animation to healing spell (UF)
 * Monster attack to fast. It is unclear which monster did the damage. (UF)
+* Add attack animation and send end_turn() after animation is finished
 * Explain controls at start of game (UF)
+* Display weapon of character who is on turn
+* Dead character should displayed dead body in CharacterWidget
+
+
+# User Feedback
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
@@ -12,22 +17,20 @@
 
 
 # Combat
-* Display weapon of character who is on turn
+* Display MonsterWidget like CharacterWidget
 * Bug: If more than one item is dropped in the same place. The state PlayerStats.display_item_pickup_screen gets wrong. Maybe display items in one ItemPickupScreen then.
-* Dead character should displayed dead body in CharacterWidget
 * Monster may drop no item
 * Create Battler scene and inherit Monster and Character from it
   * replace `const scene = preload` with `@export var`
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
+* Add skip turn action
+* Add cast a spell action
 * Add healing spell
+* Add spell "Summon Skeletons" to Skeleton chief 
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
-* Add attack animation and send end_turn() after animation is finished
 * Display name of battler who is on turn
 * Add real D&D values to characters and monsters
-* Add skip turn
-* Add cast a spell
-* Add spell "Summon Skeletons" to Skeleton chief 
 * Display number of movement points
 * Turn indicator
   * improve graphic
@@ -46,6 +49,7 @@
 
 
 # Game
+* Add attributes to game (str, dex, con, int, wis, cha)
 * Loot can be created out of inventory of monster
 * Create armor resources out of DnD5 spread sheet
 * Create good resources out of DnD5 spread sheet
@@ -74,7 +78,6 @@
 
 
 # World
-* Bug: Avatar can move while ItemPickupScreen is displayed
 * Bug: Continue button on ItemPickupScreen can lose focus, maybe just close item pickup screen by pressing space
 * Animate environment (water, fountain)
 * Buy or create tileset and replace Ultima tileset
@@ -99,7 +102,6 @@
 
 # Technical
 * Added loot table class, which replaces loot table files
-* Replace ItemData autoload with propery dynamically filled dictionary of items (weapons, armor, goods)
 * Remove name and health bar from Character
 * Add signal max_hit_points changed to CreatureStats and connect it to CharacterWidget
 * Update GUT
@@ -114,5 +116,3 @@
 * Analyse why it takes long to close the game
 * Location scene: property scene name should be of type PackedScene
 * Use stable version Dialogic 2.0
-* Create MonsterManual based on spread sheets (see start of [Inventory System and Loot Table](https://www.youtube.com/watch?v=lZy_tVcJhm4))
-* Create Items based on spread sheets (see start of [Inventory System and Loot Table](https://www.youtube.com/watch?v=lZy_tVcJhm4))
