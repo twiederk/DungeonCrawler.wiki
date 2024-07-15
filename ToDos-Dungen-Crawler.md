@@ -9,6 +9,9 @@
 
 
 ## Technical
+* Conntect CharacterWidget with Battler.turn_started and end_Battler.turn_ended signal with CharacterWidget._on_focus() and _on_unfocus()
+* Conntect CharacterWidget with Creature_stats.state_changed signal with CharacterWidget._on_creature_state_changed()
+* How to change sprite from character_stats.texture to dead body texture?
 
 
 
