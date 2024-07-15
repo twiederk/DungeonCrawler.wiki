@@ -1,12 +1,5 @@
-* Add animation to healing spell (UF)
-* Monster attack to fast. It is unclear which monster did the damage. (UF)
-* Add attack animation and send end_turn() after animation is finished
-* Explain controls at start of game (UF)
-* Display weapon of character who is on turn
-* Dead character should displayed dead body in CharacterWidget
-
-
 # User Feedback
+* Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
