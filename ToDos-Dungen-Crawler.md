@@ -24,5 +24,6 @@
   * Add attack animation and send end_turn() after animation is finished
 * Create sprite sheet containig sprites for character animation from Ultima4SpriteSheet.png
   * Update sprite frames Fighter.tres and Mage.tres using this new sprite sheet (default, attack, dead)
+* Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 
 
