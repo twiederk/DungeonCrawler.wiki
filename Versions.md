@@ -1,3 +1,9 @@
+# Version 1.16.0 (16.07.2024)
+* Added animation for healing spell to CharacterWidget
+* Added display weapon of character who is on turn to CharacterWidget
+* Added display of dead character to CharacterWidget
+
+
 # Version 1.25.0 (14.07.2024)
 * Added display of dead character at start of battle
 * Added database to store weapons
