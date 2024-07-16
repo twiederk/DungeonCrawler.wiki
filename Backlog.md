@@ -42,6 +42,7 @@
 
 
 # Game
+* Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 * Add attributes to game (str, dex, con, int, wis, cha)
 * Loot can be created out of inventory of monster
 * Create armor resources out of DnD5 spread sheet
