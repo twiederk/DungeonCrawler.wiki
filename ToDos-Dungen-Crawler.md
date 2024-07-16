@@ -26,5 +26,6 @@
 
 
 # Ideas
+* Create SpriteFrames resource for Characters containing (default, attack, dead)
 
 
