@@ -26,6 +26,7 @@
 
 
 # Ideas
-* Create SpriteFrames resource for Characters containing (default, attack, dead)
+* Create texture containig only tiles for characters from Ultima4SpriteSheet.png
+  * Create SpriteFrames resource for Characters containing (default, attack, dead)
 
 
