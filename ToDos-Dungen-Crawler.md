@@ -7,20 +7,30 @@
 
 
 ## Technical
-* Create sprite sheet called CreatureSpriteSheet containig sprites for character animation from Ultima4SpriteSheet.png
-  * [DONE] Each creature has its own row for animation sprites
-  * Update sprite frames Fighter.tres and Mage.tres using this new sprite sheet (default, attack, dead)
+* Create sprite sheet for Fighter and Mage. Create aesprite file with frames containing animation for default, attack and dead. 
 * [DONE] Rename CreatureStats.texture to CreatureStats.sprite_frames
 
 
 
 # To-Dos
-* Create dead body for fighter
-* Create attack animation for mage
-* Create attack animation for fighter
-* Update sprite frames Fighter.tres and Mage.tres using this new sprite sheet (default, attack, dead)
-
-
+* Create aesprite file with frames for
+  * Mage
+  * Fighter
+  * Skeleton
+  * Skeleton Chief
+* Create dead body for Fighter
+* Create attack animation
+  * Mage (dummy is done)
+  * Fighter (dummy is done)
+  * Skeleton
+  * Skeleton Chief
+* Update sprite frames using this new sprite sheet (default, attack, dead)
+  * Fighter.tres
+  * Mage.tres
+  * Skeleton.tres
+  * SkeletonChief.tres
+* Play attack animation of character
+* Play attack animation of monster
 
 # Know-How
 
