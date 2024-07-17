@@ -18,6 +18,7 @@
 * Create attack animation for fighter
 * Update sprite frames Fighter.tres and Mage.tres using this new sprite sheet (default, attack, dead)
 * Rename CreatureStats.texture to CreatureStats.sprite_frames
+* Rename "Klaue" to "Schlagring"
 
 
 
