@@ -13,6 +13,10 @@
 
 
 # To-Dos
+* Connect signal with one shot to end of attack animation. 
+  * When attacked animation ended 
+    * play default animation
+    * emit turn ended signal
 * Create aesprite file with frames for
   * Mage
   * Fighter
@@ -31,6 +35,7 @@
   * SkeletonChief.tres
 * Play attack animation of character
 * Play attack animation of monster
+* Rename `default` animation to `idle` animation
 
 # Know-How
 
