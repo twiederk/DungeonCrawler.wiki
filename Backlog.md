@@ -18,6 +18,9 @@
 # Combat
 * Display MonsterWidget like CharacterWidget
 * Bug: If more than one item is dropped in the same place. The state PlayerStats.display_item_pickup_screen gets wrong. Maybe display items in one ItemPickupScreen then.
+* Bug: Continue button on ItemPickupScreen can lose focus, maybe just close item pickup screen by pressing space
+  * Display message about picking up an item in endless MessageScroll like: "Linda hat Schwert aufgenommen"
+  * Check for tutorials about endless MessageScroll
 * Monster may drop no item
 * Create Battler scene and inherit Monster and Character from it
   * replace `const scene = preload` with `@export var`
@@ -78,7 +81,6 @@
 
 
 # World
-* Bug: Continue button on ItemPickupScreen can lose focus, maybe just close item pickup screen by pressing space
 * Animate environment (water, fountain)
 * Buy or create tileset and replace Ultima tileset
 * Tileset is to dark (black background)
@@ -108,7 +110,6 @@
 * private variables and functions names should start with an underscore (_)
 * PlayerStats.character_stats should be private (_character_stats)
 * Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
-* Remove GameInit.create_items(), Item scene and script?
 * Remove all debugger warnings during test execution
 * Battlefield.TILE_SIZE should only be used in Battlefield script
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
