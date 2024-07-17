@@ -10,6 +10,7 @@
 * Create sprite sheet called CreatureSpriteSheet containig sprites for character animation from Ultima4SpriteSheet.png
   * [DONE] Each creature has its own row for animation sprites
   * Update sprite frames Fighter.tres and Mage.tres using this new sprite sheet (default, attack, dead)
+* [DONE] Rename CreatureStats.texture to CreatureStats.sprite_frames
 
 
 
@@ -18,7 +19,6 @@
 * Create attack animation for mage
 * Create attack animation for fighter
 * Update sprite frames Fighter.tres and Mage.tres using this new sprite sheet (default, attack, dead)
-* Rename CreatureStats.texture to CreatureStats.sprite_frames
 
 
 
