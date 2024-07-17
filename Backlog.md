@@ -1,4 +1,11 @@
 # User Feedback
+* Bug: In exported game the CharacterWidget displays the wrong image and weapon and all weapons do zero damage
+* Bug: Weapon of Leon isn't displayed anymore in CharacterWidget, after Linda died in the battle
+* Bug: Leon disappears behind dead character of Linda
+* Graphic hurts my eyes
+* Add picked up items to the inventory (of the character)
+* Add selection of different weapons during combat, maybe by pressing `E` on the keyboad
+* Dead body texture looks different from default texture of character
 * Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
