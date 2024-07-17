@@ -1,5 +1,4 @@
 # User Feedback
-* Bug: In exported game the CharacterWidget displays the wrong image and weapon and all weapons do zero damage
 * Bug: Weapon of Leon isn't displayed anymore in CharacterWidget, after Linda died in the battle
 * Bug: Leon disappears behind dead character of Linda
 * Graphic hurts my eyes
