@@ -36,6 +36,9 @@
 * Play attack animation of character
 * Play attack animation of monster
 * Rename `default` animation to `idle` animation
+* GameSystem should be an autoload
+  * remove it from battle
+  * remove signal battler_attacked, instead call GameSystem autoload directly
 
 # Know-How
 
