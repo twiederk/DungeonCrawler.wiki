@@ -2,6 +2,7 @@
 ## Business
 * Monster attack to fast. It is unclear which monster did the damage. (UF)
   * Add attack animation and send end_turn() after animation is finished
+* [DONE] Bug: In exported game the CharacterWidget displays the wrong image and weapon and all weapons do zero damage
 
 
 
