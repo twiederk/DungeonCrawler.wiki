@@ -1,20 +1,10 @@
-
-* Create dead body for Fighter
-* Create attack animation
-  * Mage (dummy is done)
-  * Fighter (dummy is done)
-  * Skeleton (dummy is done)
-  * Skeleton Chief (dummy is done)
-
-
-
 # User Feedback
-* Bug: Weapon of Leon isn't displayed anymore in CharacterWidget, after Linda died in the battle
-* Bug: Leon disappears behind dead character of Linda
-* Graphic hurts my eyes
-* Add picked up items to the inventory (of the character)
-* Add selection of different weapons during combat, maybe by pressing `E` on the keyboad
-* Dead body texture looks different from default texture of character
+* Bug: Weapon of Leon isn't displayed anymore in CharacterWidget, after Linda died in the battle (UF)
+* Bug: Leon disappears behind dead character of Linda (UF)
+* Graphic hurts my eyes (UF)
+* Add picked up items to the inventory (of the character) (UF)
+* Add selection of different weapons during combat, maybe by pressing `E` on the keyboad (UF)
+* Dead body texture looks different from idle texture of character (UF)
 * Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
