@@ -1,3 +1,16 @@
+* Add logger to get rid of out commented print statement
+* GameSystem should be an autoload
+  * remove it from battle
+  * remove signal battler_attacked, instead call GameSystem autoload directly
+* Create dead body for Fighter
+* Create attack animation
+  * Mage (dummy is done)
+  * Fighter (dummy is done)
+  * Skeleton (dummy is done)
+  * Skeleton Chief (dummy is done)
+
+
+
 # User Feedback
 * Bug: Weapon of Leon isn't displayed anymore in CharacterWidget, after Linda died in the battle
 * Bug: Leon disappears behind dead character of Linda
