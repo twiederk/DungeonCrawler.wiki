@@ -1,7 +1,4 @@
-* Add logger to get rid of out commented print statement
-* GameSystem should be an autoload
-  * remove it from battle
-  * remove signal battler_attacked, instead call GameSystem autoload directly
+
 * Create dead body for Fighter
 * Create attack animation
   * Mage (dummy is done)
@@ -116,6 +113,10 @@
 
 
 # Technical
+* Add logger to get rid of out commented print statement
+* GameSystem should be an autoload
+  * remove it from battle
+  * remove signal battler_attacked, instead call GameSystem autoload directly
 * Added loot table class, which replaces loot table files
 * Remove name and health bar from Character
 * Add signal max_hit_points changed to CreatureStats and connect it to CharacterWidget
