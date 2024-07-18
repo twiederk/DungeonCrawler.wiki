@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Rename Battler.next_battler to _on_next_battler
 * Clean up print statements
 * Create aesprite file with frames for
   * Mage
