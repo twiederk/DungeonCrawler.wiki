@@ -42,5 +42,6 @@
 
 
 # Ideas
+* Add logger to get rid of out commented print statement
 
 
