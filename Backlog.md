@@ -1,6 +1,4 @@
 # User Feedback
-* Bug: Weapon of Leon isn't displayed anymore in CharacterWidget, after Linda died in the battle (UF)
-* Bug: Leon disappears behind dead character of Linda (UF)
 * Graphic hurts my eyes (UF)
 * Add picked up items to the inventory (of the character) (UF)
 * Add selection of different weapons during combat, maybe by pressing `E` on the keyboad (UF)
@@ -17,10 +15,6 @@
 
 # Combat
 * Display MonsterWidget like CharacterWidget
-* Bug: If more than one item is dropped in the same place. The state PlayerStats.display_item_pickup_screen gets wrong. Maybe display items in one ItemPickupScreen then.
-* Bug: Continue button on ItemPickupScreen can lose focus, maybe just close item pickup screen by pressing space
-  * Display message about picking up an item in endless MessageScroll like: "Linda hat Schwert aufgenommen"
-  * Check for tutorials about endless MessageScroll
 * Monster may drop no item
 * Create Battler scene and inherit Monster and Character from it
   * replace `const scene = preload` with `@export var`
@@ -44,7 +38,6 @@
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
 * Support different battlefields (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
-* Display output text in window in game. This window can be shown or hidden.
 * Add critical hit
 * Add fumble
 * When player loses the combat he loses the game and the Start menu should be displayed
