@@ -24,15 +24,15 @@
 * Create attack animation
   * Mage (dummy is done)
   * Fighter (dummy is done)
-  * Skeleton
-  * Skeleton Chief
+  * Skeleton (dummy is done)
+  * Skeleton Chief (dummy is done)
 * Update sprite frames using this new sprite sheet (default, attack, dead)
   * Fighter.tres
   * Mage.tres
   * Skeleton.tres
   * SkeletonChief.tres
-* Play attack animation of character
-* Play attack animation of monster
+* [DONE] Play attack animation of character
+* [DONE] Play attack animation of monster
 * Rename `default` animation to `idle` animation
 * GameSystem should be an autoload
   * remove it from battle
