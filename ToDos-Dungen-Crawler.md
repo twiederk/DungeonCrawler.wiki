@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Clean up print statements
 * Create aesprite file with frames for
   * Mage
   * Fighter
@@ -30,8 +29,6 @@
   * Mage.tres
   * Skeleton.tres
   * SkeletonChief.tres
-* [DONE] Play attack animation of character
-* [DONE] Play attack animation of monster
 * Rename `default` animation to `idle` animation
 * GameSystem should be an autoload
   * remove it from battle
