@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* Monster attack to fast. It is unclear which monster did the damage. (UF)
-  * Add attack animation and send end_turn() after animation is finished
+* [DONE] Monster attack to fast. It is unclear which monster did the damage. (UF)
+  * [DONE] Add attack animation and send end_turn() after animation is finished
 * [DONE] Bug: In exported game the CharacterWidget displays the wrong image and weapon and all weapons do zero damage
 
 
@@ -30,9 +30,8 @@
   * Skeleton.tres
   * SkeletonChief.tres
 * Rename `default` animation to `idle` animation
-* GameSystem should be an autoload
-  * remove it from battle
-  * remove signal battler_attacked, instead call GameSystem autoload directly
+
+
 
 # Know-How
 
@@ -40,5 +39,8 @@
 
 # Ideas
 * Add logger to get rid of out commented print statement
+* GameSystem should be an autoload
+  * remove it from battle
+  * remove signal battler_attacked, instead call GameSystem autoload directly
 
 
