@@ -13,10 +13,8 @@
 
 
 # To-Dos
-* Connect signal with one shot to end of attack animation. 
-  * When attacked animation ended 
-    * play default animation
-    * emit turn ended signal
+* Rename Battler.next_battler to _on_next_battler
+* Clean up print statements
 * Create aesprite file with frames for
   * Mage
   * Fighter
