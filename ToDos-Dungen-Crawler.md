@@ -13,18 +13,12 @@
 
 
 # To-Dos
-* Create aesprite file with frames for
-  * Skeleton
-  * Skeleton Chief
 * Create dead body for Fighter
 * Create attack animation
   * Mage (dummy is done)
   * Fighter (dummy is done)
   * Skeleton (dummy is done)
   * Skeleton Chief (dummy is done)
-* Update sprite frames using this new sprite sheet (default, attack, dead)
-  * Skeleton.tres
-  * SkeletonChief.tres
 * Rename `default` animation to `idle` animation
 
 
