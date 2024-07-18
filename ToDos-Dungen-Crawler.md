@@ -7,8 +7,6 @@
 * Display output text in window in game. This window can be shown or hidden.
 * Create dead body for Fighter
 * Create attack animation
-  * Mage
-  * Fighter
   * Skeleton
   * Skeleton Chief
 * Bug: Leon disappears behind dead character of Linda (UF)
