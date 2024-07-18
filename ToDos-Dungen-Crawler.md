@@ -21,7 +21,28 @@
 
 # To-Dos
 * exported project to create release artifact
+* check attack sound effects
+```
+extends RichTextLabel
 
+var max_lines := 100  # Maximum number of lines to keep
+
+func _ready():
+    self.scroll_active = true  # Enable scrolling
+
+func add_message(text: String):
+    # Append new text at the end
+    self.add_text(text + "\n")
+    # Check if the total line count exceeds the maximum allowed
+    if self.get_line_count() > max_lines:
+        # Calculate how many lines to remove
+        var lines_to_remove = self.get_line_count() - max_lines
+        # Remove lines from the beginning
+        for i in range(lines_to_remove):
+            self.remove_line(0)
+    # Scroll to the bottom to ensure the new text is visible
+    self.scroll_to_line(self.get_line_count())
+```
 
 # Know-How
 
