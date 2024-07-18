@@ -1,4 +1,9 @@
-# Version 1.16.0 (16.07.2024)
+# Version 1.27.0 (18.07.2024)
+* Added attack animation
+* Bug fix: WeaponData.txt wasn't exported
+
+
+# Version 1.26.0 (16.07.2024)
 * Added animation for healing spell to CharacterWidget
 * Added display weapon of character who is on turn to CharacterWidget
 * Added display of dead character to CharacterWidget
