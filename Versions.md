@@ -1,3 +1,8 @@
+# Version 1.28.0 (19.07.2024)
+* Added MessageScroll to display information to player
+* Updated attack animation of Fighter and Mage
+
+
 # Version 1.27.0 (18.07.2024)
 * Added attack animation
 * Bug fix: WeaponData.txt wasn't exported
