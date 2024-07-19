@@ -17,7 +17,7 @@
 
 # To-Dos
 * exported project to create release artifact
-* check attack sound effects
+* add MessageScroll to World, HirschhornCastle, HirschhornVillage, OldMine, Goldenhause
 ```
 extends RichTextLabel
 
