@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Display attack text in MessageScroll in game.
+* [DONE] Display attack text in MessageScroll in game.
 * [DONE] Display message about picking up an item in endless MessageScroll like: "Linda hat Schwert aufgenommen"
 * [DONE] Create dead body for Fighter
 * [DONE] Create attack animation (Skeleton, Skeleton Chief)
@@ -13,8 +13,6 @@
 
 
 # To-Dos
-* display text of attack in MessageScroll
-* check if hit animation is shown, when player is hit
 * exported project to create release artifact
 
 
@@ -24,6 +22,7 @@
 
 
 # Ideas
+* check if hit animation is shown, when player is hit
 * Remove AnimationPlayer from Character and Monster. Instead play sound diretly with AudioStreamPlayer
 * Document Node Structure of Map scenes
 * Analyse if the script of an Inherited scene can be exchanged
