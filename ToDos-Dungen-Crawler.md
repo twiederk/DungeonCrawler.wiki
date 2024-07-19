@@ -9,7 +9,7 @@
 * Create attack animation
   * Skeleton
   * Skeleton Chief
-* Bug: Leon disappears behind dead character of Linda (UF)
+* [DONE] Bug: Leon disappears behind dead character of Linda (UF)
 
 
 
