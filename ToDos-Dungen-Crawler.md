@@ -1,5 +1,6 @@
 # Requirements
 ## Business
+* Remove gold from HirschhornCastle
 
 
 
