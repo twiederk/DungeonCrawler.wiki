@@ -47,5 +47,6 @@ func add_message(text: String):
 
 
 # Ideas
+* Remove AnimationPlayer from Character and Monster. Instead play sound diretly with AudioStreamPlayer
 
 
