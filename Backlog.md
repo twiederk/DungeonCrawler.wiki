@@ -2,7 +2,6 @@
 * Graphic hurts my eyes (UF)
 * Add picked up items to the inventory (of the character) (UF)
 * Add selection of different weapons during combat, maybe by pressing `E` on the keyboad (UF)
-* Dead body texture looks different from idle texture of character (UF)
 * Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
