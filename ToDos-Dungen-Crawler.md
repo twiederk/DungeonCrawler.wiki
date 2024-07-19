@@ -13,7 +13,9 @@
 
 
 # To-Dos
+* Delete ItemPickupScreen
 * display message in MessageScroll when Avatar picks up an item
+* display text of attack in MessageScroll
 * add MessageScroll to World, HirschhornCastle, HirschhornVillage, OldMine, Goldenhause
 * check if hit animation is shown, when player is hit
 * exported project to create release artifact
