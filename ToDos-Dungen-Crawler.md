@@ -5,7 +5,7 @@
   * Display message about picking up an item in endless MessageScroll like: "Linda hat Schwert aufgenommen"
   * Check for tutorials about endless MessageScroll
 * Display output text in window in game. This window can be shown or hidden.
-* Create dead body for Fighter
+* [DONE] Create dead body for Fighter
 * Create attack animation
   * Skeleton
   * Skeleton Chief
