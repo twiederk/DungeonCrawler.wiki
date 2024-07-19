@@ -6,9 +6,7 @@
   * Check for tutorials about endless MessageScroll
 * Display output text in window in game. This window can be shown or hidden.
 * [DONE] Create dead body for Fighter
-* Create attack animation
-  * Skeleton
-  * Skeleton Chief
+* [DONE] Create attack animation (Skeleton, Skeleton Chief)
 * [DONE] Bug: Leon disappears behind dead character of Linda (UF)
 
 
