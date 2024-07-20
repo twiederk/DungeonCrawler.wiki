@@ -1,5 +1,6 @@
 # Requirements
 ## Business
+* Add picked up items to the inventory (of the character) (UF)
 * Remove gold from HirschhornCastle
 
 
@@ -9,7 +10,9 @@
 
 
 # To-Dos
-
+* DoR
+* Check if hit animation is shown, when player is hit
+* Watch video about inventory system
 
 
 # Know-How
