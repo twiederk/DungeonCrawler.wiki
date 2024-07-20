@@ -17,5 +17,5 @@
 
 
 # Ideas
-
+* Reduce font size in MessageScroll
 
