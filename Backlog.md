@@ -1,6 +1,5 @@
 # User Feedback
 * Graphic hurts my eyes (UF)
-* Add picked up items to the inventory (of the character) (UF)
 * Add selection of different weapons during combat, maybe by pressing `E` on the keyboad (UF)
 * Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
@@ -13,7 +12,6 @@
 
 
 # Combat
-* check if hit animation is shown, when player is hit
 * Display MonsterWidget like CharacterWidget
 * Monster may drop no item
 * Create Battler scene and inherit Monster and Character from it
