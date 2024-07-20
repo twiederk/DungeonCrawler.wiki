@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* DoR
 * Check if hit animation is shown, when player is hit
 * Watch video about inventory system
 
