@@ -6,14 +6,14 @@
 
 
 ## Technical
+* Check if hit animation is shown, when player is hit
 
 
 
 # To-Dos
-* Check if hit animation is shown, when player is hit
 * Requirements
-  * Press 1 to display inventory of Leon
-  * Press 2 to display inventory of Linda
+  * [DONE] Press 1 to display inventory of Leon
+  * [DONE] Press 2 to display inventory of Linda
   * Inventory Sheet
     * Display character name as heading
     * Display character image
@@ -33,6 +33,7 @@
 * Implement switching of weapons
 * Add padding between the bag slots 
 * Refactor InventoryScreen._input()
+* Store each bag item in proper slot of bag
 
 
 
