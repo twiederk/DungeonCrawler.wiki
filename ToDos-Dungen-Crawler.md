@@ -20,8 +20,9 @@
     * Display 16 items of bag
     * Display used weapon
     * Support drag an drop to support switch items in bag and with weapon
-* Create Inventory as part of CreatureStats
+* [DONE] Create Inventory as part of CreatureStats
   * Add add_item() to inventory
+    * place item at first empty slot of inventory
   * The inventory should emit signals like CreatureStats do
 * When item is picked up it is added to the characters inventory
 * Create InventorySheet scene
