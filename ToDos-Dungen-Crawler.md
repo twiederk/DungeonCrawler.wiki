@@ -32,6 +32,7 @@
   * Implement Drag and Drop
 * Implement switching of weapons
 * Add padding between the bag slots 
+* Refactor InventoryScreen._input()
 
 
 
