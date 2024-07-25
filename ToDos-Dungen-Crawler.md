@@ -31,6 +31,7 @@
   * Create Weapon and Bag Slot
   * Implement Drag and Drop
 * Implement switching of weapons
+* Add padding between the bag slots 
 
 
 
