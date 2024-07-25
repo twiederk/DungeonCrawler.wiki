@@ -45,3 +45,4 @@
 * CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
   * Analyse CharacterSheet class of d20framework!!!
 * Rename CharacterScreen to PartyScreen
+* Rename MessageScroll to MessageScreen
