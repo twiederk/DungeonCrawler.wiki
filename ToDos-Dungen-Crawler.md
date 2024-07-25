@@ -11,6 +11,8 @@
 
 
 # To-Dos
+* Update slots in Inventory, when item is moved via drag and drop
+  * Can this done via signals?
 * Requirements
   * [DONE] Press 1 to display inventory of Leon
   * [DONE] Press 2 to display inventory of Linda
