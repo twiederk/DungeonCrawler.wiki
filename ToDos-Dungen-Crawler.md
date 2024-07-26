@@ -17,9 +17,9 @@
   * [DONE] Press 1 to display inventory of Leon
   * [DONE] Press 2 to display inventory of Linda
   * Inventory Sheet
-    * Display character name as heading
+    * [DONE] Display character name as heading
     * Display character image
-    * Display 16 items of bag
+    * [DONE] Display 16 items of bag
     * Display used weapon
     * Support drag an drop to support switch items in bag and with weapon
 * [DONE] Create Inventory as part of CreatureStats
@@ -30,13 +30,11 @@
 * Create InventorySheet scene
   * Add InventorySheet scene to maps and battle
   * Script of InventoryScreen handles hide an show of InventoryScreen and display of items of character
-  * Create Slot scene
+  * [DONE] Create Slot scene
   * Create Weapon and Bag Slot
-  * Implement Drag and Drop
+  * [DONE] Implement Drag and Drop
 * Implement switching of weapons
-* Add padding between the bag slots 
 * Refactor InventoryScreen._input()
-* Store each bag item in proper slot of bag
 
 
 
