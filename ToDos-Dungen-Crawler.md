@@ -1,15 +1,9 @@
 # Requirements
 ## Business
-* [DONE] Add picked up items to the inventory (of the character) (UF)
-* [DONE] Display inventory
-* [DONE] Support drag and drop of inventory items
-* [DONE] Support equipping weapons
-* [DONE] Remove gold from HirschhornCastle
 
 
 
 ## Technical
-* [DONE] Check if hit animation is shown, when player is hit
 
 
 
@@ -22,12 +16,3 @@
 
 
 # Ideas
-* Reduce font size in MessageScroll
-* Display damage of weapon in inventory
-* CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
-  * Analyse CharacterSheet class of d20framework!!!
-* Rename CharacterScreen to PartyScreen
-* Rename MessageScroll to MessageScreen
-* Create BagSlot which inherits from Slot
-  * Remove index from Slot, because it is only required for BagSlot
-* BattleEndScreen should have Control node as root node
