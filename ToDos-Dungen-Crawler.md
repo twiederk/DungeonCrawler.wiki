@@ -14,27 +14,10 @@
 
 
 # To-Dos
-* Requirements
-  * [DONE] Press 1 to display inventory of Leon
-  * [DONE] Press 2 to display inventory of Linda
-  * Inventory Sheet
-    * [DONE] Display character name as heading
-    * Display character image
-    * [DONE] Display 16 items of bag
-    * [DONE] Display used weapon
-    * [DONE] Support drag an drop to support switch items in bag and with weapon
-* [DONE] Create Inventory as part of CreatureStats
-  * [DONE] Add add_item() to inventory
-  * [DONE] The inventory should emit signals like CreatureStats do
-* [DONE] When item is picked up it is added to the characters inventory
-* Create InventorySheet scene
-  * Add InventorySheet scene to maps and battle
-  * Script of InventoryScreen handles hide an show of InventoryScreen and display of items of character
-  * [DONE] Create Slot scene
-  * [DONE] Create Weapon and Bag Slot
-  * [DONE] Implement Drag and Drop
+* Script of InventoryScreen handles hide an show of InventoryScreen and display of items of character
+* Display character image in Inventory Screen
+* Display proper weapon in CharacterScreen when weapon of character changed
 * Refactor InventoryScreen._input()
-
 
 
 
