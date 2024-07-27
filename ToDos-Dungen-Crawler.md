@@ -1,8 +1,8 @@
 # Requirements
 ## Business
-* Add picked up items to the inventory (of the character) (UF)
-* Display inventory
-* Support drag and drop of inventory items
+* [DONE] Add picked up items to the inventory (of the character) (UF)
+* [DONE] Display inventory
+* [DONE] Support drag and drop of inventory items
 * Support equipping weapons
 * Remove gold from HirschhornCastle
 
@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Script of InventoryScreen handles hide an show of InventoryScreen and display of items of character
 * Display character image in Inventory Screen
 * Display proper weapon in CharacterScreen when weapon of character changed
 * Refactor InventoryScreen._input()
