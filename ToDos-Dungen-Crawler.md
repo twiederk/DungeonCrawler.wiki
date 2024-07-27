@@ -4,17 +4,16 @@
 * [DONE] Display inventory
 * [DONE] Support drag and drop of inventory items
 * [DONE] Support equipping weapons
-* Remove gold from HirschhornCastle
+* [DONE] Remove gold from HirschhornCastle
 
 
 
 ## Technical
-* Check if hit animation is shown, when player is hit
+* [DONE] Check if hit animation is shown, when player is hit
 
 
 
 # To-Dos
-* Refactor InventoryScreen._input()
 
 
 
