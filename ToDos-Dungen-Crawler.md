@@ -3,7 +3,7 @@
 * [DONE] Add picked up items to the inventory (of the character) (UF)
 * [DONE] Display inventory
 * [DONE] Support drag and drop of inventory items
-* Support equipping weapons
+* [DONE] Support equipping weapons
 * Remove gold from HirschhornCastle
 
 
@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Display proper weapon in CharacterScreen when weapon of character changed
 * Refactor InventoryScreen._input()
 
 
