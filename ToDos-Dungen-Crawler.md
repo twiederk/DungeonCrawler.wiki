@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Display character image in Inventory Screen
 * Display proper weapon in CharacterScreen when weapon of character changed
 * Refactor InventoryScreen._input()
 
