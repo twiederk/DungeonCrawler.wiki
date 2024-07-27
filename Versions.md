@@ -1,3 +1,7 @@
+# Version 1.30.0 (27.07.2024)
+* Added InventoryScreen
+
+
 # Version 1.28.0 (19.07.2024)
 * Added MessageScroll to display information to player
 * Updated attack animation of Fighter and Mage
