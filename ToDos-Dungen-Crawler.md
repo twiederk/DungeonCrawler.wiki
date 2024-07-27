@@ -49,3 +49,5 @@
   * Analyse CharacterSheet class of d20framework!!!
 * Rename CharacterScreen to PartyScreen
 * Rename MessageScroll to MessageScreen
+* Create BagSlot which inherits from Slot
+  * Remove index from Slot, because it is only required for BagSlot
