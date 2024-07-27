@@ -11,8 +11,6 @@
 
 
 # To-Dos
-* Update slots in Inventory, when item is moved via drag and drop
-  * Can this done via signals?
 * Requirements
   * [DONE] Press 1 to display inventory of Leon
   * [DONE] Press 2 to display inventory of Linda
@@ -23,10 +21,9 @@
     * Display used weapon
     * Support drag an drop to support switch items in bag and with weapon
 * [DONE] Create Inventory as part of CreatureStats
-  * Add add_item() to inventory
-    * place item at first empty slot of inventory
-  * The inventory should emit signals like CreatureStats do
-* When item is picked up it is added to the characters inventory
+  * [DONE] Add add_item() to inventory
+  * [DONE] The inventory should emit signals like CreatureStats do
+* [DONE] When item is picked up it is added to the characters inventory
 * Create InventorySheet scene
   * Add InventorySheet scene to maps and battle
   * Script of InventoryScreen handles hide an show of InventoryScreen and display of items of character
