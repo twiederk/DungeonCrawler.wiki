@@ -13,8 +13,7 @@
 * Why do the people now have a black background? (UF)
 
 
-
-# Combat
+# Battle
 * Display MonsterWidget like CharacterWidget
 * Monster may drop no item
 * Create Battler scene and inherit Monster and Character from it
@@ -43,6 +42,11 @@
 * Add fumble
 * When player loses the combat he loses the game and the Start menu should be displayed
 
+# MessageScroll
+* Reduce font size in MessageScroll
+
+# InventoryScreen
+* Display damage of weapon in inventory
 
 # Game
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
@@ -97,6 +101,13 @@
 
 
 # Technical
+* CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
+  * Analyse CharacterSheet class of d20framework!!!
+* Rename CharacterScreen to PartyScreen
+* Rename MessageScroll to MessageScreen
+* Create BagSlot which inherits from Slot
+  * Remove index from Slot, because it is only required for BagSlot
+* BattleEndScreen should have Control node as root node
 * Remove AnimationPlayer from Character and Monster. Instead play sound diretly with AudioStreamPlayer
 * Document Node Structure of Map scenes
 * Analyse if the script of an Inherited scene can be exchanged
