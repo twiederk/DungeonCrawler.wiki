@@ -1,6 +1,9 @@
 # Requirements
 ## Business
 * Add picked up items to the inventory (of the character) (UF)
+* Display inventory
+* Support drag and drop of inventory items
+* Support equipping weapons
 * Remove gold from HirschhornCastle
 
 
@@ -18,8 +21,8 @@
     * [DONE] Display character name as heading
     * Display character image
     * [DONE] Display 16 items of bag
-    * Display used weapon
-    * Support drag an drop to support switch items in bag and with weapon
+    * [DONE] Display used weapon
+    * [DONE] Support drag an drop to support switch items in bag and with weapon
 * [DONE] Create Inventory as part of CreatureStats
   * [DONE] Add add_item() to inventory
   * [DONE] The inventory should emit signals like CreatureStats do
@@ -28,9 +31,8 @@
   * Add InventorySheet scene to maps and battle
   * Script of InventoryScreen handles hide an show of InventoryScreen and display of items of character
   * [DONE] Create Slot scene
-  * Create Weapon and Bag Slot
+  * [DONE] Create Weapon and Bag Slot
   * [DONE] Implement Drag and Drop
-* Implement switching of weapons
 * Refactor InventoryScreen._input()
 
 
