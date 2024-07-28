@@ -16,7 +16,7 @@
 # Battle
 * Display MonsterWidget like CharacterWidget
 * Monster may drop no item
-* Create Battler scene and inherit Monster and Character from it
+* Create Battler scene and inherit Monster (MonsterBattler) and Character (CharacterBattler) from it
   * replace `const scene = preload` with `@export var`
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
