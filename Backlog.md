@@ -47,6 +47,8 @@
 
 # InventoryScreen
 * Display damage of weapon in inventory
+* Fix display of item name
+
 
 # Game
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
@@ -101,6 +103,7 @@
 
 
 # Technical
+* Check for Law of Demeter violations and use it to identify missing objects
 * CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
   * Analyse CharacterSheet class of d20framework!!!
 * Rename CharacterScreen to PartyScreen
