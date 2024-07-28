@@ -3,7 +3,6 @@
 * When the monsters attack it is to fast. I don't understand what's going on (UF)
 * Woh, Linda turned her staff
 * Graphic hurts my eyes (UF)
-* Add selection of different weapons during combat, maybe by pressing `E` on the keyboad (UF)
 * Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
