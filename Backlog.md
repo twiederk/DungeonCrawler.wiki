@@ -15,8 +15,6 @@
 # Battle
 * Display MonsterWidget like CharacterWidget
 * Monster may drop no item
-* Create Battler scene and inherit Monster (MonsterBattler) and Character (CharacterBattler) from it
-  * replace `const scene = preload` with `@export var`
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
 * Add skip turn action
@@ -42,18 +40,14 @@
 * When player loses the combat he loses the game and the Start menu should be displayed
 
 # MessageScroll
-* Reduce font size in MessageScroll
 
 # InventoryScreen
-* Display damage of weapon in inventory
-* Fix display of item name
 
 
 # Game
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 * Add attributes to game (str, dex, con, int, wis, cha)
 * Loot can be created out of inventory of monster
-* Create armor resources out of DnD5 spread sheet
 * Create good resources out of DnD5 spread sheet
 * Allow to set speed of monster movement animation
 * Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
@@ -85,7 +79,6 @@
   * water with light blue
   * land with light green
 ## Hirschhorn castle
-* Walls are often build from secret door tile, use normal wall instead
 * Count of Hirschhorn should give characters gold so they could buy armor and weapon and other equipment
 * Count of Hirschhorn should reward characters when quest of old mine is solved
 * Party should get XPs after solving the old mine quest
@@ -104,26 +97,13 @@
 * Check for Law of Demeter violations and use it to identify missing objects
 * CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
   * Analyse CharacterSheet class of d20framework!!!
-* Rename CharacterScreen to PartyScreen
-* Rename MessageScroll to MessageScreen
-* Create BagSlot which inherits from Slot
-  * Remove index from Slot, because it is only required for BagSlot
 * BattleEndScreen should have Control node as root node
-* Remove AnimationPlayer from Character and Monster. Instead play sound diretly with AudioStreamPlayer
-* Document Node Structure of Map scenes
-* Analyse if the script of an Inherited scene can be exchanged
-  * Make a BaseScene with a label
-  * Add a script to this scene which sets the label
-  * Create a scene from the BaseScene
-  * Create a script which inherits form the script of the base scene
-    * This script changes the label
 * Add logger to get rid of out commented print statement
 * GameSystem should be an autoload
   * remove it from battle
   * remove signal battler_attacked, instead call GameSystem autoload directly
 * Added loot table class, which replaces loot table files
 * Remove name and health bar from Character
-* Add signal max_hit_points changed to CreatureStats and connect it to CharacterWidget
 * Update GUT
 * private variables and functions names should start with an underscore (_)
 * PlayerStats.character_stats should be private (_character_stats)
