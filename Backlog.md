@@ -74,7 +74,6 @@
   * Left tiles can be displayed in gray
 * Light source can have different radius and duration
 * Play sound when player moves
-* Add a weapon to which does more damage
 * Add experience points and level advancement 
 * Release game on steam
 
