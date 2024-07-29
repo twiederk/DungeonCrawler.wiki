@@ -24,9 +24,6 @@
 
 
 # To-Dos
-* BattleEndScreen should have Control node as root node
-  * Continue Button does not work
-  * Size of Panel is wrong
 
 
 
