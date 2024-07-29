@@ -9,16 +9,16 @@
 
 
 ## Technical
+* [DONE] Analyse if the script of an Inherited scene can be exchanged
 * [DONE] Create Base Map scene and inherit all Maps from it
   * [DONE] HirschhorCastleMap, HirschornVillage(Map), OldMineMap, GoldhausenMap, WorldMap
 * Rename CharacterScreen to PartyScreen
 * Rename MessageScroll to MessageScreen
-* [DONE] Analyse if the script of an Inherited scene can be exchanged
 * Create Battler scene and inherit Monster (MonsterBattler) and Character (CharacterBattler) from it
   * replace `const scene = preload` with `@export var`
 * Create BagSlot which inherits from Slot
   * Remove index from Slot, because it is only required for BagSlot
-* Remove AnimationPlayer from Character and Monster. Instead play sound diretly with AudioStreamPlayer
+* Remove AnimationPlayer from Character and Monster. Instead play sound directly with AudioStreamPlayer
 
 
 
