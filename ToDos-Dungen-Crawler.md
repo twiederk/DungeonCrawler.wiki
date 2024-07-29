@@ -13,7 +13,7 @@
 * [DONE] Create Base Map scene and inherit all Maps from it
   * [DONE] HirschhorCastleMap, HirschornVillage(Map), OldMineMap, GoldhausenMap, WorldMap
 * Rename CharacterScreen to PartyScreen
-* Rename MessageScroll to MessageScreen
+* [DONE] Rename MessageScroll to MessageScreen
 * Create Battler scene and inherit Monster (MonsterBattler) and Character (CharacterBattler) from it
   * replace `const scene = preload` with `@export var`
 * Create BagSlot which inherits from Slot
