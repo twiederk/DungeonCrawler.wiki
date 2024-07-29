@@ -13,7 +13,7 @@
 * [DONE] Create Base Map scene and inherit all Maps from it
   * [DONE] HirschhorCastleMap, HirschornVillage(Map), OldMineMap, GoldhausenMap, WorldMap
 * [DONE] Rename MessageScroll to MessageScreen
-* BattleEndScreen should have Control node as root node
+* [DONE] BattleEndScreen should have Control node as root node
 * Rename CharacterScreen to PartyScreen
 * Create Battler scene and inherit Monster (MonsterBattler) and Character (CharacterBattler) from it
   * replace `const scene = preload` with `@export var`
