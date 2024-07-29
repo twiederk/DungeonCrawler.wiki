@@ -97,7 +97,6 @@
 * Check for Law of Demeter violations and use it to identify missing objects
 * CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
   * Analyse CharacterSheet class of d20framework!!!
-* BattleEndScreen should have Control node as root node
 * Add logger to get rid of out commented print statement
 * GameSystem should be an autoload
   * remove it from battle
