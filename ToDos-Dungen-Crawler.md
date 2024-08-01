@@ -15,8 +15,7 @@
 * [DONE] Rename MessageScroll to MessageScreen
 * [DONE] BattleEndScreen should have Control node as root node
 * [DONE] Rename CharacterScreen to PartyScreen
-* Create Battler scene and inherit Monster (MonsterBattler) and Character (CharacterBattler) from it
-  * replace `const scene = preload` with `@export var`
+* [DONE] Create Battler scene and inherit Monster (MonsterBattler) and Character (CharacterBattler) from it
 * Create BagSlot which inherits from Slot
   * Remove index from Slot, because it is only required for BagSlot
 * Remove AnimationPlayer from Character and Monster. Instead play sound directly with AudioStreamPlayer
@@ -32,3 +31,4 @@
 
 
 # Ideas
+* replace `const scene = preload` with `@export var`
