@@ -24,7 +24,7 @@
 
 
 # To-Dos
-
+* Remove index from Slot, because it is only required for BagSlot
 
 
 # Know-How
