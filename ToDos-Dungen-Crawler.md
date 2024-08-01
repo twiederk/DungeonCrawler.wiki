@@ -1,8 +1,8 @@
 # Requirements
 ## Business
-* Walls are often build from secret door tile, use normal wall instead
-* Create armor resources out of DnD5 spread sheet
 * Display damage of weapon in inventory
+* Create armor resources out of DnD5 spread sheet
+* [DONE] Walls are often build from secret door tile, use normal wall instead
 * [DONE] Reduce font size in MessageScroll
 * [DONE] Remove item name from InventoryScreen
 * [DONE] Add background to InventoryScreen
