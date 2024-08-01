@@ -3,7 +3,7 @@
 * Reduce font size in MessageScroll
 * Display damage of weapon in inventory
 * [DONE] Remove item name from InventoryScreen
-* Add background to InventoryScreen
+* [DONE] Add background to InventoryScreen
 * Walls are often build from secret door tile, use normal wall instead
 * Create armor resources out of DnD5 spread sheet
 
