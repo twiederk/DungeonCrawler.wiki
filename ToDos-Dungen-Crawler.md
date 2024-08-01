@@ -1,11 +1,11 @@
 # Requirements
 ## Business
-* Reduce font size in MessageScroll
-* Display damage of weapon in inventory
-* [DONE] Remove item name from InventoryScreen
-* [DONE] Add background to InventoryScreen
 * Walls are often build from secret door tile, use normal wall instead
 * Create armor resources out of DnD5 spread sheet
+* Display damage of weapon in inventory
+* [DONE] Reduce font size in MessageScroll
+* [DONE] Remove item name from InventoryScreen
+* [DONE] Add background to InventoryScreen
 
 
 
