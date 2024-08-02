@@ -18,7 +18,7 @@
 * [DONE] Create Battler scene and inherit Monster (MonsterBattler) and Character (CharacterBattler) from it
 * [DONE] Create BagSlot which inherits from Slot
   * [DONE] Remove index from Slot, because it is only required for BagSlot
-* Remove AnimationPlayer from Character and Monster. Instead play sound directly with AudioStreamPlayer
+* [DONE] Remove AnimationPlayer from Character and Monster. Instead play sound directly with AudioStreamPlayer
 
 
 
@@ -33,3 +33,5 @@
 # Ideas
 * replace `const scene = preload` with `@export var`
 * Create armor resources out of DnD5 spread sheet
+* Implement separate Sound class to play audio files in game
+* Display information in different colors in MessageScreen
