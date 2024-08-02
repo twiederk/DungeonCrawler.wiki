@@ -1,3 +1,8 @@
+# Version 1.31.0 (02.08.2024)
+* Refactored Map, Battler and Slot to use inherited scenes
+* Display damage of weapon in inventory screen
+
+
 # Version 1.30.0 (27.07.2024)
 * Added InventoryScreen
 
