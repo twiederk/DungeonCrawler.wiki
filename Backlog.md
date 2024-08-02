@@ -46,7 +46,6 @@
 
 
 # Game
-* Create armor resources out of DnD5 spread sheet
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 * Add attributes to game (str, dex, con, int, wis, cha)
 * Loot can be created out of inventory of monster
@@ -81,7 +80,6 @@
   * water with light blue
   * land with light green
 ## Hirschhorn castle
-* Linda and Leon should pick up equipment in Hirschhorn Castle
 * Count of Hirschhorn should give characters gold so they could buy armor and weapon and other equipment
 * Count of Hirschhorn should reward characters when quest of old mine is solved
 * Party should get XPs after solving the old mine quest
@@ -102,13 +100,9 @@
 * Check for Law of Demeter violations and use it to identify missing objects
 * CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
   * Analyse CharacterSheet class of d20framework!!!
-* Add logger to get rid of out commented print statement
-* GameSystem should be an autoload
-  * remove it from battle
-  * remove signal battler_attacked, instead call GameSystem autoload directly
+* Added spread sheet as monster manual and replace Skeleton.tres and SkeletonChief.tres
 * Added loot table class, which replaces loot table files
 * Remove name and health bar from Character
-* Update GUT
 * private variables and functions names should start with an underscore (_)
 * PlayerStats.character_stats should be private (_character_stats)
 * Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
@@ -119,3 +113,5 @@
 * Analyse why it takes long to close the game
 * Location scene: property scene name should be of type PackedScene
 * Use stable version Dialogic 2.0
+* Use 32x32 sprites in Battle to have more details
+
