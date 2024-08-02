@@ -40,11 +40,13 @@
 * When player loses the combat he loses the game and the Start menu should be displayed
 
 # MessageScroll
+* Display information in different colors in MessageScreen
 
 # InventoryScreen
 
 
 # Game
+* Create armor resources out of DnD5 spread sheet
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 * Add attributes to game (str, dex, con, int, wis, cha)
 * Loot can be created out of inventory of monster
@@ -79,6 +81,7 @@
   * water with light blue
   * land with light green
 ## Hirschhorn castle
+* Linda and Leon should pick up equipment in Hirschhorn Castle
 * Count of Hirschhorn should give characters gold so they could buy armor and weapon and other equipment
 * Count of Hirschhorn should reward characters when quest of old mine is solved
 * Party should get XPs after solving the old mine quest
@@ -94,6 +97,8 @@
 
 
 # Technical
+* Implement separate Sound class to play audio files in game
+* replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
 * CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
   * Analyse CharacterSheet class of d20framework!!!
