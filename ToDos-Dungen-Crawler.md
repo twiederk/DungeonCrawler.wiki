@@ -17,14 +17,14 @@
 * [DONE] BattleEndScreen should have Control node as root node
 * [DONE] Rename CharacterScreen to PartyScreen
 * [DONE] Create Battler scene and inherit Monster (MonsterBattler) and Character (CharacterBattler) from it
-* Create BagSlot which inherits from Slot
-  * Remove index from Slot, because it is only required for BagSlot
+* [DONE] Create BagSlot which inherits from Slot
+  * [DONE] Remove index from Slot, because it is only required for BagSlot
 * Remove AnimationPlayer from Character and Monster. Instead play sound directly with AudioStreamPlayer
 
 
 
 # To-Dos
-* Remove index from Slot, because it is only required for BagSlot
+
 
 
 # Know-How
