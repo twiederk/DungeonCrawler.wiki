@@ -2,6 +2,7 @@
 ## Business
 * Add ArmorSlot to InventoryScreen
 * Linda and Leon should pick up equipment in Hirschhorn Castle
+* Display version on WorldMap
 
 
 ## Technical
