@@ -1,7 +1,6 @@
 # Requirements
 ## Business
 * [DONE] Add ArmorSlot to InventoryScreen
-* Linda and Leon should pick up equipment in Hirschhorn Castle
 * [DONE] Display version on WorldMap
 
 
@@ -20,6 +19,9 @@
 
 
 # Know-How
+* Linda and Leon should pick up equipment in Hirschhorn Castle
+  * Item scenes must use ItemResources created from ItemData (loaded from spread sheet)
+  * It must be possible to pass items between characters
 
 
 
