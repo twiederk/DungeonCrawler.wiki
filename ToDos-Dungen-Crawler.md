@@ -5,7 +5,7 @@
 
 
 ## Technical
-* Create armor resources out of DnD5 spread sheet
+* [DONE] Create armor resources out of DnD5 spread sheet
 * Add logger to get rid of out commented print statement
 * GameSystem should be an autoload
   * remove it from battle
@@ -22,10 +22,11 @@
 
 
 # Know-How
-* Linda and Leon should pick up equipment in Hirschhorn Castle
-  * Item scenes must use ItemResources created from ItemData (loaded from spread sheet)
-  * It must be possible to pass items between characters
+
 
 
 
 # Ideas
+* Linda and Leon should pick up equipment in Hirschhorn Castle
+  * Item scenes must use ItemResources created from ItemData (loaded from spread sheet)
+  * It must be possible to pass items between characters
