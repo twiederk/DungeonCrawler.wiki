@@ -4,25 +4,21 @@
 * [DONE] Display version on WorldMap
 
 
+
 ## Technical
 * [DONE] Create armor resources out of DnD5 spread sheet
-* Add logger to get rid of out commented print statement
-* GameSystem should be an autoload
-  * remove it from battle
-  * remove signal battler_attacked, instead call GameSystem autoload directly
+* [DONE] GameSystem should be an autoload
 * [DONE] Update GUT
+* Add logger to get rid of out commented print statement
 * Rename Slot.set_property
 
 
+
 # To-Dos
-* Create armor resources out of DnD5 spread sheet
-  * Support german umlaute in MS Access export
-  * Rename *.txt files to *.csv files
 
 
 
 # Know-How
-
 
 
 
@@ -31,3 +27,5 @@
   * Item scenes must use ItemResources created from ItemData (loaded from spread sheet)
   * It must be possible to pass items between characters
 * Remove Orphans from GUT tests
+* Support german umlaute in MS Access export
+* Rename *.txt files to *.csv files
