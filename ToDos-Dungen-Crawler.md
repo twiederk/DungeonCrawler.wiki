@@ -10,7 +10,7 @@
 * GameSystem should be an autoload
   * remove it from battle
   * remove signal battler_attacked, instead call GameSystem autoload directly
-* Update GUT
+* [DONE] Update GUT
 * Rename Slot.set_property
 
 
