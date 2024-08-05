@@ -30,3 +30,4 @@
 * Linda and Leon should pick up equipment in Hirschhorn Castle
   * Item scenes must use ItemResources created from ItemData (loaded from spread sheet)
   * It must be possible to pass items between characters
+* Remove Orphans from GUT tests
