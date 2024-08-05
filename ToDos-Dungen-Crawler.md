@@ -18,7 +18,6 @@
 * Create armor resources out of DnD5 spread sheet
   * Support german umlaute in MS Access export
   * Rename *.txt files to *.csv files
-  * Implement import from ArmorData.txt using TDD
 
 
 
