@@ -9,7 +9,7 @@
 * [DONE] Create armor resources out of DnD5 spread sheet
 * [DONE] GameSystem should be an autoload
 * [DONE] Update GUT
-* Add logger to get rid of out commented print statement
+* [DONE] Add logger to get rid of out commented print statement
 * Rename Slot.set_property
 
 
