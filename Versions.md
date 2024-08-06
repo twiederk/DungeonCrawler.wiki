@@ -1,3 +1,8 @@
+# Version 1.32.0 (06.08.2024)
+* Added ArmorSlot to InventoryScreen
+* Created armor resources out of DnD5 spread sheet
+
+
 # Version 1.31.0 (02.08.2024)
 * Refactored Map, Battler and Slot to use inherited scenes
 * Display damage of weapon in inventory screen
