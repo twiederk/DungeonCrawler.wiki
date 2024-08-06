@@ -10,7 +10,7 @@
 * [DONE] GameSystem should be an autoload
 * [DONE] Update GUT
 * [DONE] Add logger to get rid of out commented print statement
-* Rename Slot.set_property
+* [DONE] Rename Slot.set_property
 
 
 
