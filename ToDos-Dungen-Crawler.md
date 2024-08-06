@@ -15,6 +15,8 @@
 
 # To-Dos
 * export project to create release artifact
+* Add chain mail to Hirschhorn castle
+  The created chain mail scene should use resource of ItemData
 
 
 
