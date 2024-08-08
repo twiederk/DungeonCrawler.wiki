@@ -1,7 +1,6 @@
 # Requirements
 ## Business
-* Linda and Leon should pick up equipment in Hirschhorn Castle
-  * Item scenes must use ItemResources created from ItemData (loaded from spread sheet)
+* [DONE] Add armor and weapons for Linda and Leon in Hirschhorn Castle
 * Add passing of items between character using drag and drop in conjunction with inventory and character screen
 * Hide and show inventory based on number keys of character only (get grid of pressing the "I" key first)
 
@@ -14,7 +13,7 @@
 
 # To-Dos
 * export project to create release artifact
-* Add chain mail to Hirschhorn castle
+
 
 
 
