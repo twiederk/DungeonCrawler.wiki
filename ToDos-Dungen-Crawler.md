@@ -22,3 +22,4 @@
 
 
 # Ideas
+Way to armoury is blocked by door or guard until party talks to lord of Hirschhorn
