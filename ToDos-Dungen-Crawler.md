@@ -13,6 +13,7 @@
 
 # To-Dos
 * export project to create release artifact
+* Rename root node of PartyScreen from CharacterScreen to PartyScreen
 
 
 
