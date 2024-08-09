@@ -13,6 +13,8 @@
 
 # To-Dos
 * export project to create release artifact
+* Dropping on panel is blocked by other control nodes (TextureRect, NameLabel, etc)
+* Item must be removed from inventory of character providing the item
 
 
 
