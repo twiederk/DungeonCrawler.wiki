@@ -12,12 +12,13 @@
 
 
 # To-Dos
-* export project to create release artifact
 * Hide and show inventory based on number keys of character only (get grid of pressing the "I" key first)
   * variable is initialized with zero
   * when a number is pressed and it is different from the current value in PlayerStats then display InventoryScreen and init it with this value
   * when a number is pressed and it is same as currentvalue in PlayerStats hide InventoryScreen and set PlayerStats value to zero
   * try to use static variable in InventoryScreen instead of global in PlayerStats
+* Remove PlayerStats.display_item_pickup_screen
+* export project to create release artifact
 
 
 
