@@ -2,7 +2,6 @@
 * How long does the message stay in the MessageScreen (UF)
 * When the monsters attack it is to fast. I don't understand what's going on (UF)
 * Graphic hurts my eyes (UF)
-* Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
@@ -15,6 +14,7 @@
 * Replace BFS with A-Star algorithm
 * Improve attack animation of Leon and selekton
 * Display MonsterWidget like CharacterWidget
+* Added loot table class, which replaces loot table files
 * Monster may drop no item
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
@@ -77,7 +77,6 @@
   * land with light green
 
 ## Hirschhorn castle
-* Count of Hirschhorn should give characters gold so they could buy armor and weapon and other equipment
 * Count of Hirschhorn should reward characters when quest of old mine is solved
 * Party should get XPs after solving the old mine quest
 * Add stable with horses
@@ -99,7 +98,6 @@
 * CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
   * Analyse CharacterSheet class of d20framework!!!
 * Added spread sheet as monster manual and replace Skeleton.tres and SkeletonChief.tres
-* Added loot table class, which replaces loot table files
 * Remove name and health bar from Character
 * private variables and functions names should start with an underscore (_)
 * PlayerStats.character_stats should be private (_character_stats)
