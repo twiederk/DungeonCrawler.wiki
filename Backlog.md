@@ -1,5 +1,4 @@
 # User Feedback
-* How long does the message stay in the MessageScreen (UF)
 * When the monsters attack it is to fast. I don't understand what's going on (UF)
 * Graphic hurts my eyes (UF)
 * Display effect when attacked missed (UF)
@@ -8,6 +7,7 @@
   * I need a hint. Where to go (place) or who to ask (person). (UF)
 * Add flood and dry-out to river (UF)
 * Why do the people now have a black background? (UF)
+* How long does the message stay in the MessageScreen (UF)
 
 
 # Battle
