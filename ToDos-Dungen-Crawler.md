@@ -6,7 +6,7 @@
 
 
 ## Technical
-* Remove Orphans from GUT tests
+* [DONE] Remove Orphans from GUT tests
 * [DONE] Support german umlaute in MS Access export
 * [DONE] Rename *.txt files to *.csv files
 
