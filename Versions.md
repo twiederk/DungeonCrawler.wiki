@@ -1,3 +1,8 @@
+# Version 1.33.0 (11.08.2024)
+* Added passing of items between characters
+* Added armor and weapons for Linda and Leon in Hirschhorn Castle
+
+
 # Version 1.32.0 (06.08.2024)
 * Added ArmorSlot to InventoryScreen
 * Created armor resources out of DnD5 spread sheet
