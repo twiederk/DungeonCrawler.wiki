@@ -1,7 +1,6 @@
 # User Feedback
 * How long does the message stay in the MessageScreen (UF)
 * When the monsters attack it is to fast. I don't understand what's going on (UF)
-* Woh, Linda turned her staff
 * Graphic hurts my eyes (UF)
 * Explain controls at start of game (UF)
 * Display effect when attacked missed (UF)
@@ -13,6 +12,8 @@
 
 
 # Battle
+* Replace BFS with A-Star algorithm
+* Improve attack animation of Leon and selekton
 * Display MonsterWidget like CharacterWidget
 * Monster may drop no item
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
@@ -22,16 +23,9 @@
 * Add healing spell
 * Add spell "Summon Skeletons" to Skeleton chief 
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
-* Display name of battler who is on turn
 * Add real D&D values to characters and monsters
 * Display number of movement points
-* Turn indicator
-  * improve graphic
-  * render behind current battler
-  * render in front of a other battlers
-  * render in green for characters
-  * render in red for monsters
-  * blink
+* Improve turn indicator (improve graphic, render in green for characters, render in red for monsters, blink)
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
 * Support different battlefields (grass, hill, dungeon)
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
@@ -44,7 +38,6 @@
 
 # InventoryScreen
 * Add corner radius to InventoryScreen
-* Support removing an weapon or armor from a Weapon- or ArmorSlot
 
 
 # Game
@@ -82,6 +75,7 @@
 * Tileset is to dark (black background)
   * water with light blue
   * land with light green
+
 ## Hirschhorn castle
 * Count of Hirschhorn should give characters gold so they could buy armor and weapon and other equipment
 * Count of Hirschhorn should reward characters when quest of old mine is solved
@@ -92,14 +86,13 @@
 * Add dwarf (master of coin)
 * Add 2nd floor with room of Linda and Leon
 * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
+
 ## Hirschhorn village
 * get weapons and armor
 * Position Avatar according to to the side he entered Hirschhorn village
 
 
 # Technical
-* Move `PlayerStats.show_character_stats` to `CharacterScreen`
-* Move `PlayerStats.show_message_screen to` `MessageScreen`
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
@@ -111,7 +104,6 @@
 * private variables and functions names should start with an underscore (_)
 * PlayerStats.character_stats should be private (_character_stats)
 * Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
-* Remove all debugger warnings during test execution
 * Battlefield.TILE_SIZE should only be used in Battlefield script
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
   * move Battler.get_battlefield_position() to Battlefield
