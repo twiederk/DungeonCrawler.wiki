@@ -16,8 +16,6 @@
   * variable is initialized with zero
   * when a number is pressed and it is different from the current value in PlayerStats then display InventoryScreen and init it with this value
   * when a number is pressed and it is same as currentvalue in PlayerStats hide InventoryScreen and set PlayerStats value to zero
-  * try to use static variable in InventoryScreen instead of global in PlayerStats
-* Remove PlayerStats.display_item_pickup_screen
 * export project to create release artifact
 
 
@@ -31,3 +29,5 @@
 # Ideas
 * Way to armoury is blocked by door or guard until party talks to lord of Hirschhorn
 * Support removing an weapon or armor from a Weapon- or ArmorSlot
+* Move `PlayerStats.show_character_stats` to `CharacterScreen`
+* Move `PlayerStats.show_message_screen to` `MessageScreen`
