@@ -1,9 +1,12 @@
 # Requirements
 ## Business
+* Support removing an weapon or armor from a Weapon- or ArmorSlot
 
 
 
 ## Technical
+* Move `PlayerStats.show_character_stats` to `CharacterScreen`
+* Move `PlayerStats.show_message_screen to` `MessageScreen`
 
 
 
