@@ -1,5 +1,6 @@
 # Requirements
 ## Business
+* Explain controls at start of game (UF)
 * Support removing an weapon or armor from a Weapon- or ArmorSlot
 
 
