@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Add armor and weapons for Linda and Leon in Hirschhorn Castle
 * [DONE] Add passing of items between character using drag and drop in conjunction with inventory and character screen
-* Hide and show inventory based on number keys of character only (get grid of pressing the "I" key first)
+* [DONE] Hide and show inventory based on number keys of character only (get grid of pressing the "I" key first)
 
 
 ## Technical
@@ -12,10 +12,6 @@
 
 
 # To-Dos
-* Hide and show inventory based on number keys of character only (get grid of pressing the "I" key first)
-  * variable is initialized with zero
-  * when a number is pressed and it is different from the current value in PlayerStats then display InventoryScreen and init it with this value
-  * when a number is pressed and it is same as currentvalue in PlayerStats hide InventoryScreen and set PlayerStats value to zero
 * export project to create release artifact
 
 
