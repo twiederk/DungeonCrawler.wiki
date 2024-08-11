@@ -43,6 +43,8 @@
 * Display information in different colors in MessageScreen
 
 # InventoryScreen
+* Add corner radius to InventoryScreen
+* Support removing an weapon or armor from a Weapon- or ArmorSlot
 
 
 # Game
@@ -74,6 +76,7 @@
 
 
 # World
+* Way to armoury is blocked by door or guard until party talks to lord of Hirschhorn
 * Animate environment (water, fountain)
 * Buy or create tileset and replace Ultima tileset
 * Tileset is to dark (black background)
@@ -95,6 +98,8 @@
 
 
 # Technical
+* Move `PlayerStats.show_character_stats` to `CharacterScreen`
+* Move `PlayerStats.show_message_screen to` `MessageScreen`
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
