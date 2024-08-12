@@ -6,8 +6,8 @@
 
 
 ## Technical
-* Move `PlayerStats.show_character_stats` to `CharacterScreen`
-* Move `PlayerStats.show_message_screen to` `MessageScreen`
+* [DONE] Move `PlayerStats.show_character_stats` to `CharacterScreen`
+* [DONE] Move `PlayerStats.show_message_screen to` `MessageScreen`
 
 
 
