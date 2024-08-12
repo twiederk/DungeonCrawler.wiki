@@ -12,6 +12,15 @@
 
 
 # To-Dos
+* HelpScreen
+  * Pfeiltasten - Bewegen
+  * Leertaste - Angreifen
+  * g - Gruppenanzeige
+  * h - Hilfeanzeige
+  * n - Nachrichtenanzeige
+  * r - Reden
+  * 1 - Inventaranzeige von ersten character
+  * 2 - Inventaranzeige von zweiten character
 * export project to create release artifact
 
 
