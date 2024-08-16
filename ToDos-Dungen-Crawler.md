@@ -13,8 +13,6 @@
 
 # To-Dos
 * export project to create release artifact
-* Add margin title and each row
-* Add background to improve visibility of text
 * Mention HelpScreen in intro, that the user knows how to activate it
 
 
