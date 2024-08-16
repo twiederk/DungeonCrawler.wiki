@@ -7,7 +7,10 @@
 * pushed to GitHub
 * deleted feature branch
 * exported project to create release artifact
-* create new release in GitHub and upload artifact
+* create new release in GitHub
+  * create tag
+  * add description to release
+  * upload artifact
 * turned requirements into features of [Versions](https://github.com/twiederk/DungeonCrawler/wiki/Versions)
 * move ideas to [Backlog](https://github.com/twiederk/DungeonCrawler/wiki/backlog)
 * send Know-How links to OnlineKnowHowList project
