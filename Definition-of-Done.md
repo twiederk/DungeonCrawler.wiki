@@ -7,7 +7,7 @@
 * pushed to GitHub
 * deleted feature branch
 * exported project to create release artifact
-* create new release in GitHub
+* create new [release in GitHub](https://github.com/twiederk/DungeonCrawler/releases)
   * create tag
   * add description to release
   * upload artifact
