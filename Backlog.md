@@ -39,6 +39,8 @@
 # InventoryScreen
 * Add corner radius to InventoryScreen
 
+# HelpScreen
+* Add different categoryies for Battle, Worldmap, Layout (display of different screens)
 
 # Game
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
@@ -92,6 +94,7 @@
 
 
 # Technical
+* Remove *.txt from export settings
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
