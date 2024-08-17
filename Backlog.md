@@ -1,4 +1,9 @@
 # User Feedback
+* Display message how is in turn (UF)
+* Linda needs spells to cast (UF)
+* What is the name and damage of the weapon? (UF)
+  * Display damage and name in InventoryScreen or add popup display
+* I want to play it with the controller (UF)
 * When the monsters attack it is to fast. I don't understand what's going on (UF)
 * Graphic hurts my eyes (UF)
 * Display effect when attacked missed (UF)
@@ -11,6 +16,7 @@
 
 
 # Battle
+* Bug: Turn indicator overdraws character image
 * Replace BFS with A-Star algorithm
 * Improve attack animation of Leon and selekton
 * Display MonsterWidget like CharacterWidget
@@ -39,8 +45,10 @@
 # InventoryScreen
 * Add corner radius to InventoryScreen
 
+
 # HelpScreen
 * Add different categoryies for Battle, Worldmap, Layout (display of different screens)
+* Typo: character => Charakter (start with upper case and use German `k` instead of English `c`)
 
 # Game
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
