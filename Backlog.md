@@ -102,6 +102,8 @@
 
 
 # Technical
+* Upgrade to Godot 4.3
+* Use 32x32 sprites in Battle to have more details
 * Remove *.txt from export settings
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
@@ -119,5 +121,4 @@
 * Analyse why it takes long to close the game
 * Location scene: property scene name should be of type PackedScene
 * Use stable version Dialogic 2.0
-* Use 32x32 sprites in Battle to have more details
 
