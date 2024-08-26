@@ -1,5 +1,4 @@
 # User Feedback
-* Display message how is in turn (UF)
 * Linda needs spells to cast (UF)
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
@@ -45,10 +44,8 @@
 # InventoryScreen
 * Add corner radius to InventoryScreen
 
-
 # HelpScreen
 * Add different categoryies for Battle, Worldmap, Layout (display of different screens)
-* Typo: character => Charakter (start with upper case and use German `k` instead of English `c`)
 
 # Game
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
@@ -102,9 +99,6 @@
 
 
 # Technical
-* Upgrade to Godot 4.3
-* Use 32x32 sprites in Battle to have more details
-* Remove *.txt from export settings
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
