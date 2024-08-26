@@ -8,13 +8,13 @@
 
 
 ## Technical
-* Upgrade to Godot 4.3
+* [DONE] Upgrade to Godot 4.3
 * Remove *.txt from export settings
 
 
 
 # To-Dos
-* DoR
+
 
 
 
