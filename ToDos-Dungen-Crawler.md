@@ -2,8 +2,7 @@
 ## Business
 * Display message how is in turn (UF)
 * Use 32x32 sprites in Battle to have more details
-* Help Screen
-  * Typo: character => Charakter (start with upper case and use German `k` instead of English `c`)
+* [DONE] Typo: character => Charakter (start with upper case and use German `k` instead of English `c`)
 
 
 
