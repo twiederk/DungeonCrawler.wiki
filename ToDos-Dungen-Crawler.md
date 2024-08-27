@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Bug: Size of character Image in InventoryScreen
+* [DONE] Bug: Size of character Image in InventoryScreen
 
 
 
