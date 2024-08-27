@@ -11,6 +11,7 @@
 
 # To-Dos
 * Beware `export_presets.cfg` is modified
+* DoR
 
 
 # Know-How
