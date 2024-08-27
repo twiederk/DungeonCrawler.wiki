@@ -13,23 +13,6 @@
 
 
 # To-Dos
-* [DONE] Battlefield
-  * [DONE] const TILE_SIZE = 16
-  * [DONE] const width: int = 40
-  * [DONE] const height: int = 24
-  * [DONE] TileMap
-  * [DONE] Ultima5TileSet => BattlefieldTileSet
-* [DONE] HighlightShape.png
-* [DONE] FighterSpriteSheet.aseprite -> FighterSpriteSheet.png -> FighterSpriteFrames.tres
-* [DONE] MageSpriteSheet.aseprite -> FighterSpriteSheet.png -> MageSpriteFrames.tres
-* [DONE] SkeletonSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonSpriteFrames.tres
-* [DONE] SkeletonChiefSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonChiefSpriteFrames.tres
-* [DONE] CharacterWidget._set_texture()
-* [DONE] CharacterStarterMarker Transform Position
-* [DONE] MonsterStarterMarker Transform Position
-* [DONE] test_Battlefield
-* HitEffect using Ultima5SpriteSheet
-* What about item sprites?
 
 
 
@@ -39,3 +22,4 @@
 
 # Ideas
 * Replace TileMapNode with TileLayerNode
+* What about size of item sprites in Battle?
