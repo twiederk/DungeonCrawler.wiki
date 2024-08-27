@@ -15,7 +15,6 @@
 
 
 # Battle
-* Bug: Turn indicator overdraws character image
 * What about size of item sprites in Battle?
 * Replace BFS with A-Star algorithm
 * Improve attack animation of Leon and selekton
@@ -43,7 +42,6 @@
 * Display information in different colors in MessageScreen
 
 # InventoryScreen
-* Bug: Size of character Image in InventoryScreen
 * Add corner radius to InventoryScreen
 
 # HelpScreen
