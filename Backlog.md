@@ -37,6 +37,12 @@
 * Add critical hit
 * Add fumble
 * When player loses the combat he loses the game and the Start menu should be displayed
+* Create separate BattlefieldTileSet containing only necessary tiles, instead of whole Ultima5TileSet
+* Remove name and health bar from Character
+* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
+* Battlefield.TILE_SIZE should only be used in Battlefield script
+  * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
+  * move Battler.get_battlefield_position() to Battlefield
 
 # MessageScroll
 * Display information in different colors in MessageScreen
@@ -52,6 +58,7 @@
 * Add attributes to game (str, dex, con, int, wis, cha)
 * Loot can be created out of inventory of monster
 * Create good resources out of DnD5 spread sheet
+* Create manual resources out of DnD4 spread sheet and replace Skeleton.tres and SkeletonChief.tres
 * Allow to set speed of monster movement animation
 * Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
 * Add translation to game
@@ -102,17 +109,14 @@
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
+* PlayerStats.character_stats should be private (_character_stats)
 * CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
   * Analyse CharacterSheet class of d20framework!!!
-* Added spread sheet as monster manual and replace Skeleton.tres and SkeletonChief.tres
-* Remove name and health bar from Character
-* private variables and functions names should start with an underscore (_)
-* PlayerStats.character_stats should be private (_character_stats)
-* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
-* Battlefield.TILE_SIZE should only be used in Battlefield script
-  * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
-  * move Battler.get_battlefield_position() to Battlefield
 * Analyse why it takes long to close the game
 * Location scene: property scene name should be of type PackedScene
 * Use stable version Dialogic 2.0
+
+
+# Code Style
+* private variables and functions names start with an underscore (_)
 
