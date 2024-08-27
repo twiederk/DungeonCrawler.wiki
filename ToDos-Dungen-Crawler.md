@@ -21,5 +21,6 @@
 
 
 # Ideas
+* Bug: Size of character Image in InventoryScreen
 * Replace TileMapNode with TileLayerNode
 * What about size of item sprites in Battle?
