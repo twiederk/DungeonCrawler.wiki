@@ -13,7 +13,7 @@
 
 
 # To-Dos
-* Battlefield
+* [DONE] Battlefield
   * [DONE] const TILE_SIZE = 16
   * [DONE] const width: int = 40
   * [DONE] const height: int = 24
@@ -24,9 +24,11 @@
 * [DONE] MageSpriteSheet.aseprite -> FighterSpriteSheet.png -> MageSpriteFrames.tres
 * [DONE] SkeletonSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonSpriteFrames.tres
 * [DONE] SkeletonChiefSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonChiefSpriteFrames.tres
+* [DONE] CharacterWidget._set_texture()
 * CharacterStarterMarker Transform Position *2
 * MonsterStarterMarker Transform Position *2
 * test_Battlefield
+* HitAnimation
 * What about item sprites?
 
 
