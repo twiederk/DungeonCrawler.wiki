@@ -15,8 +15,11 @@
   * Beware `export_presets.cfg` is modified
 
 
-# Know-How
 
+# Know-How
+* Replace TileMap node to TileMapLayer node
+* `cell_quadrant_size` renamed to `rendering_quadrant_size`
+* How to remove TileMap from inherited scenes?
 
 
 # Ideas
