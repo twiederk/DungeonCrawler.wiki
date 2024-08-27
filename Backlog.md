@@ -44,7 +44,7 @@
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
   * move Battler.get_battlefield_position() to Battlefield
 
-# MessageScroll
+# MessageScreen
 * Display information in different colors in MessageScreen
 
 # InventoryScreen
