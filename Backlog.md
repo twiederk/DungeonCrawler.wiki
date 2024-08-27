@@ -99,7 +99,6 @@
 
 
 # Technical
-* Replace TileMapNode with TileLayerNode
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
