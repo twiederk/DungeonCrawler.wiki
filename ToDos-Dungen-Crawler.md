@@ -18,7 +18,7 @@
   * [DONE] const width: int = 40
   * [DONE] const height: int = 24
   * TileMap
-  * Ultima5TileSet
+  * Ultima5TileSet => BattlefieldTileSet
 * test_Battlefield
 * HighlightShape.png
 * CharacterStarterMarker Transform Position *2
