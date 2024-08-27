@@ -10,8 +10,8 @@
 
 
 # To-Dos
-* Beware `export_presets.cfg` is modified
 * DoR
+  * Beware `export_presets.cfg` is modified
 
 
 # Know-How
