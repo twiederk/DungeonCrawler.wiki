@@ -8,7 +8,7 @@
 
 
 # To-Dos
-
+* Beware `export_presets.cfg` is modified
 
 
 # Know-How
