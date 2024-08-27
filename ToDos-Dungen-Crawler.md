@@ -13,6 +13,16 @@
 
 
 # To-Dos
+* Battlefield
+  * const TILE_SIZE = 16
+  * const width: int = 40
+  * const height: int = 24
+* CharacterStarterMarker Transform Position *2
+* MonsterStarterMarker Transform Position *2
+* FighterSpriteSheet.aseprite -> FighterSpriteSheet.png
+* MageSpriteSheet.aseprite -> FighterSpriteSheet.png
+* SkeletonSpriteSheet.aseprite -> FighterSpriteSheet.png
+* SkeletonChiefSpriteSheet.aseprite -> FighterSpriteSheet.png
 
 
 
