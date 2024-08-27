@@ -25,8 +25,8 @@
 * [DONE] SkeletonSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonSpriteFrames.tres
 * [DONE] SkeletonChiefSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonChiefSpriteFrames.tres
 * [DONE] CharacterWidget._set_texture()
-* CharacterStarterMarker Transform Position *2
-* MonsterStarterMarker Transform Position *2
+* [DONE] CharacterStarterMarker Transform Position
+* [DONE] MonsterStarterMarker Transform Position
 * test_Battlefield
 * HitAnimation
 * What about item sprites?
