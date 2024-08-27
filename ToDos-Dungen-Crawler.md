@@ -14,11 +14,12 @@
 
 # To-Dos
 * Battlefield
-  * const TILE_SIZE = 16
-  * const width: int = 40
-  * const height: int = 24
+  * [DONE] const TILE_SIZE = 16
+  * [DONE] const width: int = 40
+  * [DONE] const height: int = 24
   * TileMap
   * Ultima5TileSet
+* test_Battlefield
 * HighlightShape.png
 * CharacterStarterMarker Transform Position *2
 * MonsterStarterMarker Transform Position *2
