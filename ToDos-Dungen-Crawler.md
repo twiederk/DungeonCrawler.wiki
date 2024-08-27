@@ -18,8 +18,17 @@
 
 # Know-How
 * Replace TileMap node to TileMapLayer node
+  * [DONE] Battle
+  * Map GD script
+  * Map scene
+  * HirschhornCastleMap
+  * WorldMap
+  * HirschhornVillageMap
+  * OldMineMap
+  * GoldhausenMap
 * `cell_quadrant_size` renamed to `rendering_quadrant_size`
 * How to remove TileMap from inherited scenes?
+
 
 
 # Ideas
