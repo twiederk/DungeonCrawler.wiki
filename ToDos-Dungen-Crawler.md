@@ -19,14 +19,14 @@
   * [DONE] const height: int = 24
   * [DONE] TileMap
   * [DONE] Ultima5TileSet => BattlefieldTileSet
-* test_Battlefield
-* HighlightShape.png
+* [DONE] HighlightShape.png
+* [DONE] FighterSpriteSheet.aseprite -> FighterSpriteSheet.png -> FighterSpriteFrames.tres
+* [DONE] MageSpriteSheet.aseprite -> FighterSpriteSheet.png -> MageSpriteFrames.tres
+* [DONE] SkeletonSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonSpriteFrames.tres
+* [DONE] SkeletonChiefSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonChiefSpriteFrames.tres
 * CharacterStarterMarker Transform Position *2
 * MonsterStarterMarker Transform Position *2
-* FighterSpriteSheet.aseprite -> FighterSpriteSheet.png -> FighterSpriteFrames.tres
-* MageSpriteSheet.aseprite -> FighterSpriteSheet.png -> MageSpriteFrames.tres
-* SkeletonSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonSpriteFrames.tres
-* SkeletonChiefSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonChiefSpriteFrames.tres
+* test_Battlefield
 * What about item sprites?
 
 
