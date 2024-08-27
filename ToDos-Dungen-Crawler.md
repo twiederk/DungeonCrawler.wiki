@@ -19,6 +19,7 @@
   * const height: int = 24
   * TileMap
   * Ultima5TileSet
+* HighlightShape.png
 * CharacterStarterMarker Transform Position *2
 * MonsterStarterMarker Transform Position *2
 * FighterSpriteSheet.aseprite -> FighterSpriteSheet.png -> FighterSpriteFrames.tres
