@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Use 32x32 sprites in Battle to have more details
+* [DONE] Use 32x32 sprites in Battle to have more details
 * [DONE] Display message how is in turn (UF)
 * [DONE] Typo: character => Charakter (start with upper case and use German `k` instead of English `c`)
 
