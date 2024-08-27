@@ -1,3 +1,8 @@
+# Version 1.35.0 (27.08.2024)
+* Added 32-pixel graphics to battle
+* Upgrade to Godot 4.3
+
+
 # Version 1.34.0 (16.08.2024)
 * Added HelpScreen
 * Bug fix: Fixed removing equipd weapon and armor from character
