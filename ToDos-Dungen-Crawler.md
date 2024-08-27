@@ -28,7 +28,7 @@
 * [DONE] CharacterStarterMarker Transform Position
 * [DONE] MonsterStarterMarker Transform Position
 * test_Battlefield
-* HitAnimation
+* HitEffect using Ultima5SpriteSheet
 * What about item sprites?
 
 
