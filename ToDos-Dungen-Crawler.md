@@ -21,10 +21,10 @@
   * Ultima5TileSet
 * CharacterStarterMarker Transform Position *2
 * MonsterStarterMarker Transform Position *2
-* FighterSpriteSheet.aseprite -> FighterSpriteSheet.png
-* MageSpriteSheet.aseprite -> FighterSpriteSheet.png
-* SkeletonSpriteSheet.aseprite -> FighterSpriteSheet.png
-* SkeletonChiefSpriteSheet.aseprite -> FighterSpriteSheet.png
+* FighterSpriteSheet.aseprite -> FighterSpriteSheet.png -> FighterSpriteFrames.tres
+* MageSpriteSheet.aseprite -> FighterSpriteSheet.png -> MageSpriteFrames.tres
+* SkeletonSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonSpriteFrames.tres
+* SkeletonChiefSpriteSheet.aseprite -> FighterSpriteSheet.png -> SkeletonChiefSpriteFrames.tres
 * What about item sprites?
 
 
