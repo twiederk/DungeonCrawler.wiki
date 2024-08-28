@@ -27,7 +27,7 @@
   * OldMineMap
   * GoldhausenMap
 * `cell_quadrant_size` renamed to `rendering_quadrant_size`
-* How to remove TileMap from inherited scenes?
+
 
 
 
