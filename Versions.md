@@ -1,3 +1,8 @@
+# Version 1.36.0 (30.08.2024)
+* Bug Fix: Character image wasn#t displayed properly in InventoryScreen
+* Replaced TileMap node with TileMapLayer node
+
+
 # Version 1.35.0 (27.08.2024)
 * Added 32-pixel graphics to battle
 * Upgrade to Godot 4.3
