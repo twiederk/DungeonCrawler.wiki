@@ -1,4 +1,5 @@
 # User Feedback
+* Taking a drink should also heal some hit points
 * Linda needs spells to cast (UF)
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
@@ -15,6 +16,7 @@
 
 
 # Battle
+* Bug: Text in MessageScreen "Leon's turn" must be in German
 * What about size of item sprites in Battle?
 * Replace BFS with A-Star algorithm
 * Improve attack animation of Leon and selekton
