@@ -20,6 +20,7 @@
 * What about size of item sprites in Battle?
 * Replace BFS with A-Star algorithm
 * Improve attack animation of Leon and selekton
+  * Check resources of Gold Box (Phlan)
 * Display MonsterWidget like CharacterWidget
 * Added loot table class, which replaces loot table files
 * Monster may drop no item
