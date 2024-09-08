@@ -16,6 +16,7 @@
 
 
 # Battle
+* Review battle in Pool of Radiance and in modern JRPG games
 * Bug: Text in MessageScreen "Leon's turn" must be in German
 * What about size of item sprites in Battle?
 * Replace BFS with A-Star algorithm
