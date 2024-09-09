@@ -1,10 +1,6 @@
 # User Feedback
 * Taking a drink should also heal some hit points
-* Linda needs spells to cast (UF)
-* What is the name and damage of the weapon? (UF)
-  * Display damage and name in InventoryScreen or add popup display
 * I want to play it with the controller (UF)
-* When the monsters attack it is to fast. I don't understand what's going on (UF)
 * Graphic hurts my eyes (UF)
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
@@ -16,19 +12,12 @@
 
 
 # Battle
-* Review battle in Pool of Radiance and in modern JRPG games
-* Bug: Text in MessageScreen "Leon's turn" must be in German
 * What about size of item sprites in Battle?
-* Replace BFS with A-Star algorithm
-* Improve attack animation of Leon and selekton
-  * Check resources of Gold Box (Phlan)
-* Display MonsterWidget like CharacterWidget
 * Added loot table class, which replaces loot table files
 * Monster may drop no item
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
 * Add skip turn action
-* Add cast a spell action
 * Add healing spell
 * Add spell "Summon Skeletons" to Skeleton chief 
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
@@ -43,7 +32,6 @@
 * When player loses the combat he loses the game and the Start menu should be displayed
 * Create separate BattlefieldTileSet containing only necessary tiles, instead of whole Ultima5TileSet
 * Remove name and health bar from Character
-* Remove character_positions and monsters_positions from Battlefield use characters and monsters of Battle instead
 * Battlefield.TILE_SIZE should only be used in Battlefield script
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
   * move Battler.get_battlefield_position() to Battlefield
