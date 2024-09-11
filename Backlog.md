@@ -1,3 +1,16 @@
+# Next
+## Business
+* What is the name and damage of the weapon? (UF)
+  * Display damage and name in InventoryScreen or add popup display
+* Improve attack animation of Leon and selekton
+  * Check resources of Gold Box (Phlan)
+* Linda needs spells to cast (UF)
+  * Review battle in Pool of Radiance and in modern JRPG games
+* Add cast a spell action
+## Technical
+* Replace BFS with A-Star algorithm
+
+
 # User Feedback
 * Taking a drink should also heal some hit points
 * I want to play it with the controller (UF)
