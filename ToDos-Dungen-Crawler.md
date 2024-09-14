@@ -27,3 +27,4 @@
 
 
 # Ideas
+* Add music to the game. Different music for different places
