@@ -1,8 +1,8 @@
 # Requirements
 ## Business
+* [DONE] Bug: Text in MessageScreen "Leon's turn" must be in German
 * When the monsters attack it is to fast. I don't understand what's going on (UF)
   * Display MonsterWidget like CharacterWidget
-* Bug: Text in MessageScreen "Leon's turn" must be in German
 
 
 
@@ -11,7 +11,13 @@
 
 
 # To-Dos
-* DoR
+* How to design inheritance hierachy?
+* MonsterScreen is only used in Battle
+* PartyScreen is used in Map and Battle
+* CharacterWidget is based on creature_stats
+* Want to display MonsterWidget on right side of screen, but display weapon to the left of the Monster image, so I need to invert every control
+  * different scenes with no inherited base scene,
+  * but script with same base scene
 
 
 
