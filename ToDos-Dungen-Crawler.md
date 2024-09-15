@@ -1,8 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Bug: Text in MessageScreen "Leon's turn" must be in German
-* [DONE] When the monsters attack it is to fast. I don't understand what's going on (UF)
-  * [DONE] Display MonsterWidget like CharacterWidget
 
 
 
