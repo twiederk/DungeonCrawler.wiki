@@ -88,6 +88,7 @@
 
 
 # World
+* Display of version is missing
 * Way to armoury is blocked by door or guard until party talks to lord of Hirschhorn
 * Animate environment (water, fountain)
 * Buy or create tileset and replace Ultima tileset
@@ -111,6 +112,7 @@
 
 
 # Technical
+* Game should start in fullscreen exclusive mode
 * Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
