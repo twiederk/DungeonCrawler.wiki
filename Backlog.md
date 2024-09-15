@@ -1,5 +1,7 @@
 # Next
 ## Business
+* Linda needs spells to cast (UF)
+  * Add cast a spell action
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
 * Improve attack animation of Leon and skeleton
