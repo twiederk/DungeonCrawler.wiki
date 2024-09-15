@@ -1,5 +1,9 @@
+# Version 1.37.0 (15.09.2024)
+* Added MonsterScreen to battle
+
+
 # Version 1.36.0 (30.08.2024)
-* Bug Fix: Character image wasn#t displayed properly in InventoryScreen
+* Bug Fix: Character image wasn't displayed properly in InventoryScreen
 * Replaced TileMap node with TileMapLayer node
 
 
