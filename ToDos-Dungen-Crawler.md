@@ -1,8 +1,8 @@
 # Requirements
 ## Business
-* Linda needs spells to cast (UF)
-  * Review battle in Pool of Radiance and in modern JRPG games
-  * Add cast a spell action
+* Add ranged weapon to battle
+* Linda needs a ranged weapon (sling or dart)
+* Leon needs a ranged weapon (bow)
 
 
 
@@ -21,6 +21,8 @@
   * The player can use the arrow keys to select between different targets.
   * By pressing space the target is selected and the attack gets executed.
 * Press N to go to next character (nächster Charakter)
+* Review battle in Pool of Radiance and in modern JRPG games
+
 
 
 # Know-How
