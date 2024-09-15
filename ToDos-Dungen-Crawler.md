@@ -11,7 +11,7 @@
 
 
 # To-Dos
-* Draw current solution of PartyScreen and MonsterScreen
+* Implemente BaseCreatureWidget
 * Fix E 0:00:16:0794   CharacterWidget.gd:27 @ _set_texture(): Animation 'dead' doesn't exist.
 
 
