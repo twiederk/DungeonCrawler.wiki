@@ -2,17 +2,14 @@
 ## Business
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
-* Improve attack animation of Leon and selekton
+* Improve attack animation of Leon and skeleton
   * Check resources of Gold Box (Phlan)
-* Linda needs spells to cast (UF)
-  * Review battle in Pool of Radiance and in modern JRPG games
-  * Add cast a spell action
 ## Technical
 * Replace BFS with A-Star algorithm
 
 
 # User Feedback
-* Taking a drink should also heal some hit points
+* Taking a drink should also heal some hit points (UF)
 * I want to play it with the controller (UF)
 * Graphic hurts my eyes (UF)
 * Display effect when attacked missed (UF)
@@ -25,7 +22,8 @@
 
 
 # Battle
-* What about size of item sprites in Battle?
+* Display grid on battlefield
+* Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
 * Added loot table class, which replaces loot table files
 * Monster may drop no item
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
@@ -50,6 +48,7 @@
   * move Battler.get_battlefield_position() to Battlefield
 
 # MessageScreen
+* Bug: MessageScreen.gd(30): The method remove_line(0) does not exist
 * Display information in different colors in MessageScreen
 
 # InventoryScreen
@@ -59,6 +58,7 @@
 * Add different categoryies for Battle, Worldmap, Layout (display of different screens)
 
 # Game
+* Add music to the game. Different music for different places (UF)
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 * Add attributes to game (str, dex, con, int, wis, cha)
 * Loot can be created out of inventory of monster
@@ -111,6 +111,7 @@
 
 
 # Technical
+* Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
