@@ -11,6 +11,8 @@
 
 
 # To-Dos
+* Add weapon type to weapon resource
+  * enum Weapon_Type MELEE_WEAPON, RANGED_WEAPON
 * Each weapon has its own TargetSelectionStrategy
   * MeleeWeaponTargetSelectionStrategy
   * RangedWeaponTargetSelectionStrategy
@@ -31,4 +33,6 @@
 
 # Ideas
 * Add tab to HelpScreen with title "Kampf" and display key controls for battle
+* Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
+* Create BaseCreatureWidget scene and inherit CharacterWidget and MonsterWidget from it
 
