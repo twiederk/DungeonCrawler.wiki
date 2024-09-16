@@ -11,6 +11,7 @@
 
 
 # To-Dos
+* Draw class and sequence diagram 
 * Each weapon has its own TargetSelectionStrategy
   * MeleeWeaponTargetSelectionStrategy
   * RangedWeaponTargetSelectionStrategy
