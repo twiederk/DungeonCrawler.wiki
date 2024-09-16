@@ -17,13 +17,15 @@
 * TargetSelection
   * Player presses A to Attack (Angriff)
   * Then the TargetStrategy is executed
-  * A crosshair is displayed on the target.
-  * The player can use the arrow keys to select between different targets.
-  * By pressing space the target is selected and the attack gets executed.
+  * When no target is availabe a message is displayed
+    * Character can continue with its move
+  * When targets are available the crosshair is displayed on the one target
+    * The player can use the arrow keys to select between different targets.
+    * By pressing space the target is selected
     * Remove crosshair
+    * execute attack
   * By pressing ESC the attack is canceled
     * Remove crosshair
-  * When no target is availabe a message is displayed
 
 
 
