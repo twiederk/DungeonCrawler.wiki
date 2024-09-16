@@ -11,6 +11,7 @@
 
 
 # To-Dos
+* Press N to go to next character (nächster Charakter)
 * Each weapon has its own TargetSelectionStrategy
   * MeleeWeaponTargetSelectionStrategy
   * RangedWeaponTargetSelectionStrategy
@@ -20,7 +21,6 @@
   * A crosshair is displayed on the target.
   * The player can use the arrow keys to select between different targets.
   * By pressing space the target is selected and the attack gets executed.
-* Press N to go to next character (nächster Charakter)
 * Review battle in Pool of Radiance and in modern JRPG games
 
 
