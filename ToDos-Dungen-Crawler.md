@@ -20,7 +20,10 @@
   * A crosshair is displayed on the target.
   * The player can use the arrow keys to select between different targets.
   * By pressing space the target is selected and the attack gets executed.
-* Review battle in Pool of Radiance and in modern JRPG games
+    * Remove crosshair
+  * By pressing ESC the attack is canceled
+    * Remove crosshair
+  * When no target is availabe a message is displayed
 
 
 
