@@ -11,8 +11,6 @@
 
 
 # To-Dos
-* Add weapon type to weapon resource
-  * enum Weapon_Type MELEE_WEAPON, RANGED_WEAPON
 * Each weapon has its own TargetSelectionStrategy
   * MeleeWeaponTargetSelectionStrategy
   * RangedWeaponTargetSelectionStrategy
