@@ -32,4 +32,5 @@
 * Add tab to HelpScreen with title "Kampf" and display key controls for battle
 * Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
 * Create BaseCreatureWidget scene and inherit CharacterWidget and MonsterWidget from it
+* Get rid of Battlefield.character_positions and Battlefield.monster_positions
 
