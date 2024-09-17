@@ -11,8 +11,8 @@
 
 
 # To-Dos
-* Draw crosshair on top of targets
 * Move duplicate code from TargetSelection implementations to TargetSelection
+* Display projectile of ranged weapon
 * Remove facing from CharacterBattler
 * Remove hitbox (red square) from CharacterBattle
 * Battler.degree_to_facing -> delete
@@ -27,7 +27,6 @@
 
 # Ideas
 * Highlight all possible targets
-* Display projectile of ranged weapon
 * Add tab to HelpScreen with title "Kampf" and display key controls for battle
 * Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
 * Create BaseCreatureWidget scene and inherit CharacterWidget and MonsterWidget from it
