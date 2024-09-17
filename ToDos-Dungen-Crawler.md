@@ -16,7 +16,7 @@
 * Battler.get_battlefield_position -> delete
 * Draw class and sequence diagram 
 * Highlight all possible targets
-* If only one target is available attack it automatically
+* Allow to select previous target by pressing "left arrow"
 * Each weapon has its own TargetSelectionStrategy
   * MeleeWeaponTargetSelectionStrategy
   * RangedWeaponTargetSelectionStrategy
@@ -24,12 +24,12 @@
   * [DONE] Player presses A to Attack (Angriff)
   * [DONE] TargetStrategy is executed
   * [DONE] When no target is availabe a message is displayed
-    * Character can continue with its move
-  * When targets are available the crosshair is displayed on the one target
-    * The player can use the arrow keys to select between different targets.
-    * By pressing space the target is selected
-    * Remove crosshair
-    * execute attack
+    * [DONE] Character can continue with its move
+  * [DONE] When targets are available the crosshair is displayed on the one target
+    * [DONE] The player can use the arrow keys to select between different targets.
+    * [DONE] By pressing space the target is selected
+    * [DONE] Remove crosshair
+    * [DONE] execute attack
   * By pressing ESC the attack is canceled
     * Remove crosshair
 
