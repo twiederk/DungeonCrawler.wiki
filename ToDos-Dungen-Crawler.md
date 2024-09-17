@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* Move duplicate code from TargetSelection implementations to TargetSelection
 * Display projectile of ranged weapon
 * Remove facing from CharacterBattler
 * Remove hitbox (red square) from CharacterBattle
@@ -32,3 +31,5 @@
 * Create BaseCreatureWidget scene and inherit CharacterWidget and MonsterWidget from it
 * Get rid of Battlefield.character_positions and Battlefield.monster_positions
 * Battler gets Battlefield on its creation not as parameter with each Battler.start_turn() call
+* Selection of targets could be better with the arrow keys
+* Bug: All monsters are killed. By pressing N-key for next character always Linda stays in turn.
