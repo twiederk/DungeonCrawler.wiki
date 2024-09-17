@@ -13,6 +13,7 @@
 # To-Dos
 * Fix: character can move while selecting target
 * Allow to select previous target by pressing "left arrow"
+* Remove facing from character
 * Battler.degree_to_facing -> delete
 * Battler.get_battlefield_position -> delete
 * Draw class and sequence diagram 
