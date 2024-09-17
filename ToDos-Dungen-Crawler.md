@@ -11,16 +11,14 @@
 
 
 # To-Dos
-* Fix: character can move while selecting target
-* Allow to select previous target by pressing "left arrow"
+* Each weapon has its own TargetSelectionStrategy
+  * MeleeWeaponTargetSelectionStrategy
+  * RangedWeaponTargetSelectionStrategy
 * Remove facing from CharacterBattler
 * Battler.degree_to_facing -> delete
 * Battler.get_battlefield_position -> delete
 * Draw class and sequence diagram 
 * Highlight all possible targets
-* Each weapon has its own TargetSelectionStrategy
-  * MeleeWeaponTargetSelectionStrategy
-  * RangedWeaponTargetSelectionStrategy
 
 
 
