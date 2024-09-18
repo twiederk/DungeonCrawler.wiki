@@ -1,4 +1,3 @@
-
 # Next
 ## Business
 * What is the name and damage of the weapon? (UF)
@@ -9,14 +8,6 @@
 
 
 # User Feedback
-* Get rid of Battlefield.character_positions and Battlefield.monster_positions
-* Battler gets Battlefield on its creation not as parameter with each Battler.start_turn() call
-* Selection of targets could be better with the arrow keys. The arrows keys should follow the targets on the battlefield.
-* If all monsters are killed characters should have unlimited movement
-* Add sling as ranged weapon
-* Shooting in hand-to-hand is forbidden or the hit is randomly distributed between the battlers involved in the hand-to-hand combat
-* Shooting while in hand-to-hand is impossible
-* Add monster with ranged weapon
 * Taking a drink should also heal some hit points (UF)
 * I want to play it with the controller (UF)
 * Graphic hurts my eyes (UF)
@@ -32,6 +23,14 @@
 
 
 # Battle
+* Get rid of Battlefield.character_positions and Battlefield.monster_positions
+* Battler gets Battlefield on its creation not as parameter with each Battler.start_turn() call
+* Selection of targets could be better with the arrow keys. The arrows keys should follow the targets on the battlefield.
+* If all monsters are killed characters should have unlimited movement
+* Add sling as ranged weapon
+* Shooting in hand-to-hand is forbidden or the hit is randomly distributed between the battlers involved in the hand-to-hand combat
+* Shooting while in hand-to-hand is impossible
+* Add monster with ranged weapon
 * Add range to range weapon
 * Removed Battler.get_battlefield_position()
 * Display different projectiles for different weapons and spells
