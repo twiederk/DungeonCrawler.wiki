@@ -1,8 +1,6 @@
 # Requirements
 ## Business
-* [DONE] Add ranged weapon to battle
-* [DONE] Linda needs a ranged weapon (sling or dart)
-* [DONE] Leon needs a ranged weapon (bow)
+
 
 
 
