@@ -1,16 +1,22 @@
+
 # Next
 ## Business
-* Linda needs spells to cast (UF)
-  * Add cast a spell action
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
 * Improve attack animation of Leon and skeleton
-  * Check resources of Gold Box (Phlan)
 ## Technical
 * Replace BFS with A-Star algorithm
 
 
 # User Feedback
+* Get rid of Battlefield.character_positions and Battlefield.monster_positions
+* Battler gets Battlefield on its creation not as parameter with each Battler.start_turn() call
+* Selection of targets could be better with the arrow keys. The arrows keys should follow the targets on the battlefield.
+* If all monsters are killed characters should have unlimited movement
+* Add sling as ranged weapon
+* Shooting in hand-to-hand is forbidden or the hit is randomly distributed between the battlers involved in the hand-to-hand combat
+* Shooting while in hand-to-hand is impossible
+* Add monster with ranged weapon
 * Taking a drink should also heal some hit points (UF)
 * I want to play it with the controller (UF)
 * Graphic hurts my eyes (UF)
@@ -26,6 +32,13 @@
 
 
 # Battle
+* Add range to range weapon
+* Removed Battler.get_battlefield_position()
+* Display different projectiles for different weapons and spells
+* projectiles should have different velocity for different weapons
+* attack animation should be played when player shoots with ranged weapon
+* How to use Hurtbox of Battler to handle attacks and damage?
+* Highlight all possible targets
 * Display grid on battlefield
 * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
 * Added loot table class, which replaces loot table files
@@ -59,6 +72,7 @@
 * Add corner radius to InventoryScreen
 
 # HelpScreen
+* Add tab to HelpScreen with title "Kampf" and display key controls for battle
 * Add different categoryies for Battle, Worldmap, Layout (display of different screens)
 
 # Game
@@ -115,6 +129,9 @@
 
 
 # Technical
+* Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
+* Create BaseCreatureWidget scene and inherit CharacterWidget and MonsterWidget from it
+* Draw class and sequence diagram with excalidraw
 * Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
