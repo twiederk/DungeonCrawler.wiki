@@ -12,7 +12,6 @@
 
 # To-Dos
 * Bug: All monsters are killed. By pressing N-key for next character always Linda stays in turn.
-* Battler.get_battlefield_position -> delete
 * Draw class and sequence diagram 
 
 
@@ -22,6 +21,7 @@
 
 
 # Ideas
+* Removed Battler.get_battlefield_position()
 * Display different projecttiles for different weapons and spells
 * projectiles should have different velocity for different weapons
 * attack animation should be played when player shoots with ranged weapon
