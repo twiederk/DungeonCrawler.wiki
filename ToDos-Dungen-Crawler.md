@@ -7,13 +7,11 @@
 
 
 ## Technical
-* Bug: All monsters are killed. By pressing N-key for next character always Linda stays in turn.
 
 
 
 # To-Dos
-* Remove facing from CharacterBattler
-* Remove hitbox (red square) from CharacterBattle
+* Bug: All monsters are killed. By pressing N-key for next character always Linda stays in turn.
 * Battler.get_battlefield_position -> delete
 * Draw class and sequence diagram 
 
