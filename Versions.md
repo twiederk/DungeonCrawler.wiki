@@ -1,3 +1,7 @@
+# Version 1.38.0 (18.09.2024)
+* Added ranged weapons to characters
+
+
 # Version 1.37.0 (15.09.2024)
 * Added MonsterScreen to battle
 
