@@ -11,8 +11,6 @@
 
 
 # To-Dos
-* Bug: All monsters are killed. By pressing N-key for next character always Linda stays in turn.
-* Draw class and sequence diagram 
 
 
 
@@ -21,6 +19,8 @@
 
 
 # Ideas
+* Add range to range weapon
+* Draw class and sequence diagram with excalidraw
 * Removed Battler.get_battlefield_position()
 * Display different projecttiles for different weapons and spells
 * projectiles should have different velocity for different weapons
