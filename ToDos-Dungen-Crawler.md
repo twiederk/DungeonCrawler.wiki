@@ -7,6 +7,7 @@
 
 
 ## Technical
+* exporte project and install on laptop
 
 
 
