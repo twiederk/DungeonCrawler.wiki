@@ -69,6 +69,7 @@
 
 # InventoryScreen
 * Add corner radius to InventoryScreen
+* Add keyboard support to equip and swap items
 
 # HelpScreen
 * Add tab to HelpScreen with title "Kampf" and display key controls for battle
