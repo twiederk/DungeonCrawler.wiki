@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* Display projectile of ranged weapon
 * Remove facing from CharacterBattler
 * Remove hitbox (red square) from CharacterBattle
 * Battler.degree_to_facing -> delete
@@ -25,6 +24,9 @@
 
 
 # Ideas
+* Display different projecttiles for different weapons and spells
+* projectiles should have different velocity for different weapons
+* attack animation should be played when player shoots with ranged weapon
 * How to use Hurtbox of Battler to handle attacks and damage?
 * Highlight all possible targets
 * Add tab to HelpScreen with title "Kampf" and display key controls for battle
