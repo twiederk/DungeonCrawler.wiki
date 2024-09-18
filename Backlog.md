@@ -14,6 +14,8 @@
 * Taking a drink should also heal some hit points (UF)
 * I want to play it with the controller (UF)
 * Graphic hurts my eyes (UF)
+  * Replace black background in all tiles with color
+  * Recolor tile for ground of castle
 * Display effect when attacked missed (UF)
 * Add boat to cross river (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
