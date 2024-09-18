@@ -23,8 +23,6 @@
 
 
 # Battle
-* Get rid of Battlefield.character_positions and Battlefield.monster_positions
-* Battler gets Battlefield on its creation not as parameter with each Battler.start_turn() call
 * Selection of targets could be better with the arrow keys. The arrows keys should follow the targets on the battlefield.
 * If all monsters are killed characters should have unlimited movement
 * Add sling as ranged weapon
