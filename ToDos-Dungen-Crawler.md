@@ -7,12 +7,11 @@
 
 
 ## Technical
-* exporte project and install on laptop
 
 
 
 # To-Dos
-
+* copy to laptop
 
 
 # Know-How
