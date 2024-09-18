@@ -32,7 +32,6 @@
 * Shooting while in hand-to-hand is impossible
 * Add monster with ranged weapon
 * Add range to range weapon
-* Removed Battler.get_battlefield_position()
 * Display different projectiles for different weapons and spells
 * projectiles should have different velocity for different weapons
 * attack animation should be played when player shoots with ranged weapon
@@ -49,7 +48,6 @@
 * Add spell "Summon Skeletons" to Skeleton chief 
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
 * Add real D&D values to characters and monsters
-* Display number of movement points
 * Improve turn indicator (improve graphic, render in green for characters, render in red for monsters, blink)
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
 * Support different battlefields (grass, hill, dungeon)
@@ -61,7 +59,6 @@
 * Remove name and health bar from Character
 * Battlefield.TILE_SIZE should only be used in Battlefield script
   * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
-  * move Battler.get_battlefield_position() to Battlefield
 
 # MessageScreen
 * Bug: MessageScreen.gd(30): The method remove_line(0) does not exist
