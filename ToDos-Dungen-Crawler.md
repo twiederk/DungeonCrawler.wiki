@@ -2,12 +2,14 @@
 ## Business
 * Linda needs spells to cast (UF)
   * Add cast a spell action
+* Display number of movement points
 
 
 
 ## Technical
 * Game should start in fullscreen exclusive mode
 * Display of version is missing
+* Removed Battler.get_battlefield_position()
 
 
 
