@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Game should start in fullscreen exclusive mode
+* [DONE] Game should start in fullscreen exclusive mode
 * Display of version is missing
 * Removed Battler.get_battlefield_position()
 
