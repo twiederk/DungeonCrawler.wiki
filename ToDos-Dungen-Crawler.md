@@ -34,3 +34,7 @@
 * Battler gets Battlefield on its creation not as parameter with each Battler.start_turn() call
 * Selection of targets could be better with the arrow keys. The arrows keys should follow the targets on the battlefield.
 * If all monsters are killed characters should have unlimited movement
+* Add sling as ranged weapon
+* Shooting in hand-to-hand is forbidden or the hit is randomly distributed between the battlers involved in the hand-to-hand combat
+* Shooting while in hand-to-hand is impossible
+* Add monster with ranged weapon
