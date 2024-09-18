@@ -25,6 +25,7 @@
 
 
 # Ideas
+* How to use Hurtbox of Battler to handle attacks and damage?
 * Highlight all possible targets
 * Add tab to HelpScreen with title "Kampf" and display key controls for battle
 * Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
