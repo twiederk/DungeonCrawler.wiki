@@ -23,7 +23,7 @@
 
 
 # Battle
-* Selection of targets could be better with the arrow keys. The arrows keys should follow the targets on the battlefield.
+* Selection of targets could be better with the arrow keys. Sort targets by distance to character
 * If all monsters are killed characters should have unlimited movement
 * Add sling as ranged weapon
 * Shooting in hand-to-hand is forbidden or the hit is randomly distributed between the battlers involved in the hand-to-hand combat
