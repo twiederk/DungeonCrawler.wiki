@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Check if HealthBar and MovementBar is rotated
 
 
 
