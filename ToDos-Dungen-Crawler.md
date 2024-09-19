@@ -4,7 +4,7 @@
 * [DONE] Display of version is missing
 * [DONE] Selecting a target should be done with the A-key instead of space-key (UF)
 * [DONE] Add key to end battle when all enemies are killed
-* Display number of movement points
+* [DONE} Display number of movement points
 
 
 ## Technical
