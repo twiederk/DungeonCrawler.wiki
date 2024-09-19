@@ -1,5 +1,7 @@
 # Next
 ## Business
+* Linda needs spells to cast (UF)
+  * Add cast a [spell action](https://github.com/twiederk/DungeonCrawler/wiki/Spells-Concept)
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
 * Improve attack animation of Leon and skeleton
@@ -8,6 +10,7 @@
 
 
 # User Feedback
+* Add music to the game. Different music for different places (UF)
 * Taking a drink should also heal some hit points (UF)
 * I want to play it with the controller (UF)
 * Graphic hurts my eyes (UF)
@@ -28,14 +31,12 @@
 * Add sling as ranged weapon
 * Shooting in hand-to-hand is forbidden or the hit is randomly distributed between the battlers involved in the hand-to-hand combat
 * Shooting while in hand-to-hand is impossible
-* Add monster with ranged weapon
 * Add range to range weapon
 * Display different projectiles for different weapons and spells
 * projectiles should have different velocity for different weapons
 * attack animation should be played when player shoots with ranged weapon
 * How to use Hurtbox of Battler to handle attacks and damage?
 * Highlight all possible targets
-* Display grid on battlefield
 * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
 * Added loot table class, which replaces loot table files
 * Monster may drop no item
@@ -71,7 +72,7 @@
 * Add different categoryies for Battle, Worldmap, Layout (display of different screens)
 
 # Game
-* Add music to the game. Different music for different places (UF)
+* Display available key shortcuts in bottom row of screen
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 * Add attributes to game (str, dex, con, int, wis, cha)
 * Loot can be created out of inventory of monster
@@ -95,8 +96,7 @@
 * Fog of war
   * Left tiles can be displayed in gray
 * Light source can have different radius and duration
-* Play sound when player moves
-* Add experience points and level advancement 
+* Add experience points and level advancement
 * Release game on steam
 
 
@@ -124,8 +124,6 @@
 
 
 # Technical
-* Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
-* Create BaseCreatureWidget scene and inherit CharacterWidget and MonsterWidget from it
 * Draw class and sequence diagram with excalidraw
 * Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
 * Implement separate Sound class to play audio files in game
