@@ -16,8 +16,7 @@
 
 
 # To-Dos
-* Display MovementBar only in battle
-
+* DoD
 
 
 
