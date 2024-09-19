@@ -11,7 +11,7 @@
 * [DONE] Game should start in fullscreen exclusive mode
 * [DONE] Display of version is missing
 * [DONE] Removed Battler.get_battlefield_position()
-* Get rid of Battlefield.character_positions and Battlefield.monster_positions
+* [DONE] Get rid of Battlefield.character_positions and Battlefield.monster_positions
 * Battler gets Battlefield on its creation not as parameter with each Battler.start_turn() call
 * Suppress debugger warnings where necessary
 
