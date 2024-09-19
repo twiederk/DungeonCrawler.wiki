@@ -1,7 +1,7 @@
 # Requirements
 ## Business
+* [DONE] Display grid on battlefield
 * Add monster with ranged weapon
-* Display grid on battlefield
 * Play sound when player moves
 
 
