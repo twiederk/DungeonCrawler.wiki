@@ -16,6 +16,19 @@
 
 
 # To-Dos
+* Connect CreatureStats.movement signals with movement bar
+* Display MovementBar only in battle
+
+
+
+
+# Know-How
+
+
+
+# Ideas
+* Linda needs spells to cast (UF)
+  * Add cast a spell action
 * Add spells to character
   * Check solution in d20framework
   * draw class and sequence diagram
@@ -33,13 +46,3 @@
   * Spell is cast by pressing Z for zaubern
   * list of attack spells is shown
   * player selects spell to cast
-
-
-
-# Know-How
-
-
-
-# Ideas
-* Linda needs spells to cast (UF)
-  * Add cast a spell action
