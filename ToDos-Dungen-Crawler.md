@@ -17,6 +17,9 @@
 
 # To-Dos
 * Connect CreatureStats.movement signals with movement bar
+* No need to rotate health bar
+* place MovementBar in MonsterWidget properly
+* Try to display MovementBat, that it reduces with every step
 * Display MovementBar only in battle
 
 
