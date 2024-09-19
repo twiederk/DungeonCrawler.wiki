@@ -3,8 +3,8 @@
 * [DONE] Game should start in fullscreen exclusive mode
 * [DONE] Display of version is missing
 * [DONE] Selecting a target should be done with the A-key instead of space-key (UF)
+* [DONE] Add key to end battle when all enemies are killed
 * Display number of movement points
-* Add key to end battle when all enemies are killed
 
 
 ## Technical
