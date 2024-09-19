@@ -43,3 +43,4 @@
 
 
 # Ideas
+* Add key to end combat when all enemies are killed
