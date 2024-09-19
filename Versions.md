@@ -1,3 +1,9 @@
+# Version 1.39.0 (19.09.2024)
+* Added display of movement points
+* Added key shortcut to end battle
+* Added start in fullscreen exclusive mode
+
+
 # Version 1.38.0 (18.09.2024)
 * Added ranged weapons to characters
 
