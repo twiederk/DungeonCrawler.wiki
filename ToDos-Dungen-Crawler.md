@@ -26,5 +26,5 @@
 
 # Ideas
 * Linda needs spells to cast (UF)
-  * Add cast a spell action
+  * Add cast a [spell action](https://github.com/twiederk/DungeonCrawler/wiki/Spells-Concept)
 * Display available key shortcuts in bottom row of screen
