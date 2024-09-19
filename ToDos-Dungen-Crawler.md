@@ -2,6 +2,7 @@
 ## Business
 * Linda needs spells to cast (UF)
   * Add cast a spell action
+* Selecting a target should be done with the A-key instead of space-key (UF)
 * Display number of movement points
 
 
