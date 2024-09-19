@@ -18,7 +18,6 @@
 
 
 # To-Dos
-* copy release to laptop
 * Add spells to character
   * Check solution in d20framework
   * draw class and sequence diagram
