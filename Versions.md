@@ -1,3 +1,10 @@
+# Version 1.40.0 (20.09.2024)
+* Added monster with ranged weapon
+* Added area of effect to MeleeTargetSelection
+* Added unlimited movement for characters when all monsters are killed
+* Added grid to battlefield
+
+
 # Version 1.39.0 (19.09.2024)
 * Added display of movement points
 * Added key shortcut to end battle
