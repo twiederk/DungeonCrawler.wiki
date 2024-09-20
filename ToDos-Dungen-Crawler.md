@@ -26,4 +26,4 @@
 
 
 # Ideas
-
+* Remove ranged weapons from Linda and Leon an put them in the armory of Hirschhorn Castle
