@@ -12,8 +12,7 @@
 
 
 # To-Dos
-* Refactor TargetSelection.get_selectable_targets that it can be used by CharacterBattler and MonsterBattler
-  * Pass monsters or characters array instead of battlefield, so the TargetSelection just searches through the array without knowing if it is looking form monsters or characters
+
 
 
 # Know-How
