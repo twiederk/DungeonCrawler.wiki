@@ -45,7 +45,6 @@
 * Monster may drop no item
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
-* Add skip turn action
 * Add healing spell
 * Add spell "Summon Skeletons" to Skeleton chief 
 * Display more information at BattleEndPanel (gained XP, killed monsters, received coins, ...)
