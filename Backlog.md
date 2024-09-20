@@ -27,6 +27,7 @@
 
 
 # Battle
+* Add skeleton with ranged weapon
 * Improve attack animation of Leon and skeleton
 * Replace BFS with A-Star algorithm
 * Play sound when player moves
@@ -86,12 +87,7 @@
 * Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
 * Add GameStartUI
-  * Add Start game button
-    * Remove PlayerStats.load_characters() form ItemData.ready()
   * Add Load game button
-  * Display title image
-  * Display title
-  * Display version number in start menu and remove it from world
 * Add GamePauseUI
 * Add GameOverUI
 * Add save and load game
