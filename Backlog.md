@@ -1,15 +1,16 @@
 # Next
 ## Business
+
+
+## Technical
+
+
+
+# User Feedback
 * Linda needs spells to cast (UF)
   * Add cast a [spell action](https://github.com/twiederk/DungeonCrawler/wiki/Spells-Concept)
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
-* Improve attack animation of Leon and skeleton
-## Technical
-* Replace BFS with A-Star algorithm
-
-
-# User Feedback
 * Add music to the game. Different music for different places (UF)
 * Taking a drink should also heal some hit points (UF)
 * I want to play it with the controller (UF)
@@ -26,9 +27,8 @@
 
 
 # Battle
-* Add sling as ranged weapon
-* Add range to range weapon
-* Add area of effect to RangedWeaponSelection based on weapon range
+* Improve attack animation of Leon and skeleton
+* Replace BFS with A-Star algorithm
 * Play sound when player moves
 * Remove dependency from CharacterBattler to Battlefield.TILE_SIZE
 * Battler._on_animation_finished seems odd. Can it be removed or at least renamed to _on_attack_animation_finished?
