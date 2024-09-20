@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Display grid on battlefield
 * [DONE] Add monster with ranged weapon
-* [DONE] Display area of effect for different TargetSelections
+* [DONE] Display area of effect for MeleeTargetSelection
 * Play sound when player moves
 
 
