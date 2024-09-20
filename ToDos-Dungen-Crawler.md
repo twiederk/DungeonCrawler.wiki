@@ -26,4 +26,5 @@
 * Can RayCasts be removed from MonsterBattler or CharacterBattler or even Battler?
 * Display an image of the location when changing the scene to it
 * Play sound when player moves
+* Add area of effect to RangedWeaponSelection based on weapon range
 
