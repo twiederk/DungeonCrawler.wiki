@@ -26,16 +26,20 @@
 
 
 # Battle
-* Selection of targets could be better with the arrow keys. Sort targets by distance to character
 * Add sling as ranged weapon
+* Add range to range weapon
+* Add area of effect to RangedWeaponSelection based on weapon range
+* Play sound when player moves
+* Remove dependency from CharacterBattler to Battlefield.TILE_SIZE
+* Battler._on_animation_finished seems odd. Can it be removed or at least renamed to _on_attack_animation_finished?
+* Can RayCasts be removed from MonsterBattler or CharacterBattler or even Battler?
+* Selection of targets could be better with the arrow keys. Sort targets by distance to character
 * Shooting in hand-to-hand is forbidden or the hit is randomly distributed between the battlers involved in the hand-to-hand combat
 * Shooting while in hand-to-hand is impossible
-* Add range to range weapon
 * Display different projectiles for different weapons and spells
 * projectiles should have different velocity for different weapons
 * attack animation should be played when player shoots with ranged weapon
 * How to use Hurtbox of Battler to handle attacks and damage?
-* Highlight all possible targets
 * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
 * Added loot table class, which replaces loot table files
 * Monster may drop no item
@@ -55,8 +59,7 @@
 * When player loses the combat he loses the game and the Start menu should be displayed
 * Create separate BattlefieldTileSet containing only necessary tiles, instead of whole Ultima5TileSet
 * Remove name and health bar from Character
-* Battlefield.TILE_SIZE should only be used in Battlefield script
-  * Remove dependencies from Battler, Character and Monster from Battlefield.TILE_SIZE
+
 
 # MessageScreen
 * Bug: MessageScreen.gd(30): The method remove_line(0) does not exist
@@ -71,6 +74,7 @@
 * Add different categoryies for Battle, Worldmap, Layout (display of different screens)
 
 # Game
+* Display an image of the location when changing the scene to it
 * Display available key shortcuts in bottom row of screen
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 * Add attributes to game (str, dex, con, int, wis, cha)
@@ -123,6 +127,7 @@
 
 
 # Technical
+* Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
 * Draw class and sequence diagram with excalidraw
 * Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
 * Implement separate Sound class to play audio files in game
