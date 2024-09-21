@@ -11,3 +11,5 @@
 1. close dialog by clicking `OK`
 1. click `Weiter`
 1. click `Fertig stellen`
+1. copy new export file to proper directory to replace the old export file
+1. update test data if necessary (see `test/resources`)
