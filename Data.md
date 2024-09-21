@@ -1,3 +1,4 @@
+# Export Data
 1. right click on table
 1. select `Exportieren / Textdatei`
 1. set name of export file: `<table name>.csv`
