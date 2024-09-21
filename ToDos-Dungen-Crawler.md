@@ -12,7 +12,8 @@
 
 
 # To-Dos
-Fix unit tests
+* Fix unit tests
+* Display area of effect always when player wants to attack, even if none of only one enemy is in range. 
 
 
 # Know-How
@@ -21,7 +22,6 @@ Fix unit tests
 
 # Ideas
 * Use hexagon battlefield
-* Display area of effect always when player wants to attack, even if none of only one enemy is in range. 
 * Add sling as ranged weapon
 * Remove ranged weapons from Linda and Leon an put them in the armory of Hirschhorn Castle
 * How to use Hurtbox of Battler to handle attacks and damage?
