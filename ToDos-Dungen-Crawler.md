@@ -27,5 +27,8 @@
 
 # Ideas
 * Remove ranged weapons from Linda and Leon an put them in the armory of Hirschhorn Castle
-* Display AreaOfEffect always when the battle is in turn
+* How to use Hurtbox of Battler to handle attacks and damage?
+  * Display AreaOfEffect (Hitbox) always during the turn of the battler
+  * All battlers in the AreaOfEffect (Hurtbox) are selectable targets
+  * Battlers which are selectable targets, can highlight themselves
 * Replace MeleeTargetSelection with RangedTagetSelection of range 1
