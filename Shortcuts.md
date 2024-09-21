@@ -16,6 +16,7 @@
 | Next Script        | Ctrl + Shift + .         |
 | Previous Script    | Ctrl + Shift + ,         |
 |                    |                          |
+| Multi-cursor       | Alt + Left Click         |
 | Add line below     | Ctrl + ENTER             |
 | Add line above     | Ctrl + Shift + ENTER     |
 | Toggle breakpoint  | F9                       |
