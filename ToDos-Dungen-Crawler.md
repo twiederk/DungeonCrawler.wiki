@@ -27,3 +27,5 @@
 
 # Ideas
 * Remove ranged weapons from Linda and Leon an put them in the armory of Hirschhorn Castle
+* Display AreaOfEffect always when the battle is in turn
+* Replace MeleeTargetSelection with RangedTagetSelection of range 1
