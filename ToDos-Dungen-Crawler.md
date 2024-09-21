@@ -1,14 +1,14 @@
 # Requirements
 ## Business
+* [DONE] Add range to range weapon
+* Add area of effect to RangedWeaponSelection based on weapon range
+* Add sling as ranged weapon
 * Add GameStartUI
   * Add Start game button
     * Remove PlayerStats.load_characters() form ItemData.ready()
   * Display title image
   * Display title
   * Display version number in start menu and remove it from world
-* Add sling as ranged weapon
-* Add range to range weapon
-* Add area of effect to RangedWeaponSelection based on weapon range
 
 
 
