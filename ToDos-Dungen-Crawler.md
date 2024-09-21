@@ -8,7 +8,7 @@
     * Remove PlayerStats.load_characters() form ItemData.ready()
   * Display title image
   * Display title
-  * Display version number in start menu and remove it from world
+  * [DONE] Display version number in start menu and remove it from world
 
 
 
