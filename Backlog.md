@@ -135,7 +135,3 @@
 * Location scene: property scene name should be of type PackedScene
 * Use stable version Dialogic 2.0
 
-
-# Code Style
-* private variables and functions names start with an underscore (_)
-
