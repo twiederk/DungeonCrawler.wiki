@@ -40,7 +40,6 @@
 * Display different projectiles for different weapons and spells
 * projectiles should have different velocity for different weapons
 * attack animation should be played when player shoots with ranged weapon
-* How to use Hurtbox of Battler to handle attacks and damage?
 * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
 * Added loot table class, which replaces loot table files
 * Monster may drop no item
