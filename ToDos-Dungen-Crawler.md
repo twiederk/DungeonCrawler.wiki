@@ -13,7 +13,7 @@
 
 # To-Dos
 * Fix unit tests
-* Display area of effect always when player wants to attack, even if none of only one enemy is in range. 
+
 
 
 # Know-How
