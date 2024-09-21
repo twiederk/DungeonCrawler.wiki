@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Add range to range weapon
-* Add area of effect to RangedWeaponSelection based on weapon range
+* [DONE] Add area of effect to RangedWeaponSelection based on weapon range
 * Add sling as ranged weapon
 * Add GameStartUI
   * Add Start game button
