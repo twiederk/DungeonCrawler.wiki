@@ -75,7 +75,7 @@
 
 
 # Game
-* Display an image of the location when changing the scene to it
+* Display an image of the location when entering it
 * Display available key shortcuts in bottom row of screen
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 * Add attributes to game (str, dex, con, int, wis, cha)
