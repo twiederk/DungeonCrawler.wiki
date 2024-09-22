@@ -21,6 +21,7 @@
 * Use hexagon battlefield
 * Remove ranged weapons from Linda and Leon an put them in the armory of Hirschhorn Castle
 * Add sling as ranged weapon
+* Add halberd and pike as melee weapons with range of 2
 * How to use Hurtbox of Battler to handle attacks and damage?
   * Display AreaOfEffect (Hitbox) always during the turn of the battler
   * All battlers in the AreaOfEffect (Hurtbox) are selectable targets
