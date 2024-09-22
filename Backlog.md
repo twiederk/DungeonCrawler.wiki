@@ -33,7 +33,7 @@
 * Remove dependency from CharacterBattler to Battlefield.TILE_SIZE
 * Battler._on_animation_finished seems odd. Can it be removed or at least renamed to _on_attack_animation_finished?
 * Can RayCasts be removed from MonsterBattler or CharacterBattler or even Battler?
-* Selection of targets could be better with the arrow keys. Sort targets by distance to character
+* The order of the selectable targets could be better. Sort targets by distance to character for example, or arrow up moves crosshair to target with next lower y coord.
 * Shooting in hand-to-hand is forbidden or the hit is randomly distributed between the battlers involved in the hand-to-hand combat
 * Shooting while in hand-to-hand is impossible
 * Display different projectiles for different weapons and spells
