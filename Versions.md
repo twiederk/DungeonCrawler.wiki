@@ -1,3 +1,9 @@
+# Version 1.41.0 (22.09.2024)
+* Added range to weapons
+* Added display of weapon range
+* Added start menu
+
+
 # Version 1.40.0 (20.09.2024)
 * Added monster with ranged weapon
 * Added area of effect to MeleeTargetSelection
