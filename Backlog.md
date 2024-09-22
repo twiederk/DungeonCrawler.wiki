@@ -76,16 +76,13 @@
 
 # Game
 * Display an image of the location when entering it
-* Display available key shortcuts in bottom row of screen
 * Support all DnD5e conditions with CreatureStats (see [Conditions](https://roll20.net/compendium/dnd5e/Conditions#content))
 * Add attributes to game (str, dex, con, int, wis, cha)
-* Loot can be created out of inventory of monster
 * Create good resources out of DnD5 spread sheet
-* Create manual resources out of DnD4 spread sheet and replace Skeleton.tres and SkeletonChief.tres
+* Create monster resources out of DnD4 spread sheet and replace Skeleton.tres and SkeletonChief.tres
 * Allow to set speed of monster movement animation
 * Characters should always have the ability to end timeline by selecting "Gehabt euch wohl"
 * Add translation to game
-* Try other shortcut for talk (Enter key)
 * Remove History button of dialogic
 * Add GameStartUI
   * Add Load game button
