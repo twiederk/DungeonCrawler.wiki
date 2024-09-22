@@ -12,8 +12,6 @@
 
 
 # To-Dos
-* Fix unit tests
-
 
 
 
