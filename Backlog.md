@@ -13,7 +13,6 @@
 * Add boat to cross river (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
   * I need a hint. Where to go (place) or who to ask (person). (UF)
-* Add flood and dry-out to river (UF)
 * Why do the people now have a black background? (UF)
 * How long does the message stay in the MessageScreen (UF)
 
