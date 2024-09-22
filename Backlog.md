@@ -123,7 +123,6 @@
 
 # Technical
 * Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
-* Draw class and sequence diagram with excalidraw
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
