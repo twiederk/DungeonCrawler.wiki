@@ -22,12 +22,10 @@
 # Battle
 * Use hexagon battlefield
 * Add sling as ranged weapon
-* Remove ranged weapons from Linda and Leon an put them in the armory of Hirschhorn Castle
 * How to use Hurtbox of Battler to handle attacks and damage?
   * Display AreaOfEffect (Hitbox) always during the turn of the battler
   * All battlers in the AreaOfEffect (Hurtbox) are selectable targets
   * Battlers which are selectable targets, can highlight themselves
-* Replace MeleeTargetSelection with RangedTagetSelection of range 1
 * Add skeleton with ranged weapon
 * Improve attack animation of Leon and skeleton
 * Replace BFS with A-Star algorithm
