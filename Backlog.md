@@ -40,7 +40,9 @@
 * projectiles should have different velocity for different weapons
 * attack animation should be played when player shoots with ranged weapon
 * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
-* Added loot table class, which replaces loot table files
+* Add loot table class, which replaces loot table files
+* Loot can be created out of inventory of monster
+* Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
 * Monster may drop no item
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
@@ -122,7 +124,6 @@
 # Technical
 * Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
 * Draw class and sequence diagram with excalidraw
-* Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
 * Implement separate Sound class to play audio files in game
 * replace `const scene = preload` with `@export var`
 * Check for Law of Demeter violations and use it to identify missing objects
