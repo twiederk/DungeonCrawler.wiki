@@ -13,6 +13,8 @@
 
 # To-Dos
 * Fix unit tests
+* buttons in German
+* title is hard to read
 
 
 
