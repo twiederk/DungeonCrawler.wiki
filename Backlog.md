@@ -51,7 +51,6 @@
 * Improve turn indicator (improve graphic, render in green for characters, render in red for monsters, blink)
 * Sort battlers by initative (see all_battlers.sort_custom(_sort_turn_order_ascending))
 * Support different battlefields (grass, hill, dungeon)
-* Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
 * Add critical hit
 * Add fumble
 * Create separate BattlefieldTileSet containing only necessary tiles, instead of whole Ultima5TileSet
