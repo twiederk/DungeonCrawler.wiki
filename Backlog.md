@@ -1,16 +1,7 @@
-# Next
-## Business
-
-
-## Technical
-
-
 
 # User Feedback
 * I want to by things with my gold (UF)
 * There should be locked doors which must be opened with the proper key (UF)
-* Linda needs spells to cast (UF)
-  * Add cast a [spell action](https://github.com/twiederk/DungeonCrawler/wiki/Spells-Concept)
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
 * Add music to the game. Different music for different places (UF)
@@ -29,6 +20,14 @@
 
 
 # Battle
+* Use hexagon battlefield
+* Add sling as ranged weapon
+* Remove ranged weapons from Linda and Leon an put them in the armory of Hirschhorn Castle
+* How to use Hurtbox of Battler to handle attacks and damage?
+  * Display AreaOfEffect (Hitbox) always during the turn of the battler
+  * All battlers in the AreaOfEffect (Hurtbox) are selectable targets
+  * Battlers which are selectable targets, can highlight themselves
+* Replace MeleeTargetSelection with RangedTagetSelection of range 1
 * Add skeleton with ranged weapon
 * Improve attack animation of Leon and skeleton
 * Replace BFS with A-Star algorithm
@@ -66,13 +65,20 @@
 * Bug: MessageScreen.gd(30): The method remove_line(0) does not exist
 * Display information in different colors in MessageScreen
 
+
 # InventoryScreen
 * Add corner radius to InventoryScreen
 * Add keyboard support to equip and swap items
 
+
 # HelpScreen
 * Add tab to HelpScreen with title "Kampf" and display key controls for battle
 * Add different categoryies for Battle, Worldmap, Layout (display of different screens)
+
+
+## StartMenu
+* The title image is to realisic it should be more like PixelArt
+
 
 # Game
 * Display an image of the location when changing the scene to it
