@@ -20,6 +20,7 @@
 
 
 # Ideas
+* Create KeyControlScreen to display context sensitive key controls. The shortcuts are registered and unregisterd by the scenes using _ready, _enterTree and _exitTree.
 * The title image is to realisic it should be more like PixelArt
 * Use hexagon battlefield
 * Add sling as ranged weapon
