@@ -13,8 +13,7 @@
 
 # To-Dos
 * Fix unit tests
-* buttons in German
-* title is hard to read
+
 
 
 
@@ -23,6 +22,7 @@
 
 
 # Ideas
+* The title image is to realisic it should be more like PixelArt
 * Use hexagon battlefield
 * Add sling as ranged weapon
 * Remove ranged weapons from Linda and Leon an put them in the armory of Hirschhorn Castle
