@@ -117,7 +117,7 @@
 * Add cellar with dungeon (use dungeon of "Das Amulett von Hirschhorn")
 
 ## Hirschhorn village
-* get weapons and armor
+* Add armory to by weapons and armor
 * Position Avatar according to to the side he entered Hirschhorn village
 
 
