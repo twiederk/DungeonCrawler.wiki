@@ -124,8 +124,6 @@
 # Technical
 * Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
 * Implement separate Sound class to play audio files in game
-* replace `const scene = preload` with `@export var`
-* Check for Law of Demeter violations and use it to identify missing objects
 * PlayerStats.character_stats should be private (_character_stats)
 * CreatureStats should be replaced by CharacterSheet. Which contains all necessary information, like attributes, appearance, inventory etc.
   * Analyse CharacterSheet class of d20framework!!!
