@@ -70,7 +70,7 @@
 * Add different categoryies for Battle, Worldmap, Layout (display of different screens)
 
 
-## StartMenu
+# StartMenu
 * The title image is to realisic it should be more like PixelArt
 
 
