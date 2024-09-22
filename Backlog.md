@@ -55,14 +55,11 @@
 * Display combat options as buttons, so they can be selected with keyboard and mouse. The keys for the shortcut is written in bold.
 * Add critical hit
 * Add fumble
-* When player loses the combat he loses the game and the Start menu should be displayed
 * Create separate BattlefieldTileSet containing only necessary tiles, instead of whole Ultima5TileSet
 * Remove name and health bar from Character
 
 
 # MessageScreen
-* Bug: MessageScreen.gd(30): The method remove_line(0) does not exist
-* Display information in different colors in MessageScreen
 
 
 # InventoryScreen
