@@ -1,5 +1,5 @@
 # Concept
-* Add spells to character (CreatureStatus)
+* Add spells to character (CreatureStats)
   * Check solution in d20framework
   * draw class and sequence diagram
 * Create spell Magic Missile
