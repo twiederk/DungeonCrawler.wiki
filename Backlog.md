@@ -18,7 +18,7 @@
 
 
 # Battle
-* Use hexagon battlefield
+* Use [hexagon](https://www.redblobgames.com/grids/hexagons/) battlefield ([HexUtil](https://github.com/Aarimous/HexUtil))
 * Remove ranged weapons from Linda and Leon an put them in the armory of Hirschhorn Castle
 * Add sling as ranged weapon
 * Add halberd and pike as melee weapons with range of 2
