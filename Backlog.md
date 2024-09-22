@@ -7,6 +7,8 @@
 
 
 # User Feedback
+* I want to by things with my gold (UF)
+* There should be locked doors which must be opened with the proper key (UF)
 * Linda needs spells to cast (UF)
   * Add cast a [spell action](https://github.com/twiederk/DungeonCrawler/wiki/Spells-Concept)
 * What is the name and damage of the weapon? (UF)
