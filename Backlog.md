@@ -6,7 +6,6 @@
   * Display damage and name in InventoryScreen or add popup display
 * Add music to the game. Different music for different places (UF)
 * Taking a drink should also heal some hit points (UF)
-* I want to play it with the controller (UF)
 * Graphic hurts my eyes (UF)
   * Replace black background in all tiles with color
   * Recolor tile for ground of castle
