@@ -1,6 +1,6 @@
 
 # User Feedback
-* I want to by things with my gold (UF)
+* I want to buy something with my gold (UF)
 * There should be locked doors which must be opened with the proper key (UF)
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
