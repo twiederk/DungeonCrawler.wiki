@@ -13,12 +13,8 @@
 
 
 # To-Dos
-# Concept
-* Add spells to character (CreatureStats)
-  * Check solution in d20framework
-  * draw class and sequence diagram
-* [DONE] Create spell Magic Missile
-  * implement proper csv file importer
+* Implement creation of spells dictionary
+* Add spells dictionary to ItemData
 * Create SpellScreen
   * Display each spell as button with name of spell on it
 * Add texture to spell
