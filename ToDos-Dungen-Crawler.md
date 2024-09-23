@@ -13,8 +13,6 @@
 
 
 # To-Dos
-* Implement creation of spells dictionary
-* Add spells dictionary to ItemData
 * Create SpellScreen
   * Display each spell as button with name of spell on it
 * Add texture to spell
