@@ -9,11 +9,6 @@
 
 ## Technical
 * Replace MeleeTargetSelection with RangedTagetSelection of range 1
-  * Set range to 1 for all melee weapons
-  * Export data to weapon_data.txt
-  * Change suffix from csv to txt
-  * Update tests
-  * Update code
   * Delete MeleeTargetSelection
     * Delete test_MeleeTragetSelection
     * Delete weapon_type argument from TargetSelectionFactory
