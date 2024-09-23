@@ -17,15 +17,14 @@
 * Add spells to character (CreatureStats)
   * Check solution in d20framework
   * draw class and sequence diagram
-* Create spell Magic Missile
-  * [DONE] create table in ms access database
-    * id
-    * name
-    * range
-    * damage
+* [DONE] Create spell Magic Missile
   * implement proper csv file importer
 * Create SpellScreen
   * Display each spell as button with name of spell on it
+* Add texture to spell
+  * Add to table in database
+  * Add to parser
+
   
 # User experience
   * player presses Z-Key to cast a spell (z = zaubern)
