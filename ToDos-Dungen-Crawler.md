@@ -14,12 +14,7 @@
 # To-Dos
 * Create SpellScreen
   * Create SpellScreen
-    * Control -> CenterContainer -> VBoxContainer
-    * add_spell method
-      * Add a button with name of spell on it
-      * connect button to _on_button_pressed()
     * _on_button_pressed():
-      * find spell by id
       * execute spell
       * display RangeTagetSelection
       * display animation of flying magic missile
