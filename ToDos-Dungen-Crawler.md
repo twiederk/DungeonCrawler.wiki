@@ -9,7 +9,14 @@
 
 ## Technical
 * Replace MeleeTargetSelection with RangedTagetSelection of range 1
-
+  * Set range to 1 for all melee weapons
+  * Export data to weapon_data.txt
+  * Change suffix from csv to txt
+  * Update tests
+  * Update code
+  * Delete MeleeTargetSelection
+    * Delete test_MeleeTragetSelection
+    * Delete weapon_type argument from TargetSelectionFactory
 
 
 # To-Dos
@@ -39,7 +46,9 @@
   * list of spells is shown
   * player selects spell to cast
   * Area of effect is shown
-  * player selects target with 
+  * player selects target
+  * magic missile flies to target
+  * target gets damage
 
 
 # Know-How
