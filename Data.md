@@ -7,6 +7,7 @@
 1. click on `Weiter`
 1. select checkbox `Feldnamen in erste Zeile einbeziehen`
 1. click on `Erweitert`
+1  in drop-down `Codepage`select `Unicode (UTF-8)`
 1. in drop-down `Feldtrennzeichen` select comma (`,`)
 1. in field `Dezimalsymbol` select dot (`.`)
 1. close dialog by clicking `OK`
