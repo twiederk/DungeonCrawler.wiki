@@ -1,11 +1,6 @@
-Character can leave battlefield
-Did I missed him? 
-I want to buy things
-StableDiffusion_06 as title image
-
 # User Feedback
-
-* I want to buy something with my gold (UF)
+* Bug: Character can leave battlefield (UF)
+* I want to buy something with my gold (2x UF)
 * There should be locked doors which must be opened with the proper key (UF)
 * What is the name and damage of the weapon? (UF)
   * Display damage and name in InventoryScreen or add popup display
@@ -14,7 +9,7 @@ StableDiffusion_06 as title image
 * Graphic hurts my eyes (UF)
   * Replace black background in all tiles with color
   * Recolor tile for ground of castle
-* Display effect when attacked missed (UF)
+* Display effect when attacked missed (2x UF)
 * Add boat to cross river (UF)
 * Where is Jakob? I don't know how to continue after talking with Pedro (UF)
   * I need a hint. Where to go (place) or who to ask (person). (UF)
