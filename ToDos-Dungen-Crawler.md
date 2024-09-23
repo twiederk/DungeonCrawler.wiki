@@ -49,4 +49,4 @@
 # Ideas
 * Remove test stablediffusionweb.com from title image
 * Improve quality of title image
-* Change suffix of WeaponData.csv and ArmorData.csv to suffix .txt
+* Allow to open test_ArmorData.txt, ArmorData.txt, test_WeaponData.txt and WeaponData.txt in Godot editor
