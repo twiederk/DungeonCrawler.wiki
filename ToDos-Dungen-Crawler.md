@@ -21,3 +21,5 @@
 
 
 # Ideas
+* Remove test stablediffusionweb.com from title image
+* Improve quality of title image
