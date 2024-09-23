@@ -8,10 +8,7 @@
 
 
 ## Technical
-* Replace MeleeTargetSelection with RangedTagetSelection of range 1
-  * Delete MeleeTargetSelection
-    * Delete test_MeleeTragetSelection
-    * Delete weapon_type argument from TargetSelectionFactory
+* [DONE] Replace MeleeTargetSelection with RangedTagetSelection of range 1
 
 
 # To-Dos
