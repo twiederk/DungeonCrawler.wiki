@@ -14,6 +14,20 @@
 
 # To-Dos
 * Create SpellScreen
+  * Create SpellScreen
+    * Control -> CenterContainer -> VBoxContainer
+    * add_spell method
+      * Add a button with name of spell on it
+      * connect button to _on_button_pressed()
+    * _on_button_pressed():
+      * find spell by id
+      * execute spell
+      * display RangeTagetSelection
+      * display animation of flying magic missile
+      * GameSystem.attack()
+    * _input():
+      * ESC cancel casting
+    
   * Display each spell as button with name of spell on it
 * Add texture to spell
   * Add to table in database
