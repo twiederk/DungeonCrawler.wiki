@@ -42,3 +42,4 @@
 # Ideas
 * Remove test stablediffusionweb.com from title image
 * Improve quality of title image
+* Change suffix of WeaponData.csv and ArmorData.csv to suffix .txt
