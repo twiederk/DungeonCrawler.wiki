@@ -29,13 +29,12 @@
       * GameSystem.attack()
     * _input():
       * ESC cancel casting
-    
-  * Display each spell as button with name of spell on it
 * Add texture to spell
   * Add to table in database
   * Add to parser
-
+* Delete all WeaponData.txt.import and ArmorData.txt.import
   
+
 # User experience
   * player presses Z-Key to cast a spell (z = zaubern)
   * list of spells is shown
