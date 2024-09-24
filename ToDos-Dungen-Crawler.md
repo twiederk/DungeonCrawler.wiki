@@ -23,6 +23,7 @@
 
 
 # Ideas
+* Clean up structure of assets. Move assets to scenes.
 * Create Range class
   * use real range data from D&D (feet = ft.)
   * add method to convert D&D range in battlefield squares
