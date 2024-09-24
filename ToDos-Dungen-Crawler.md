@@ -12,16 +12,23 @@
 
 
 # To-Dos
-* Delete SpellScreen
-* Delete "cast" action as key command
-* Create ActionSlot
-  * Accept WeaponResource and SpellResource
-* Create SpellSlot
 * Add texture to spell
   * Add to table in database
   * Add to parser
-* Delete all WeaponData.txt.import and ArmorData.txt.import
+* Create at least three spells: Magic Missile, Acid Splash, Acid Arrow
+* Create ActionSlot
+  * Accept WeaponResource and SpellResource
+* Create SpellSlot
+* Add action property to CreatureStats
+* Add spells property to CreatureStats
 * Rename "attack" to "action" in Input Map
+* Create Range class
+  * use real range data from D&D (feet = ft.)
+  * add method to convert D&D range in battlefield squares
+    * battlefield square = 10 ft x 10 ft
+  * Add Range class to WeaponResource and SpellResource  
+* Delete all WeaponData.txt.import and ArmorData.txt.import
+  
   
 
 # User experience
