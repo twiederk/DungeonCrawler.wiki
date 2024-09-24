@@ -20,6 +20,7 @@
 
 
 # Ideas
+* Draw sequence diagram of common action
 * Clean up structure of assets. Move assets to scenes.
 * Create Range class
   * use real range data from D&D (feet = ft.)
