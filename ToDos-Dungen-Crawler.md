@@ -36,6 +36,8 @@
 
 
 # Ideas
+* Lookout for instanceof checks to determine behavior, example if item is WeaponResource: print(item.damage)
+  * Remove instanceof check by adding method to class
 * Remove test stablediffusionweb.com from title image
 * Improve quality of title image
 * Allow to open test_ArmorData.txt, ArmorData.txt, test_WeaponData.txt and WeaponData.txt in Godot editor
