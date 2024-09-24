@@ -12,10 +12,6 @@
 
 
 # To-Dos
-* Add texture to spell
-  * Add to table in database
-  * Add to parser
-* Create at least three spells: Magic Missile, Acid Splash, Acid Arrow
 * Create ActionSlot
   * Accept WeaponResource and SpellResource
 * Create SpellSlot
