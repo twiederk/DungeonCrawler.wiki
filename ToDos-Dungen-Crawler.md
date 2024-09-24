@@ -13,7 +13,6 @@
 # To-Dos
 * Rename "attack" to "action" in Input Map
 * Spells can't be given to another character
-* Delete all WeaponData.txt.import and ArmorData.txt.import
   
   
 
