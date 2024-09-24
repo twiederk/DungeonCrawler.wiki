@@ -12,15 +12,11 @@
 
 
 # To-Dos
-* Create SpellScreen
-  * Create SpellScreen
-    * _on_button_pressed():
-      * execute spell
-      * display RangeTagetSelection
-      * display animation of flying magic missile
-      * GameSystem.attack()
-    * _input():
-      * ESC cancel casting
+* Delete SpellScreen
+* Delete "cast" action as key command
+* Create ActionSlot
+  * Accept WeaponResource and SpellResource
+* Create SpellSlot
 * Add texture to spell
   * Add to table in database
   * Add to parser
@@ -28,9 +24,7 @@
   
 
 # User experience
-  * player presses Z-Key to cast a spell (z = zaubern)
-  * list of spells is shown
-  * player selects spell to cast
+  * player presses A key to perform action
   * Area of effect is shown
   * player selects target
   * magic missile flies to target
@@ -45,3 +39,4 @@
 * Remove test stablediffusionweb.com from title image
 * Improve quality of title image
 * Allow to open test_ArmorData.txt, ArmorData.txt, test_WeaponData.txt and WeaponData.txt in Godot editor
+* Always display area of effect during the turn of the CharacterBattler
