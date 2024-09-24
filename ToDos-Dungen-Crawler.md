@@ -20,6 +20,7 @@
 
 
 # Ideas
+* Always display area of effect during the turn of the CharacterBattler and if targets get in range put an crosshair on them
 * Create KeyControlScreen to display context sensitive key controls. The shortcuts are registered and unregisterd by the scenes using _ready, _enterTree and _exitTree.
 * Draw sequence diagram of common action
 * Clean up structure of assets. Move assets to scenes.
@@ -42,4 +43,3 @@
 * Remove test stablediffusionweb.com from title image
 * Improve quality of title image
 * Allow to open test_ArmorData.txt, ArmorData.txt, test_WeaponData.txt and WeaponData.txt in Godot editor
-* Always display area of effect during the turn of the CharacterBattler
