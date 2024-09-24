@@ -12,6 +12,11 @@
 * Clean up structure of assets. Move assets to scenes.
 * Lookout for instanceof checks to determine behavior, example if item is WeaponResource: print(item.damage)
   * Remove instanceof check by adding method to class
+
+
+# To-Dos
+* Checkout branch feature/key-mappings on PC
+* install on laptop
 ```
 Drag & Drop
 ===========
@@ -38,11 +43,6 @@ Animation
 	Line 130: 	return get_action() is WeaponResource and get_action().weapon_type == WeaponResource.WeaponType.MELEE_WEAPON
 
 ```
-
-
-# To-Dos
-* Checkout branch feature/key-mappings on PC
-* install on laptop
 
   
 
