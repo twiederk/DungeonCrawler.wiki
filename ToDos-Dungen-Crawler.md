@@ -1,13 +1,13 @@
 # Requirements
 ## Business
 * [DONE] When player loses the combat he loses the game and the Start menu should be displayed
-* Linda needs spells to cast (UF)
-* Create KeyControlScreen to display context sensitive key controls. The shortcuts are registered and unregisterd by the scenes using _ready, _enterTree and _exitTree.
+* [DONE] Linda needs spells to cast (UF)
 
 
 
 ## Technical
 * [DONE] Replace MeleeTargetSelection with RangedTagetSelection of range 1
+
 
 
 # To-Dos
@@ -20,6 +20,7 @@
 
 
 # Ideas
+* Create KeyControlScreen to display context sensitive key controls. The shortcuts are registered and unregisterd by the scenes using _ready, _enterTree and _exitTree.
 * Draw sequence diagram of common action
 * Clean up structure of assets. Move assets to scenes.
 * Create Range class
