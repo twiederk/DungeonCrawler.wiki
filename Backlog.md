@@ -1,7 +1,3 @@
-* Add skeleton with ranged weapon
-* Improve attack animation of Leon and skeleton
-
-
 # User Feedback
 * Monster should only drop items that they carry (UF)
   * see loot in Battle chapter
@@ -144,7 +140,6 @@
 
 
 # Technical
-* Clean up structure of assets. Move assets to scenes.
 * Create BaseCreatureScreen scene and inherit PartyScreen and MonsterScreen from it
 * Implement separate Sound class to play audio files in game
 * PlayerStats.character_stats should be private (_character_stats)
