@@ -12,10 +12,6 @@
 
 
 # To-Dos
-* Create ActionSlot
-  * Accept WeaponResource and SpellResource
-* Create SpellSlot
-* Add action property to CreatureStats
 * Add spells property to CreatureStats
 * Rename "attack" to "action" in Input Map
 * Create Range class
