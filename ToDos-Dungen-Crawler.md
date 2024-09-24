@@ -21,6 +21,7 @@
   * Add to table in database
   * Add to parser
 * Delete all WeaponData.txt.import and ArmorData.txt.import
+* Rename "attack" to "action" in Input Map
   
 
 # User experience
