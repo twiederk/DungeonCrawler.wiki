@@ -2,7 +2,6 @@
 ## Business
 * [DONE] When player loses the combat he loses the game and the Start menu should be displayed
 * Linda needs spells to cast (UF)
-  * Add cast a [spell action](https://github.com/twiederk/DungeonCrawler/wiki/Spells-Concept)
 * Create KeyControlScreen to display context sensitive key controls. The shortcuts are registered and unregisterd by the scenes using _ready, _enterTree and _exitTree.
 
 
@@ -12,7 +11,8 @@
 
 
 # To-Dos
-* Add spells property to CreatureStats
+* Magic Missile always hits its target
+* Display different projectile for SpellResource
 * Rename "attack" to "action" in Input Map
 * Create Range class
   * use real range data from D&D (feet = ft.)
@@ -22,14 +22,6 @@
 * Delete all WeaponData.txt.import and ArmorData.txt.import
   
   
-
-# User experience
-  * player presses A key to perform action
-  * Area of effect is shown
-  * player selects target
-  * magic missile flies to target
-  * target gets damage
-
 
 # Know-How
 
