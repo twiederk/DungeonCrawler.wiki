@@ -1,4 +1,10 @@
+* Add skeleton with ranged weapon
+* Improve attack animation of Leon and skeleton
+
+
 # User Feedback
+* Monster should only drop items that they carry (UF)
+  * see loot in Battle chapter
 * Bug: Character can leave battlefield (UF)
 * I want to buy something with my gold (2x UF)
 * There should be locked doors which must be opened with the proper key (UF)
@@ -42,8 +48,6 @@
   * Display AreaOfEffect (Hitbox) always during the turn of the battler
   * All battlers in the AreaOfEffect (Hurtbox) are selectable targets
   * Battlers which are selectable targets, can highlight themselves
-* Add skeleton with ranged weapon
-* Improve attack animation of Leon and skeleton
 * Replace BFS with A-Star algorithm
 * Play sound when player moves
 * Remove dependency from CharacterBattler to Battlefield.TILE_SIZE
@@ -55,11 +59,12 @@
 * Display different projectiles for different weapons and spells
 * projectiles should have different velocity for different weapons
 * attack animation should be played when player shoots with ranged weapon
-* Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
-* Add loot table class, which replaces loot table files
-* Loot can be created out of inventory of monster
-* Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
-* Monster may drop no item
+* Loot
+  * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
+  * Add loot table class, which replaces loot table files
+  * Loot can be created out of inventory of monster
+  * Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
+  * Monster may drop no item
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
 * Add healing spell
