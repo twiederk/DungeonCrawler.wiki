@@ -1,3 +1,9 @@
+# Version 1.42.0 (24.09.2024)
+* Added spell casting
+* Added jump to start menu when player lost battle
+* Replaced MeleeTargetSelection with RangedTagetSelection of range 1
+
+
 # Version 1.41.0 (22.09.2024)
 * Added range to weapons
 * Added display of weapon range
