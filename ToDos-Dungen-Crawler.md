@@ -11,14 +11,9 @@
 
 
 # To-Dos
-* Magic Missile always hits its target
 * Display different projectile for SpellResource
 * Rename "attack" to "action" in Input Map
-* Create Range class
-  * use real range data from D&D (feet = ft.)
-  * add method to convert D&D range in battlefield squares
-    * battlefield square = 10 ft x 10 ft
-  * Add Range class to WeaponResource and SpellResource  
+* Spells can't be given to another character
 * Delete all WeaponData.txt.import and ArmorData.txt.import
   
   
@@ -28,6 +23,20 @@
 
 
 # Ideas
+* Create Range class
+  * use real range data from D&D (feet = ft.)
+  * add method to convert D&D range in battlefield squares
+    * battlefield square = 10 ft x 10 ft
+  * Add Range class to WeaponResource and SpellResource  
+* Magic Missile
+  * always hits its target
+  * has three missiles, each can have a separate target
+  * does 1d4+1 damage per missile
+  * more missiles in higher spell slots
+* Acid Splash
+  * does 1d6 damage
+  * can hit up to 2 targets. Targets must be within 5 feet of each other (ajected)
+  * damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 * Lookout for instanceof checks to determine behavior, example if item is WeaponResource: print(item.damage)
   * Remove instanceof check by adding method to class
 * Remove test stablediffusionweb.com from title image
