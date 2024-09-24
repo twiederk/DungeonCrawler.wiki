@@ -15,8 +15,7 @@
 
 
 # To-Dos
-* Checkout branch feature/key-mappings on PC
-* install on laptop
+
 ```
 Drag & Drop
 ===========
