@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* Rename "attack" to "action" in Input Map
 * Spells can't be given to another character
   
   
