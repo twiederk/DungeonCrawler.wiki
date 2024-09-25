@@ -25,6 +25,7 @@
 
 
 # Ideas
+* Rename MessageBus to SignalBus
 * Add projectile to ranged weapons know. Add has_projectile() to WeaponResource and SpellResource and use here:
 ```
   C:\Users\IN57KC\data\Projekte\Godot\DungeonCrawler\godot4\Battle\Battler.gd (1 hit)
