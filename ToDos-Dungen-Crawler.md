@@ -10,8 +10,8 @@
 
 ## Technical
 * Clean up structure of assets. Move assets to scenes.
-* Lookout for instanceof checks to determine behavior, example if item is WeaponResource: print(item.damage)
-  * Remove instanceof check by adding method to class
+* [DONE] Lookout for instanceof checks to determine behavior, example if item is WeaponResource: print(item.damage)
+
 
 
 # To-Dos
