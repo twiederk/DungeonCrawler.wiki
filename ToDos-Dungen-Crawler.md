@@ -15,8 +15,15 @@
 
 
 # To-Dos
+* Add key controls for Battle
+  * movement
+  * action
+  * select target
+* Send array of key controls in signal
 * Add background to KeyControlScreen
 * Reduce font size in KeyControlScreen
+* Add border to each label
+
   
 
 # Know-How
