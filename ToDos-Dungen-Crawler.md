@@ -15,9 +15,8 @@
 
 
 # To-Dos
-
-
-
+* Add background to KeyControlScreen
+* Reduce font size in KeyControlScreen
   
 
 # Know-How
