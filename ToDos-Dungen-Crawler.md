@@ -13,7 +13,7 @@
 
 
 # To-Dos
-
+https://www.youtube.com/watch?v=ZqhYh-Gp0YI&list=PLqd33NMgrBvMnJj2RLQ4qXv_mzbtADNpQ&index=8
   
 
 # Know-How
