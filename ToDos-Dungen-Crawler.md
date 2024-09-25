@@ -2,10 +2,8 @@
 ## Business
 * Add skeleton with ranged weapon
 * Improve attack animation of Leon and skeleton
-* Display contextsensitive key controls.
-  * Create KeyControlScreen to display context sensitive key controls.
-  * The shortcuts are registered and unregisterd by the scenes using _ready, _enterTree and _exitTree.
-
+* [DONE] Display contextsensitive key controls.
+ 
 
 
 ## Technical
@@ -15,13 +13,6 @@
 
 
 # To-Dos
-* Add key controls for Battle
-  * movement
-  * action
-  * select target
-* Add background to KeyControlScreen
-* Reduce font size in KeyControlScreen
-* Add border to each label
 
   
 
