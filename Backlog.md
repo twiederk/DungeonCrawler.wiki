@@ -20,22 +20,8 @@
 
 
 # Battle
-* Add spell to monster (Skeleton with magic rod)
 * Improve attack animation of Leon
-* Add projectile to ranged weapons know. Add has_projectile() to WeaponResource and SpellResource and use here:
-```
-  C:\Users\IN57KC\data\Projekte\Godot\DungeonCrawler\godot4\Battle\Battler.gd (1 hit)
-	Line 130: 	return get_action() is WeaponResource and get_action().weapon_type == WeaponResource.WeaponType.MELEE_WEAPON
-  C:\Users\IN57KC\data\Projekte\Godot\DungeonCrawler\godot4\Battle\Battler.gd (1 hit)
-	Line 146: 	if get_action() is SpellResource:
-```
 * Draw sequence diagram of common action
-* Always display area of effect during the turn of the CharacterBattler and if targets get in range put an crosshair on them
-* Create Range class
-  * use real range data from D&D (feet = ft.)
-  * add method to convert D&D range in battlefield squares
-    * battlefield square = 10 ft x 10 ft
-  * Add Range class to WeaponResource and SpellResource  
 * Magic Missile
   * always hits its target
   * has three missiles, each can have a separate target
@@ -64,12 +50,6 @@
 * Display different projectiles for different weapons and spells
 * projectiles should have different velocity for different weapons
 * attack animation should be played when player shoots with ranged weapon
-* Loot
-  * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
-  * Add loot table class, which replaces loot table files
-  * Loot can be created out of inventory of monster
-  * Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
-  * Monster may drop no item
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
 * Add healing spell
