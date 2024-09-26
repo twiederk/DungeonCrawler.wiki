@@ -20,7 +20,6 @@
 
 
 # To-Dos
-* Rename bullet_stone to projectile_stone.png
 * Replace bullet_magic with projectile_magic_missile.png  (based on image of spell)
 * Create projectile_arrow.png (based on weapon_arrow_01.png)
 * Create projectile_bolt.png (check weapon_* images)
