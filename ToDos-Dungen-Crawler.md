@@ -1,6 +1,5 @@
 # Requirements
 ## Business
-* Add spell to monster (Skeleton with magic rod)
 * Magic Missile does only 1d4 damage
 * Add projectile to ranged weapons know. Add has_projectile() to WeaponResource and SpellResource and use here:
 ```
@@ -10,6 +9,13 @@
 	Line 146: 	if get_action() is SpellResource:
 ```
 * Always display area of effect during the turn of the CharacterBattler and if targets get in range put an crosshair on them
+
+
+
+## Technical
+* Update DoD
+  * Use pull request to merge code
+  * drop Version page, because it is replaced by releases
 * Create Range class
   * use real range data from D&D (feet = ft.)
   * add method to convert D&D range in battlefield squares
@@ -21,13 +27,6 @@
   * Loot can be created out of inventory of monster
   * Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
   * Monster may drop no item
-
-
-
-## Technical
-* Update DoD
-  * Use pull request to merge code
-  * drop Version page, because it is replaced by releases
 
 
 
