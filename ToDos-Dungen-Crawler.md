@@ -1,7 +1,6 @@
 # Requirements
 ## Business
-* Add skeleton with ranged weapon
-* Improve attack animation of Leon
+* [DONE] Add skeleton with ranged weapon
 * [DONE] Display context-sensitive key controls
  
 
@@ -20,6 +19,8 @@
 
 
 # Ideas
+* Add spell to monster (Skeleton with magic rod)
+* Improve attack animation of Leon
 * Rename MessageBus to SignalBus
 * Add projectile to ranged weapons know. Add has_projectile() to WeaponResource and SpellResource and use here:
 ```
