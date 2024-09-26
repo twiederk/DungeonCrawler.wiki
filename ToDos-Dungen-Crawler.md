@@ -19,6 +19,9 @@
 
 
 # Ideas
+* Update DoD
+  * Use pull request to merge code
+  * drop Version page, because it is replaced by releases
 * Add spell to monster (Skeleton with magic rod)
 * Improve attack animation of Leon
 * Rename MessageBus to SignalBus
