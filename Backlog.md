@@ -73,7 +73,6 @@
 * Add critical hit
 * Add fumble
 * Create separate BattlefieldTileSet containing only necessary tiles, instead of whole Ultima5TileSet
-* Remove name and health bar from Character
 
 
 # MessageScreen
