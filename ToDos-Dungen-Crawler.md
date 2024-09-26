@@ -14,7 +14,6 @@
 
 # To-Dos
 * Clean up structure of assets
-  * Move Weapon- Armor- and SpellData to data directory
   * Move `Assets\graphics\sprites\items\armor` to `World\Items\Armor`
     * Update path in ArmorData
     * Check for static items
