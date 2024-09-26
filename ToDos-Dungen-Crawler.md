@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Draw basic skeleton with magic rod: `SkeletonMagicRod_SpriteSheet`
 
 
 # Know-How
