@@ -14,9 +14,6 @@
 
 # To-Dos
 * Clean up structure of assets
-  * Move `Assets\graphics\sprites\items\armor` to `World\Items\Armor`
-    * Update path in ArmorData
-    * Check for static items
   * Move `Assets\graphics\sprites\items\weapon` to `World\Items\Weapon`
     * Update path in WeaponData
     * Check for static items
