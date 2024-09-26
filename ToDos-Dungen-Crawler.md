@@ -7,17 +7,13 @@
 
 
 ## Technical
-* Clean up structure of assets
+* [DONE] Clean up structure of assets
 * [DONE] Lookout for instanceof checks to determine behavior, example if item is WeaponResource: print(item.damage)
 
 
 
 # To-Dos
-* Clean up structure of assets
-  * Rename hit, crosshair, stone_bullet, magic_bullet to upper camel case
-  * Clear `Assets\Audio` and delete it
-  * Clera `Assets\graphics`and delete it
-  
+
 
 
 # Know-How
