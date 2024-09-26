@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Add skeleton with ranged weapon
-* Improve attack animation of Leon and skeleton
+* Improve attack animation of Leon
 * [DONE] Display context-sensitive key controls
  
 
