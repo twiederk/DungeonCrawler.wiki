@@ -20,6 +20,7 @@
 
 
 # Battle
+* Add spell to monster (Skeleton with magic rod)
 * Improve attack animation of Leon
 * Draw sequence diagram of common action
 * Magic Missile
