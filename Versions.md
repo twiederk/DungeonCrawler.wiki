@@ -1,3 +1,8 @@
+# Version 1.43.0 (26.09.2024)
+* Added skeleton with ranged weapon
+* Added KeyControlScreen displaying context-sensitive key controls
+* Cleaned up structure of assets
+
 # Version 1.42.0 (24.09.2024)
 * Added spell casting
 * Added jump to start menu when player lost battle
