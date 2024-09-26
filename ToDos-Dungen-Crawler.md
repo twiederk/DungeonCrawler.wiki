@@ -14,13 +14,6 @@
 
 # To-Dos
 * Clean up structure of assets
-  * Move `Assets\graphics\sprites\items\weapon` to `World\Items\Weapon`
-    * Update path in WeaponData
-    * Check for static items
-  * Move `Assets\graphics\sprites\items\good` to `World\Items\Good`
-    * Check for static items
-  * Move `Assets\graphics\sprites\spells` to `World\Items\Spells`
-    * Update path in SpellData
   * Move `Assets\graphics\sprites\Skeleton*` to `Battle\Monster`
   * Move `Assets\graphics\sprites\Fighter|Mage` to `Battle\Character`
   * Rename hit, crosshair, stone_bullet, magic_bullet to upper camel case
