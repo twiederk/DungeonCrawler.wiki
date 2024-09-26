@@ -14,8 +14,6 @@
 
 # To-Dos
 * Clean up structure of assets
-  * Move `Assets\graphics\sprites\Skeleton*` to `Battle\Monster`
-  * Move `Assets\graphics\sprites\Fighter|Mage` to `Battle\Character`
   * Rename hit, crosshair, stone_bullet, magic_bullet to upper camel case
   * Clear `Assets\Audio` and delete it
   * Clera `Assets\graphics`and delete it
