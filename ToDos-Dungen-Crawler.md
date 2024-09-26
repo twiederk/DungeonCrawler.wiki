@@ -16,11 +16,6 @@
 * Update DoD
   * Use pull request to merge code
   * drop Version page, because it is replaced by releases
-* Create Range class
-  * use real range data from D&D (feet = ft.)
-  * add method to convert D&D range in battlefield squares
-    * battlefield square = 10 ft x 10 ft
-  * Add Range class to WeaponResource and SpellResource  
 * Loot
   * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
   * Add loot table class, which replaces loot table files
