@@ -7,7 +7,11 @@
 
 
 ## Technical
-* Clean up structure of assets. Move assets to scenes.
+* Clean up structure of assets
+  * Move assets to scenes
+  * Move Weapon- Armor- and SpellData to data directory
+  * Monster drop their weapon
+  * Delete loot implementation and json files
 * [DONE] Lookout for instanceof checks to determine behavior, example if item is WeaponResource: print(item.damage)
 
 
