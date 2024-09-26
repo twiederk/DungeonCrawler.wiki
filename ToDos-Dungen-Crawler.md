@@ -13,7 +13,10 @@
 
 
 # To-Dos
-
+* Draw basic skeleton: `SkeletonSpriteSheet`
+* Draw basic skeleton with sword: `SkeletonSwordSpriteSheet`
+* Draw basic skeleton with bow: `SkeletonBowSpriteSheet`
+* Draw basic skeleton with magic rod: `SkeletonMagicRodSpriteSheet`
 
 
 # Know-How
