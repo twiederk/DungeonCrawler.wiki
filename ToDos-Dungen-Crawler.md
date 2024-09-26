@@ -8,17 +8,26 @@
 
 ## Technical
 * Clean up structure of assets
-  * Move assets to scenes
-  * Move Weapon- Armor- and SpellData to data directory
-  * Monster drop their weapon
-  * Delete loot implementation and json files
 * [DONE] Lookout for instanceof checks to determine behavior, example if item is WeaponResource: print(item.damage)
 
 
 
 # To-Dos
-
-  
+* Clean up structure of assets
+  * Move Weapon- Armor- and SpellData to data directory
+  * Move `Assets\graphics\sprites\items\armor` to `World\Items\Armor`
+    * Update path in ArmorData
+    * Check for static items
+  * Move `Assets\graphics\sprites\items\weapon` to `World\Items\Weapon`
+    * Update path in WeaponData
+    * Check for static items
+  * Move `Assets\graphics\sprites\items\good` to `World\Items\Good`
+    * Check for static items
+  * Move `Assets\graphics\sprites\spells` to `World\Items\Spells`
+    * Update path in SpellData
+  * Move `Assets\graphics\sprites\Skeleton*` to `Battle\Monster`
+  * Move `Assets\graphics\sprites\Fighter|Mage` to `Battle\Character`
+  * Rename hit, crosshair, stone_bullet, magic_bullet to upper camel case
 
 # Know-How
 
