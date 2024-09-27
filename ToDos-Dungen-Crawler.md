@@ -22,6 +22,8 @@
 
 
 # Ideas
+* Add club as weapon
+* Add skeleton with club
 * Loot
   * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
   * Loot can be created out of inventory of monster
