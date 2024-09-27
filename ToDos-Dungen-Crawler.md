@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Magic Missile does only 1d4 damage
-* Add different projectiles to to ranged weapons.
+* [DONE] Add different projectiles to to ranged weapons.
 * Always display area of effect during the turn of the CharacterBattler and if targets get in range put an crosshair on them
 
 
@@ -20,19 +20,14 @@
 
 
 # To-Dos
-* Create image of crossbow
-* Create image of sling
-* Add has_projectile() to WeaponResource and SpellResource and use here:
-```
-  C:\Users\IN57KC\data\Projekte\Godot\DungeonCrawler\godot4\Battle\Battler.gd (1 hit)
-	Line 130: 	return get_action() is WeaponResource and get_action().weapon_type == WeaponResource.WeaponType.MELEE_WEAPON
-```
+
+
 
 # Know-How
 
 
 
 # Ideas
-* Create ProjectileResource to store SpriteFrames and Velocity.
-* Create ProjectileData and fill it from access database.
+* Create ProjectileResource to store SpriteFrames and velocity
+* Fill ProjectileData with data from access database
 * Rotate projectile in proper direction
