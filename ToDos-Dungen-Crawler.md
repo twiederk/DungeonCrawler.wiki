@@ -13,8 +13,7 @@
 
 
 # To-Dos
-* Add outline to crossbow and sling image
-* Crossbow should do 1d8 damage
+
 
 
 # Know-How
@@ -22,6 +21,7 @@
 
 
 # Ideas
+* Add outline to crossbow and sling image
 * Add club as weapon
 * Add skeleton with club
 * Loot
