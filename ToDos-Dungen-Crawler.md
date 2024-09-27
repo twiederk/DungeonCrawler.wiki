@@ -7,12 +7,6 @@
 
 
 ## Technical
-* Loot
-  * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
-  * Add loot table class, which replaces loot table files
-  * Loot can be created out of inventory of monster
-  * Remove variable PlayerStats.monster_resources. It is only used for current loot table solution
-  * Monster may drop no item
 * Update DoD
   * Use pull request to merge code
   * drop Version page, because it is replaced by releases
@@ -20,7 +14,7 @@
 
 # To-Dos
 * Add outline to crossbow and sling image
-
+* Crossbow should do 1d8 damage
 
 
 # Know-How
@@ -28,6 +22,10 @@
 
 
 # Ideas
+* Loot
+  * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
+  * Loot can be created out of inventory of monster
+  * Monster may drop no item
 * Create ProjectileResource to store SpriteFrames and velocity
 * Fill ProjectileData with data from access database
 * Rotate projectile in proper direction
