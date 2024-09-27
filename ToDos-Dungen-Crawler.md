@@ -18,8 +18,8 @@
   * drop Version page, because it is replaced by releases
 
 
-
 # To-Dos
+* Add outline to crossbow and sling image
 
 
 
