@@ -23,7 +23,7 @@
 * Create projectile_arrow.png (based on weapon_arrow_01.png)
 * Create projectile_bolt.png (check weapon_* images)
 * Create projectile_acid_splash.png (based on image of spell)
-Add has_projectile() to WeaponResource and SpellResource and use here:
+* Add has_projectile() to WeaponResource and SpellResource and use here:
 ```
   C:\Users\IN57KC\data\Projekte\Godot\DungeonCrawler\godot4\Battle\Battler.gd (1 hit)
 	Line 130: 	return get_action() is WeaponResource and get_action().weapon_type == WeaponResource.WeaponType.MELEE_WEAPON
