@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Magic Missile does only 1d4 damage
 * [DONE] Add different projectiles to to ranged weapons.
-* Always display area of effect during the turn of the CharacterBattler and if targets get in range put an crosshair on them
+* Add moving during target selection
 
 
 
