@@ -1,6 +1,8 @@
 * all code committed to VCS
 * Tests: 92
 * create [pull request](https://github.com/twiederk/DungeonCrawler/pulls)
+  * **Avoid name like `Feature/projectiles (#1)`**
+  * choose option `Squash and Merge`
 * pull main branch
 * deleted feature branch
 * exported project to create release artifact
