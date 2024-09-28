@@ -22,7 +22,7 @@
 * ✅When the action changes, the area of effect changes
 * ✅When turn ends area of effect disappears
 * ✅Remove BattleState.TARGETING
-* When player moves selectable targets are updated
+* ✅When player moves selectable targets are updated
 * Bug: Leon can't move right when attack mode is on
 
 
