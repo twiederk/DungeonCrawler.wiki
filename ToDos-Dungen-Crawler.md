@@ -21,7 +21,7 @@
 * ✅Press [Page up/down] to select next target
 * ✅When player moves selectable targets are updated
 * ✅When the action changes, the area of effect changes
-* When turn ends area of effect disappears
+* ✅When turn ends area of effect disappears
 * Remove BattleState.TARGETING
 
 
