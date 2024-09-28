@@ -1,10 +1,7 @@
 * all code committed to VCS
 * Tests: 92
-* squashed to one commit
-* merged into main branch
-* released version from main branch
-  * remove -SNAPSHOT from version in Project Settings > General > Application > Config > Description
-* pushed to GitHub
+* create [pull request](https://github.com/twiederk/DungeonCrawler/pulls)
+* pull main branch
 * deleted feature branch
 * exported project to create release artifact
 * create new [release in GitHub](https://github.com/twiederk/DungeonCrawler/releases)
