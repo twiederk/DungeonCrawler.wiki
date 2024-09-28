@@ -24,6 +24,7 @@
 * ✅Remove BattleState.TARGETING
 * ✅When player moves selectable targets are updated
 * Bug: Leon can't move right when attack mode is on
+* Bug: When TargetSelection can be created more than once when pressing A again 
 
 
 # Know-How
