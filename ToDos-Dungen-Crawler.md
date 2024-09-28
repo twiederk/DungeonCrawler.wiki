@@ -23,7 +23,7 @@
 * ✅When turn ends area of effect disappears
 * ✅Remove BattleState.TARGETING
 * When player moves selectable targets are updated
-* Bug: Leon can't move back to position right of him
+* Bug: Leon can't move right when attack mode is on
 
 
 # Know-How
