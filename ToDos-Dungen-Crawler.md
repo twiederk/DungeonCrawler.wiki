@@ -23,7 +23,6 @@
 * ✅When turn ends area of effect disappears
 * ✅Remove BattleState.TARGETING
 * ✅When player moves selectable targets are updated
-* Bug: When TargetSelection can be created more than once when pressing A again 
 
 # Know-How
 
