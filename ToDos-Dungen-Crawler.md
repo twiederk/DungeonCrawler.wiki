@@ -18,7 +18,7 @@
 * ✅Press [A] to show area of effect (READY -> TARGETING)
 * ✅Press [ESC] to hide area of effect (TARGETING -> READY)
 * ✅Press [A] in TARGETING attacks target
-* Press [Page up/down] to select next target
+* ✅Press [Page up/down] to select next target
 * When player moves selectable targets are updated
 * When the action changes, the area of effect changes
 * When turn ends area of effect disappears
