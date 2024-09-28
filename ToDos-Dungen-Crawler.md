@@ -1,18 +1,15 @@
 # Requirements
 ## Business
-* [DONE] Magic Missile does only 1d4 damage
-* [DONE] Add different projectiles to to ranged weapons.
-* [DONE] Add moving during target selection
 
 
 
 ## Technical
-* Update DoD
-  * Use pull request to merge code
-  * drop Version page, because it is replaced by releases
+
 
 
 # To-Dos
+* install on laptop
+* move ideas to [Backlog](https://github.com/twiederk/DungeonCrawler/wiki/backlog)
 
 
 
