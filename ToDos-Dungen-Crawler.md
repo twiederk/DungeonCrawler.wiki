@@ -19,11 +19,11 @@
 * ✅Press [ESC] to hide area of effect (TARGETING -> READY)
 * ✅Press [A] in TARGETING attacks target
 * ✅Press [Page up/down] to select next target
-* ✅When player moves selectable targets are updated
 * ✅When the action changes, the area of effect changes
 * ✅When turn ends area of effect disappears
-* Remove BattleState.TARGETING
-
+* ✅Remove BattleState.TARGETING
+* When player moves selectable targets are updated
+* Bug: Leon can't move back to position right of him
 
 
 # Know-How
