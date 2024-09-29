@@ -4,6 +4,10 @@
 * Rotate projectile in proper direction
 * Add spell to monster (Skeleton with magic rod)
 * Play attack animation when player shoots with ranged weapon
+* Draw sequence diagram of common action
+* Magic Missile:
+  * always hits its target
+  * does 1d4+1 damage per missile
 
 
 
