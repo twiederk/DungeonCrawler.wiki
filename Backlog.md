@@ -1,6 +1,9 @@
 # User Feedback
-* Monster should only drop items that they carry (UF)
-  * see loot in Battle chapter
+* Press N-key for Nachrichtenanzeige instead of M-key (UF)
+* Area of effect should encircle the whole field (radius = range * TILE_SIZE + TILE_SIZE / 2) (UF)
+* The rod of the skeleton is missing its blue glow (UF)
+* Display green cloud when acid splash hits its target
+* Show game over animation like in Zelda (UF)
 * Bug: Character can leave battlefield (UF)
 * I want to buy something with my gold (2x UF)
 * There should be locked doors which must be opened with the proper key (UF)
@@ -76,6 +79,9 @@
 # HelpScreen
 * Add tab to HelpScreen with title "Kampf" and display key controls for battle
 * Add different categoryies for Battle, Worldmap, Layout (display of different screens)
+
+# KeyControlScreen
+* Display ESC to cancel attack mode in battle
 
 
 # StartMenu
