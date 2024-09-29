@@ -1,8 +1,7 @@
 # User Feedback
 * Press N-key for Nachrichtenanzeige instead of M-key (UF)
-* Area of effect should encircle the whole field (radius = range * TILE_SIZE + TILE_SIZE / 2) (UF)
 * The rod of the skeleton is missing its blue glow (UF)
-* Display green cloud when acid splash hits its target
+* Display green cloud when acid splash hits its target (UF)
 * Show game over animation like in Zelda (UF)
 * Bug: Character can leave battlefield (UF)
 * I want to buy something with my gold (2x UF)
@@ -23,7 +22,15 @@
 
 
 # Battle
-* Add spell to monster (Skeleton with magic rod)
+* Add outline to crossbow and sling image
+* Add club as weapon
+* Add skeleton with club
+* Loot
+  * Monsters can drop up to 4 items which can be placed in the tile on the battlefield where the monster was killed
+  * Loot can be created out of inventory of monster
+  * Monster may drop no item
+* Create ProjectileResource to store SpriteFrames and velocity
+* Fill ProjectileData with data from access database
 * Improve attack animation of Leon
 * Draw sequence diagram of common action
 * Magic Missile
@@ -46,14 +53,12 @@
 * Replace BFS with A-Star algorithm
 * Play sound when player moves
 * Remove dependency from CharacterBattler to Battlefield.TILE_SIZE
-* Battler._on_animation_finished seems odd. Can it be removed or at least renamed to _on_attack_animation_finished?
 * Can RayCasts be removed from MonsterBattler or CharacterBattler or even Battler?
 * The order of the selectable targets could be better. Sort targets by distance to character for example, or arrow up moves crosshair to target with next lower y coord.
 * Shooting in hand-to-hand is forbidden or the hit is randomly distributed between the battlers involved in the hand-to-hand combat
 * Shooting while in hand-to-hand is impossible
 * Display different projectiles for different weapons and spells
 * projectiles should have different velocity for different weapons
-* attack animation should be played when player shoots with ranged weapon
 * Display color Health Bar (see [color health bar](https://www.youtube.com/watch?v=h1HVNXPWB6w))
 * Add defend action
 * Add healing spell
