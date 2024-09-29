@@ -1,15 +1,19 @@
 # Requirements
 ## Business
+* Area of effect should encircle the whole field (radius = range * TILE_SIZE + TILE_SIZE / 2) (UF)
+* Rotate projectile in proper direction
+* Add spell to monster (Skeleton with magic rod)
+* Play attack animation when player shoots with ranged weapon
 
 
 
 ## Technical
+* Battler._on_animation_finished seems odd. Can it be removed or at least renamed to _on_attack_animation_finished?
 
 
 
 # To-Dos
 * install on laptop
-* move ideas to [Backlog](https://github.com/twiederk/DungeonCrawler/wiki/backlog)
 
 
 
