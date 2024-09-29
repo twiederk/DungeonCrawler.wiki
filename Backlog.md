@@ -34,7 +34,6 @@
 * Improve attack animation of Leon
 * Magic Missile
   * has three missiles, each can have a separate target
-  * does 1d4+1 damage per missile
   * more missiles in higher spell slots
 * Acid Splash
   * does 1d6 damage
