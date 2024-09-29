@@ -32,9 +32,7 @@
 * Create ProjectileResource to store SpriteFrames and velocity
 * Fill ProjectileData with data from access database
 * Improve attack animation of Leon
-* Draw sequence diagram of common action
 * Magic Missile
-  * always hits its target
   * has three missiles, each can have a separate target
   * does 1d4+1 damage per missile
   * more missiles in higher spell slots
