@@ -22,6 +22,7 @@
 | Toggle breakpoint  | F9                       |
 | Trim trailing white spaces | Ctrl + Alt + T   |
 | Search functions   | Ctrl + Alt + F           |
+| Delete line        | Ctrl + Shift + K         |
 |                    |                          |
 | Play               | F5                       |
 | Play Scene         | F6                       |
